@@ -85,6 +85,10 @@ Publish order, top to bottom. For **each** page in GHL:
 <!-- REVIEWS  -  paste into a GHL Custom Code block directly BELOW the Trusted By strip.
      LIVE 2026-11-27: the free Zyene embed was replaced with the GHL Reputation review widget
      (location cCPr3A6gnc4ihe1G44w5; GHL Custom HTML block oqBe1PvcQm, section class n360-rev).
+     LIVE 2026-12-11: the look changed to "Review Template 3" (orange background, white masonry
+     cards, Load More). The embed URL carries only the location id, so it always shows whichever
+     saved widget is DEFAULT in GHL Reputation > Widgets. To change the look, set a different
+     widget as Default there; no re-paste needed. The old "Untitled" list widget is still saved.
      The embed code lives in GHL, not here; keep that
      embed where {{GHL_REPUTATION_WIDGET_EMBED}} is. Headline is the one word "Reviews";
      no eyebrow above it (two stacked labels said the same thing). -->
