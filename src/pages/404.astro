@@ -1,0 +1,20 @@
+---
+// Built to dist/404.html. Cloudflare Pages serves it with a real 404 status for any
+// unknown path, instead of falling back to the home page with a 200.
+import Base from '../layouts/Base.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { BUSINESS } from '../consts.ts';
+---
+<Base title="Page not found" description="This page doesn't exist. Head back to the home page or call us." noindex>
+  <main style="max-width:760px;margin:0 auto;padding:60px 18px;text-align:center">
+    <h1 style="color:var(--charcoal)">Page not found</h1>
+    <p>We couldn't find that page. It may have moved, or the link may be mistyped.</p>
+    <p>
+      <a class="cta" href="/">Go to the home page</a>
+    </p>
+    <p>
+      <a href={`tel:${BUSINESS.phoneDial}`}>{BUSINESS.phoneDisplay}</a>
+    </p>
+  </main>
+  <SiteFooter />
+</Base>

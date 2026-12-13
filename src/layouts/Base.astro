@@ -1,7 +1,7 @@
 ---
 import '../styles/tokens.css';
 import { BUSINESS } from '../consts.ts';
-const { title, description, path = '' } = Astro.props;
+const { title, description, path = '', noindex = false } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 const org = {
   "@context":"https://schema.org","@type":"Organization",
@@ -22,7 +22,7 @@ const local = {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title} | {BUSINESS.name}</title>
   <meta name="description" content={description} />
-  <link rel="canonical" href={canonical} />
+  {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:site_name" content={BUSINESS.name} />
