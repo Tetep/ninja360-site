@@ -1,0 +1,39 @@
+---
+// Contact. Copy ported from the live https://ninja360.net/contact (12/16). Kept verbatim except:
+// - "Ninja-360" -> "Ninja 360" (locked rule 1), and the h1 carries the page's one ™ (first visible
+//   "Ninja 360"), so the footer's is off;
+// - the phone link reads "Call 844-360-NINJA" (locked rule 2; live shows "(844) 360-6465") and the
+//   email is added, as the kit asks.
+// The GHL contact form is Phase 2: a marked placeholder holds its place.
+// Meta description: the live page has none; this one is built from the page's own lines. It shows
+// the digits, not 360-NINJA, because people read it in search results and dial by hand (CLAUDE.md phone rule).
+import Page from '../layouts/Page.astro';
+import { BUSINESS } from '../consts.ts';
+---
+<Page
+  title="Contact | Ninja 360 Digital Media"
+  description="Tell us about your business and we'll get right back to you. Prefer to talk? Call 1-844-360-6465."
+  path="/contact"
+  breadcrumb={[{ name: 'Contact', path: '/contact' }]}
+  nameTM={false}
+>
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Get in touch</p>
+      <h1 class="page-h1">Contact Ninja 360™</h1>
+      <p class="lead">Tell us about your business and we'll get right back to you. Prefer to talk?</p>
+      <ul class="ways">
+        <li><a class="cta" href={`tel:${BUSINESS.phoneDial}`}>{BUSINESS.phoneDisplay}</a></li>
+        <li><a class="textlink" href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a></li>
+      </ul>
+      <div class="placeholder">
+        <p class="ph-label">Contact form: Phase 2</p>
+        <p>The contact form goes here in Phase 2.</p>
+      </div>
+    </div>
+  </section>
+</Page>
+
+<style>
+  .ways { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 22px 0 0; padding: 0; list-style: none; }
+</style>

@@ -1,0 +1,110 @@
+---
+// How It Works. Copy ported from the live https://ninja360.net/how-it-works (12/16). Live wins over
+// pages/how-it-works.html on main, whose FAQ still lists monthly prices (pulled 11/18; live says
+// "Pricing is by quote."). Kept verbatim except "Ninja-360" -> "Ninja 360" (locked rule 1).
+// Meta description: the live page has none, so it uses the one written for this page in the repo
+// (pages/how-it-works.html "GHL SEO" note), with the name's hyphen removed.
+// Schema: FAQPage from the same questions, plus the breadcrumb.
+// ™: the third FAQ question is the first visible "Ninja 360", so it carries the ™ and the
+// footer's is off. The FAQPage schema text has no ™.
+import { Image } from 'astro:assets';
+import Page from '../layouts/Page.astro';
+import YouTube from '../components/YouTube.astro';
+import { AUDIT_CTA, BUSINESS } from '../consts.ts';
+import make from '../assets/pages/map-make-white-belt-ninja.webp';
+import amplify from '../assets/pages/map-amplify-brown-belt-ninja.webp';
+import promote from '../assets/pages/map-promote-map-master-ninja.webp';
+
+const STEPS = [
+  {
+    num: '01 - Make', title: 'We Make Your Business Look Its Best', belt: 'White Belt',
+    body: 'We capture high-quality photos, video, drone, and 360° content that instantly builds trust and shows customers why they should choose you.',
+    img: make, alt: 'Make, White Belt: ninja between a map with a location pin and a storefront',
+  },
+  {
+    num: '02 - Amplify', title: 'We Get You Showing Up on Google', belt: 'Brown Belt',
+    body: 'We optimize and publish your content so your business appears where customers are already searching — Google Maps, Search, your website, listings, and social.',
+    img: amplify, alt: 'Amplify, Brown Belt: ninja holding a phone with a 360 tour, beside a camera, video player and storefront',
+  },
+  {
+    num: '03 - Promote', title: 'We Keep You Visible & Top of Search', belt: 'Black Belt',
+    body: 'We keep your business active, updated, and consistently visible with ongoing content and optimization — the recurring work that keeps you getting chosen over competitors.',
+    img: promote, alt: 'Promote, Black Belt: M.A.P. Master badge, a ninja ringed by map, review, chat, drone and camera icons',
+  },
+];
+
+// `q` is the plain question (schema); `shown` is what the page displays, where it differs.
+const FAQ = [
+  { q: 'What is the M.A.P. System?', a: 'M.A.P. stands for Make, Amplify, Promote. Make = capture high-quality photo, video, drone and 360° content. Amplify = optimize and publish it to Google Maps, Search, your website and listings. Promote = keep you active and visible so you keep getting chosen.' },
+  { q: 'How long until I see results?', a: 'Your media and Google Business Profile improvements go live quickly. Local visibility compounds over the following weeks as Google indexes the updates and you stay consistently active.' },
+  { q: 'Do I need a website to work with Ninja 360?', shown: 'Do I need a website to work with Ninja 360™?', a: 'No. Much of local visibility lives on your Google Business Profile, Maps, and listings. We can also embed tours and video into any site you do have.' },
+  { q: 'What areas does Ninja 360 serve?', a: "We're based in Kansas City and serve the greater KC metro across Missouri and Kansas, plus multi-location clients in other markets." },
+  { q: 'What does it cost?', a: 'Pricing is by quote. Every engagement starts with a free visibility audit.' },
+];
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+<Page
+  title="How It Works: The M.A.P. System | Ninja 360 Kansas City"
+  description="The M.A.P. System - Make, Amplify, Promote. How Ninja 360 gets Kansas City businesses found and chosen on Google, step by step."
+  path="/how-it-works"
+  breadcrumb={[{ name: 'How It Works', path: '/how-it-works' }]}
+  schema={[faqSchema]}
+  nameTM={false}
+>
+  <section class="section dark">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h1 class="page-h1">The M.A.P. System</h1>
+      <p class="lead">A simple, proven path to get your business found, chosen, and consistently ahead of your competition: Make, Amplify, Promote.</p>
+      <div class="media">
+        <YouTube id="kHJMNVkwCPM" title={`What is ${BUSINESS.name}`} />
+        <p class="caption">Watch the M.A.P. System in action.</p>
+      </div>
+      <div class="actions"><a class="cta" href={AUDIT_CTA.href}>Get My Free Visibility Audit</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="steps">
+        {STEPS.map((s) => (
+          <div class="step">
+            <Image src={s.img} alt={s.alt} width={240} height={240} densities={[1, 2]} loading="lazy" />
+            <div>
+              <p class="num">{s.num}</p>
+              <h3>{s.title}</h3>
+              <p class="belt">{s.belt}</p>
+              <p>{s.body}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div class="center"><div class="actions"><a class="textlink" href="/pricing">See Pricing &amp; Belts</a></div></div>
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="wrap narrow">
+      <p class="eyebrow">Questions</p>
+      <h2>Frequently asked</h2>
+      <div class="faq">
+        {FAQ.map((f) => (
+          <details><summary>{f.shown ?? f.q}</summary><p>{f.a}</p></details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap narrow center">
+      <p class="eyebrow">See what your customers see</p>
+      <h2>Ready to get on the map?</h2>
+      <p class="sub">Start with a free visibility audit — we'll show you exactly where you stand.</p>
+      <div class="actions"><a class="cta" href={AUDIT_CTA.href}>Get My Free Visibility Audit</a></div>
+    </div>
+  </section>
+</Page>

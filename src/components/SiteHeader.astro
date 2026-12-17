@@ -1,0 +1,202 @@
+---
+// Global site header (Phase 1 Step 5): dark bar, logo left, nav right, on every page.
+//
+// - The logo is the click-to-call link (Tim's ruling from the live /free-audit page).
+// - Under 768px the nav collapses behind a <details>/<summary> menu button. No JavaScript.
+//   The desktop nav and the menu panel are two copies of the same links; CSS shows one at a time.
+// - /work is a Phase 3 page, so it stays out of the nav until it exists.
+//
+// Logo: Tim's preferred Call / M.A.P. artwork (12/16), the same one the live /free-audit page uses.
+// src/assets/brand/n360-logo-call-map.png is the live transparent PNG with its padding trimmed,
+// resized to 844x240 (3x the 80px desktop height). Not redrawn or recolored.
+//
+// ™ rule (12/08): ™ once per page, at first use. The logo's "We put you on the M.A.P." line is the
+// first use on every page, and the artwork has no ™, so the header adds it here as text, after the
+// map pin. Later copy on the same page (the home h1, the footer tagline) must NOT add a second one.
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/n360-logo-call-map.png';
+import { AUDIT_CTA as AUDIT, BUSINESS, NAV } from '../consts.ts';
+
+const here = Astro.url.pathname.replace(/\.html$/, '') || '/';
+const logoAlt = `${BUSINESS.name} logo: ${BUSINESS.phoneDisplay}. ${BUSINESS.tagline}`;
+---
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href={`tel:${BUSINESS.phoneDial}`} aria-label={BUSINESS.phoneDisplay}>
+      <Image src={logo} alt={logoAlt} width={281} height={80} densities={[1, 2, 3]} loading="eager" />
+      <span class="tm" aria-hidden="true">™</span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Main">
+      <ul>
+        {NAV.map((l) => (
+          <li><a href={l.href} aria-current={here === l.href ? 'page' : undefined}>{l.label}</a></li>
+        ))}
+        <li><a class="audit" href={AUDIT.href}>{AUDIT.label}</a></li>
+      </ul>
+    </nav>
+
+    <details class="nav-mobile">
+      <summary>
+        <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menu</span>
+      </summary>
+      <nav class="panel" aria-label="Main">
+        <ul>
+          {NAV.map((l) => (
+            <li><a href={l.href} aria-current={here === l.href ? 'page' : undefined}>{l.label}</a></li>
+          ))}
+          <li><a class="audit" href={AUDIT.href}>{AUDIT.label}</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    --logo-h: 80px;
+    position: relative; /* the mobile panel hangs from the bottom of this bar */
+    z-index: 50;
+    background: #111;
+    color: #fff;
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 10px 20px;
+  }
+
+  /* Logo: the whole lockup is one tap target that dials the phone number. */
+  .logo {
+    position: relative;
+    display: block;
+    flex: 0 0 auto;
+    line-height: 0;
+    border-radius: 6px;
+    padding-right: calc(var(--logo-h) * 0.06); /* room for the ™, which sits past the pin */
+  }
+  .logo img {
+    display: block;
+    width: calc(var(--logo-h) * 844 / 240); /* the PNG's own aspect ratio */
+    height: auto;
+  }
+  /* Small superscript ™ after the map pin, top level with the M.A.P. capitals.
+     Placed in units of the logo height, so it scales with the artwork. */
+  .tm {
+    position: absolute;
+    left: calc(var(--logo-h) * 3.44);
+    top: calc(var(--logo-h) * 0.665);
+    font: 700 calc(var(--logo-h) * 0.12) / 1 var(--font-body);
+    color: #fff;
+    pointer-events: none;
+  }
+
+  ul { list-style: none; margin: 0; padding: 0; }
+  a { text-decoration: none; }
+
+  /* Desktop nav */
+  .nav-desktop ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px 22px;
+  }
+  .nav-desktop a {
+    display: inline-block;
+    padding: 10px 2px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+  }
+  .nav-desktop a:hover,
+  .nav-desktop a[aria-current='page'] { color: var(--orange); }
+
+  /* The one orange button. Dark text on orange: white on #FF6A00 is under 3:1 contrast. */
+  .site-header a.audit {
+    background: var(--orange);
+    color: #111;
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 8px;
+  }
+  .site-header a.audit:hover { background: #ff7f26; color: #111; }
+
+  /* Visible keyboard focus everywhere in the header. */
+  .site-header a:focus-visible,
+  .site-header summary:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+  }
+  .site-header a.audit:focus-visible { outline-color: #fff; }
+
+  /* Mobile menu (hidden on desktop) */
+  .nav-mobile { display: none; }
+  summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::marker { content: ''; }
+  .burger { display: grid; gap: 4px; width: 18px; }
+  .burger span { display: block; height: 2px; background: currentColor; border-radius: 1px; }
+  .nav-mobile[open] summary { border-color: var(--orange); color: var(--orange); }
+
+  .panel {
+    position: absolute; /* containing block = .site-header, so it opens flush under the bar */
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #111;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+    padding: 4px 20px 18px;
+  }
+  .panel li a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .panel li a[aria-current='page'] { color: var(--orange); }
+  .panel li a.audit {
+    justify-content: center;
+    margin-top: 14px;
+    border-bottom: 0;
+  }
+
+  /* Tablet: smaller logo; the nav wraps under the logo if it can't fit beside it. */
+  @media (max-width: 1199.98px) {
+    .site-header { --logo-h: 64px; }
+    .nav-desktop ul { gap: 4px 16px; }
+  }
+  /* Phone: nav collapses behind the menu button. */
+  @media (max-width: 767.98px) {
+    /* As tall as fits beside the Menu button (logo + ™ room = 3.58 x height), never above desktop. */
+    .site-header { --logo-h: min(80px, calc((100vw - 140px) / 3.58)); }
+    .bar { flex-wrap: nowrap; padding: 10px 16px; gap: 12px; }
+    .nav-desktop { display: none; }
+    .nav-mobile { display: block; }
+  }
+</style>

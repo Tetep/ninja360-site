@@ -1,0 +1,36 @@
+---
+// Page layout (Phase 1 Step 7): Base + the global header, one <main>, and the global footer.
+// Every public page uses this. Base.astro on its own is only for pages that need no shell.
+//
+// Props are Base's props (title, description, path, noindex, breadcrumb, schema), plus:
+//   nameTM: passed to SiteFooter. Default on. Set it to false on a page whose own copy shows
+//           "Ninja 360™ Digital Media" before the footer, so the ™ stays once per page.
+import Base from './Base.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/sections.css';
+
+const { nameTM = true, ...baseProps } = Astro.props;
+---
+<Base {...baseProps}>
+  <div class="page">
+    <SiteHeader />
+    <main id="main">
+      <slot />
+    </main>
+    <SiteFooter nameTM={nameTM} />
+  </div>
+</Base>
+
+<style>
+  /* The footer sits at the bottom of the window even when the page is short. */
+  .page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+  main {
+    flex: 1 0 auto;
+  }
+</style>
