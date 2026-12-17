@@ -1,0 +1,51 @@
+---
+// Pavan Ganta's co-founder card for /about, ported read-only from PR #25
+// (branch build/about-cofounder-pavan @3bb0afa): same copy, alt text and images
+// (byte-identical), with the site's orange. Self-contained: markup, styles and images
+// all live here, so the card can come out by deleting the two lines in about.astro.
+// PR #25 itself is not merged; that waits for Tim's yes in the BUILD hub.
+import { Image } from 'astro:assets';
+import pavan from '../assets/pages/pavan-ganta-ninja-360-co-founder-photo-01.webp';
+import sigil from '../assets/pages/pavan-ganta-ninja-360-sigil-01.webp';
+---
+<section class="section dark" id="co-founder">
+  <div class="wrap">
+    <article class="cf-card">
+      <div class="cf-portrait">
+        <Image src={pavan} alt="Pavan Ganta, Co-Founder of Ninja 360 Digital Media" width={190} height={190} densities={[1, 2]} loading="lazy" class="cf-photo" />
+        <Image src={sigil} alt="" width={92} height={92} densities={[1, 2]} loading="lazy" class="cf-sigil" />
+      </div>
+      <div>
+        <p class="cf-lane"><b>Philosophy III</b> <i>Always Sharpen the Blade</i></p>
+        <h2 class="cf-name">Pavan Ganta</h2>
+        <p class="cf-role">Co-Founder · Data Architect &amp; AI Engineer</p>
+        <p class="cf-bio">Data architect and AI engineer. Pavan builds the data, automation and AI systems that run Ninja 360 behind the scenes.</p>
+        <blockquote class="cf-say">A sharpened blade is a system that runs the same way every time. Automate the proven, experiment on the edge, and write down what ‘done’ means.</blockquote>
+        <a class="cf-btn" href="https://www.linkedin.com/in/pavan-ganta/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+/* Pavan's card: PR #25's look, on the site's orange. */
+.cf-card { display: grid; grid-template-columns: 240px 1fr; gap: 28px; align-items: center; padding: 26px 28px; border: 1px solid rgba(255, 106, 0, 0.35); border-radius: 16px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015)); }
+.cf-portrait { display: flex; flex-direction: column; align-items: center; }
+.cf-photo { width: 190px; height: 190px; border: 2px solid rgba(255, 106, 0, 0.7); border-radius: 50%; object-fit: cover; }
+.cf-sigil { width: 92px; height: 92px; margin-top: -26px; object-fit: contain; }
+.cf-lane { display: inline-flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin: 0 0 12px; padding: 4px 12px; border: 1px solid rgba(255, 106, 0, 0.5); border-radius: 999px; }
+.cf-lane b { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; }
+.cf-lane i { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; color: #e4d7c8; }
+.cf-name { margin: 0 0 8px; font-family: var(--font-body); font-size: clamp(26px, 3.4vw, 34px); letter-spacing: 0.03em; text-transform: uppercase; }
+.cf-role { margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #d6d8dd; }
+.cf-bio { max-width: 56ch; margin: 0 0 18px; color: #d6d8dd; }
+.cf-say { max-width: 56ch; margin: 0 0 20px; padding: 2px 0 2px 18px; border-left: 2px solid var(--orange); font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 18px; color: #f0e6d8; }
+.cf-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border: 1px solid rgba(255, 106, 0, 0.6); border-radius: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #fff; text-decoration: none; }
+.cf-btn:hover { background: rgba(255, 106, 0, 0.2); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 720px) {
+  .cf-card { grid-template-columns: 1fr; gap: 18px; padding: 28px 20px; text-align: center; }
+  .cf-lane { justify-content: center; }
+  .cf-bio, .cf-say { margin-left: auto; margin-right: auto; text-align: left; }
+}
+</style>
