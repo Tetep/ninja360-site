@@ -1,0 +1,163 @@
+---
+// About. Copy ported from the live https://ninja360.net/about (12/16, "three philosophies"
+// version), which wins over the older pages/about.html on main. Kept verbatim except
+// "Ninja-360" -> "Ninja 360" (locked rule 1).
+// Added: Pavan Ganta's co-founder card from PR #25 (Tim's call, 12/12: it goes in before Step 8).
+//   The live page doesn't have it yet; PR #25 itself is not merged (merge waits for Tim's yes in the hub).
+// Not ported: the five philosophy badge images. On the live page they are unfilled placeholders
+//   ("REPLACE-GHL-URL-…") and render as broken images.
+// ™: the "About Ninja 360™" eyebrow is the first visible "Ninja 360", so the footer's is off.
+import { Image } from 'astro:assets';
+import Page from '../layouts/Page.astro';
+import YouTube from '../components/YouTube.astro';
+import { AUDIT_CTA } from '../consts.ts';
+import tim from '../assets/pages/tim-petet-ninja-360-founder-kansas-city.webp';
+import pavan from '../assets/pages/pavan-ganta-ninja-360-co-founder-photo-01.webp';
+import sigil from '../assets/pages/pavan-ganta-ninja-360-sigil-01.webp';
+
+const PHILOSOPHIES = [
+  {
+    n: '1',
+    title: 'Put People on the Map',
+    body: 'We exist to make deserving businesses visible, heard, and chosen. Rooted in Kansas City and local business, we use the M.A.P. Method — Make, Amplify, Promote — to help our clients grow. And notice the word: <em>people</em>. Behind every storefront is an owner who bet everything on their craft. When we put a business on the map, we\'re putting a person\'s life work in front of the customers who\'ve been driving past it.',
+    quote: '“I\'m a Kansas City native. The owners behind these storefronts are my neighbors — people who bet everything on their craft. Ninja 360 started as a hobby that Google put on the map, and being found turned it into a business. I know firsthand what being found can do. Now it\'s what I do for other people.”',
+  },
+  {
+    n: '2',
+    title: 'Fall in Love with the Client\'s True Story',
+    body: 'We seek the authentic heart of every client and tell their story in a unique, beautiful, and emotionally compelling way. Real places, real people — never staged, never stock. Technology is the tool; genuine human connection is the goal. If the story could be told about any business in your category, we haven\'t found yours yet.',
+    quote: '“I was a photographer before I was a marketer. Ninja 360 was born from a fascination with virtual reality — technology that lets someone stand inside your story. The camera, the drone, the 360 rig: none of it is the point. The point is what it lets people feel about a real place. Tech is the tool. The story was always the goal.”',
+  },
+  {
+    n: '3',
+    title: 'Always Sharpen the Blade',
+    body: 'We stay on the cutting edge through research, experimentation, disciplined execution, and honest reflection. We are willing to try, fail, learn, and improve — but we innovate responsibly, transparently, and in service of the client. It\'s why our plans are named after belts: mastery isn\'t a purchase, it\'s a practice.',
+    quote: '“Nobody handed me this. I taught myself virtual tours as a hobby until Google certified the work. Every skill on my belt — web, photo, drone, 360, Matterport — came the same way: try, fail, learn, improve. That\'s why the plans are belts. It\'s not a gimmick; it\'s how I actually work.”',
+  },
+];
+const SKILLS = ['Google Certified Photographer', 'Web Development', 'Graphic Design', 'Google Analytics', 'Google Ads'];
+---
+<Page
+  title="About Ninja 360 | Our Three Philosophies | Kansas City"
+  description="Put them on the map. Tell the truth beautifully. Always sharpen the blade. Meet Ninja 360 and the three philosophies behind every Kansas City project."
+  path="/about"
+  breadcrumb={[{ name: 'About', path: '/about' }]}
+  nameTM={false}
+>
+  <section class="section dark">
+    <div class="wrap">
+      <p class="eyebrow">About Ninja 360™</p>
+      <h1 class="page-h1">Put them on the map. Tell the truth beautifully.<br /> Always sharpen the blade.</h1>
+      <p class="lead">Three philosophies. Every project. No exceptions.</p>
+      <div class="media">
+        <YouTube id="SxluMw0OGfo" title="Kansas City, captured by Ninja 360" autoplay eager />
+        <p class="caption">Kansas City is our home — here's our city the way we capture it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="wrap narrow">
+      <p class="eyebrow">Where it started</p>
+      <h2>The best businesses aren't always the most visible ones.</h2>
+      <p class="sub">It started with a simple observation about Kansas City: the restaurant with the perfect recipe loses foot traffic to the chain with better Google photos. The dentist with a decade of five-star care sits below a competitor with triple the reviews. That's not a marketing problem. That's an injustice — and it's fixable.</p>
+      <p class="sub">Tim Petet watched it happen from both sides: years building marketing technology for the big leagues of automotive retail, then back home in Kansas City, watching the businesses he grew up around lose to weaker competitors with better pixels. Ninja 360 is what he did about it. The three philosophies below aren't a branding exercise — they're his experience, written down.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow philosophies">
+      {PHILOSOPHIES.map((p) => (
+        <article class="philosophy">
+          <p class="pnum" aria-hidden="true">{p.n}</p>
+          <h2>{p.title}</h2>
+          <p class="sub" set:html={p.body} />
+          <p class="root">The root — Tim</p>
+          <blockquote>{p.quote}</blockquote>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="wrap founder">
+      <Image src={tim} alt="Tim Petet, Ninja 360 founder, Kansas City" width={320} height={400} densities={[1, 2]} loading="lazy" class="founder-photo" />
+      <div>
+        <p class="eyebrow">The root of the philosophy</p>
+        <h2>Tim Petet — Owner / Operator</h2>
+        <ul class="skills">{SKILLS.map((s) => <li>{s}</li>)}</ul>
+        <p class="sub">Every philosophy above is autobiography before it's strategy. Tim is a Kansas City native and a web developer-turned-photographer who spent years building marketing technology for the big leagues — VinSolutions, Autotrader, dealer.com, ScriptPro — and brought everything he learned back to Main Street.</p>
+        <p class="sub">Ninja 360 began as a hobby: Google virtual tours, born from a fascination with virtual reality. The work was good enough that Google made him a Certified Photographer, and being findable turned the hobby into a business. With formal training in marketing and sales, he now does the same for the businesses he grew up around — building their websites, optimizing their Google Business Profiles, managing their listings, and telling their stories the way he'd want his own told.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Co-founder card: copy and images from PR #25 (build/about-cofounder-pavan). -->
+  <section class="section dark" id="co-founder">
+    <div class="wrap">
+      <article class="cf-card">
+        <div class="cf-portrait">
+          <Image src={pavan} alt="Pavan Ganta, Co-Founder of Ninja 360 Digital Media" width={190} height={190} densities={[1, 2]} loading="lazy" class="cf-photo" />
+          <Image src={sigil} alt="" width={92} height={92} densities={[1, 2]} loading="lazy" class="cf-sigil" />
+        </div>
+        <div>
+          <p class="cf-lane"><b>Philosophy III</b> <i>Always Sharpen the Blade</i></p>
+          <h2 class="cf-name">Pavan Ganta</h2>
+          <p class="cf-role">Co-Founder · Data Architect &amp; AI Engineer</p>
+          <p class="cf-bio">Data architect and AI engineer. Pavan builds the data, automation and AI systems that run Ninja 360 behind the scenes.</p>
+          <blockquote class="cf-say">A sharpened blade is a system that runs the same way every time. Automate the proven, experiment on the edge, and write down what ‘done’ means.</blockquote>
+          <a class="cf-btn" href="https://www.linkedin.com/in/pavan-ganta/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow center">
+      <p class="sub">In its simplest form:</p>
+      <p class="motto">Put them on the map. Tell the truth beautifully. Always sharpen the blade.</p>
+      <p class="sub">Want to see what those three philosophies look like applied to your business?</p>
+      <div class="actions"><a class="cta" href={AUDIT_CTA.href}>Get My Free Visibility Audit</a></div>
+    </div>
+  </section>
+</Page>
+
+<style>
+  .philosophies { display: grid; gap: 44px; }
+  .pnum { margin: 0 0 4px; font: 700 44px/1 var(--font-head); color: var(--charcoal); }
+  .pnum::after { content: ''; display: block; width: 36px; height: 3px; margin-top: 8px; background: var(--orange); }
+  .root { margin: 18px 0 6px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #4b4f57; }
+  blockquote { margin: 0; padding: 2px 0 2px 18px; border-left: 3px solid var(--orange); font-style: italic; font-size: 18px; color: #2c2f35; }
+
+  .founder { display: grid; grid-template-columns: 320px 1fr; gap: 36px; align-items: start; }
+  .founder-photo { width: 320px; height: auto; border-radius: 14px; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 18px; padding: 0; list-style: none; }
+  .skills li { padding: 4px 12px; border: 1px solid #c9ccd3; border-radius: 999px; font-size: 13px; font-weight: 600; color: #3f434a; }
+  @media (max-width: 760px) {
+    .founder { grid-template-columns: 1fr; }
+    .founder-photo { width: min(320px, 100%); }
+  }
+
+  .motto { margin: 6px 0 18px; font: 700 clamp(22px, 3vw, 30px)/1.25 var(--font-head); color: var(--charcoal); }
+
+  /* Pavan's card: PR #25's look, on the site's orange. */
+  .cf-card { display: grid; grid-template-columns: 240px 1fr; gap: 28px; align-items: center; padding: 26px 28px; border: 1px solid rgba(255, 106, 0, 0.35); border-radius: 16px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015)); }
+  .cf-portrait { display: flex; flex-direction: column; align-items: center; }
+  .cf-photo { width: 190px; height: 190px; border: 2px solid rgba(255, 106, 0, 0.7); border-radius: 50%; object-fit: cover; }
+  .cf-sigil { width: 92px; height: 92px; margin-top: -26px; object-fit: contain; }
+  .cf-lane { display: inline-flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin: 0 0 12px; padding: 4px 12px; border: 1px solid rgba(255, 106, 0, 0.5); border-radius: 999px; }
+  .cf-lane b { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; }
+  .cf-lane i { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; color: #e4d7c8; }
+  .cf-name { margin: 0 0 8px; font-family: var(--font-body); font-size: clamp(26px, 3.4vw, 34px); letter-spacing: 0.03em; text-transform: uppercase; }
+  .cf-role { margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #d6d8dd; }
+  .cf-bio { max-width: 56ch; margin: 0 0 18px; color: #d6d8dd; }
+  .cf-say { max-width: 56ch; margin: 0 0 20px; padding: 2px 0 2px 18px; border-left: 2px solid var(--orange); font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 18px; color: #f0e6d8; }
+  .cf-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border: 1px solid rgba(255, 106, 0, 0.6); border-radius: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #fff; text-decoration: none; }
+  .cf-btn:hover { background: rgba(255, 106, 0, 0.2); }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (max-width: 720px) {
+    .cf-card { grid-template-columns: 1fr; gap: 18px; padding: 28px 20px; text-align: center; }
+    .cf-lane { justify-content: center; }
+    .cf-bio, .cf-say { margin-left: auto; margin-right: auto; text-align: left; }
+  }
+</style>

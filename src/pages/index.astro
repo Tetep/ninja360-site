@@ -1,10 +1,132 @@
 ---
+// Home. Copy ported from the live https://ninja360.net/ (12/16), which wins over the truncated
+// pages/home.html on main. Kept verbatim except "Ninja-360" -> "Ninja 360" (locked rule 1).
+// Not ported: the GHL Reputation reviews widget (Phase 2), the "Image: Getty" photo in "The real
+// problem" (stock credit, not ours to copy into a public repo), and the footer badge image
+// (its artwork reads "Ninja-360.com").
+// ™: the hero line is the first visible "Ninja 360" on the page, so it carries the ™ and the
+// footer's is switched off. The M.A.P. ™ is on the header logo, so the h2 below has none.
+import { Image } from 'astro:assets';
 import Page from '../layouts/Page.astro';
+import { AUDIT_CTA } from '../consts.ts';
+import make from '../assets/pages/map-make-white-belt-ninja.webp';
+import amplify from '../assets/pages/map-amplify-brown-belt-ninja.webp';
+import promote from '../assets/pages/map-promote-map-master-ninja.webp';
+
+const BRANDS = [
+  'Gap', 'Kobler Chiropractic', 'Verizon', '54th Street', 'Target', 'ACA Business Club', 'Old Navy',
+  'Marshall School District', 'Tractor Supply', 'Speak Easy Spa KC', 'Banana Republic', 'Bishop Miege',
+  'Home Depot', 'Atchison Family Dentistry', 'Athleta', 'Armour Oaks', 'Valvoline', 'ACA Liberty',
+  'ScriptPro', 'KC Complete',
+];
+
+// Labels and lines exactly as live, typos included (listed in the Step 8 report for Tim).
+const STEPS = [
+  {
+    num: '01 -Make', kicker: 'Make= create the right visuals', title: 'We Make Your Business Look Its Best!',
+    body: 'We capture high-quality photos, video, and 360° content that instantly builds trust and shows customers why they should choose you..',
+    img: make, alt: 'Make: White Belt ninja between a map with a location pin and a storefront',
+  },
+  {
+    num: '02 -Amplify', kicker: 'Amplify = publish where customers are searching', title: 'Get You Showing Up on Google',
+    body: 'We optimize and publish your content so your business appears where customers are already searching—on Google Maps, search, and beyond.',
+    img: amplify, alt: 'Amplify: Brown Belt ninja holding a phone with a 360 tour, beside a camera, video player and storefront',
+  },
+  {
+    num: '03 - Promote', kicker: 'Promote = We are your Marketing Partner/Agency', title: 'Get You Visible & Top of search',
+    body: 'We keep your business active, updated, and consistently visible so you continue getting chosen over competitors.',
+    img: promote, alt: 'Promote: M.A.P. Master badge, a ninja ringed by map, review, chat, drone and camera icons',
+  },
+];
 ---
-<Page title="Local Business Visibility in Kansas City" description="Ninja 360 Digital Media puts Kansas City businesses on the map with 360 virtual tours, drone photography, and local visibility. We put you on the M.A.P." path="/">
-  <div style="max-width:760px;margin:0 auto;padding:40px 18px;text-align:center">
-    <h1 style="color:var(--charcoal)">We put you on the M.A.P.</h1>
-    <p>Phase 0 scaffold is live. Shell + SEO spine come next in Phase 1.</p>
-    <a class="cta" href="/free-audit">Get your free visibility audit</a>
-  </div>
+<Page
+  title="Get Found on Google in Kansas City | Ninja 360 Local Visibility"
+  description="We Help local Kansas City Small Business's Get found online through Ninja 360 puts Kansas City businesses on the map — better visuals, a system that keeps you chosen We specialize in Virtual Tours and Drone Photography."
+  path="/"
+  nameTM={false}
+>
+  <section class="section dark">
+    <div class="wrap">
+      <p class="eyebrow">Get found. Get chosen.</p>
+      <h1 class="page-h1">If your business isn't showing up on Google search, you're losing customers.</h1>
+      <p class="lead">Ninja 360™ helps local businesses get found and chosen — with better visibility, stronger visuals, and a system that keeps you ahead.</p>
+      <div class="actions">
+        <a class="cta" href={AUDIT_CTA.href}>Get My Free Visibility Audit</a>
+        <span class="note">Takes 30 seconds.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="wrap center">
+      <h2>Brands We've Shot For</h2>
+      <p class="sub">Kansas City businesses we work with.</p>
+      <ul class="brands">
+        {BRANDS.map((b) => <li>{b}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap">
+      <p class="eyebrow">Our work</p>
+      <h2>See what we capture.</h2>
+      <p class="sub">Drone fly-throughs, 360° virtual tours, and scroll-stopping short video — the same visibility engine we build for every client. Hit play.</p>
+      <div class="media reel">
+        <!-- Same clip the live home page plays, still served from the GoHighLevel file host. -->
+        <video controls autoplay muted loop playsinline preload="metadata" poster="https://i.ytimg.com/vi/hAZtFQ_5kOk/sddefault.jpg" aria-label="Ninja 360 work reel: drone, 360 tour and short video clips">
+          <source src="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6a20f72b5cd41fa7c6bac1d9.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">The real problem</p>
+      <h2>Most local businesses aren't failing because they're bad.</h2>
+      <p class="sub">They're invisible — weak or outdated photos, incomplete or poorly optimized Google Business Profiles, no consistent content, and competitors showing up first. If you don't look good online, you don't get chosen.</p>
+      <div class="actions"><a class="textlink" href="/pricing">See how we fix it</a></div>
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="wrap narrow">
+      <p class="eyebrow">What we do</p>
+      <h2>Comprehensive digital solutions, built to get you chosen.</h2>
+      <p class="sub">Tailored services that elevate your brand, engage your audience, and drive your goals — pro media, local SEO, and a system that keeps you ahead with cutting-edge technology and creative expertise.</p>
+      <div class="actions">
+        <a class="cta" href={AUDIT_CTA.href}>Get My Free Visibility Audit</a>
+        <span class="note">Takes 30 seconds.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="center">
+        <h2>We put you on the M.A.P.</h2>
+        <p class="sub">With our simple, proven system to get your business found, chosen, and consistently ahead of your competition.</p>
+      </div>
+      <div class="steps">
+        {STEPS.map((s) => (
+          <div class="step">
+            <Image src={s.img} alt={s.alt} width={240} height={240} densities={[1, 2]} loading="lazy" />
+            <div>
+              <p class="num">{s.num}</p>
+              <p class="kicker">{s.kicker}</p>
+              <h3>{s.title}</h3>
+              <p>{s.body}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
 </Page>
+
+<style>
+  .brands { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; margin: 26px 0 0; padding: 0; list-style: none; }
+  .brands li { padding: 8px 14px; border: 1px solid #e2e4e7; border-radius: 999px; font-weight: 600; color: var(--charcoal); }
+  .reel video { display: block; width: 100%; max-width: 860px; aspect-ratio: 16 / 9; border-radius: 12px; background: #000; }
+</style>

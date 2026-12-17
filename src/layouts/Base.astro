@@ -3,7 +3,9 @@
 // Public pages use Page.astro, which wraps this with the header and footer.
 //
 // Props:
-//   title, description  the page's own; Step 8 carries the live ones over verbatim.
+//   title               the whole <title>, brand included (Step 8 carries the live ones over
+//                       verbatim, so Base adds no suffix). Also og:title and twitter:title.
+//   description         the page's meta description.
 //   path                the page's slug, e.g. "/about". Drives canonical and og:url.
 //   noindex             404 and the like: robots noindex, no canonical, no og:url.
 //   breadcrumb          trail after Home, ending at this page: [{ name: 'About', path: '/about' }].
@@ -48,7 +50,7 @@ const jsonLd = [
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title} | {BUSINESS.name}</title>
+  <title>{title}</title>
   <meta name="description" content={description} />
   {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
 
