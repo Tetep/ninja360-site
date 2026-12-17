@@ -1,9 +1,139 @@
 ---
-import { BUSINESS } from '../consts.ts';
+// Global site footer (Phase 1 Step 6), on every page.
+//
+// - Option B: "Gladstone, MO" only. No street, no ZIP, no BBB badge.
+// - The same links as the header nav (no orphan pages), plus the social profiles in BUSINESS.sameAs.
+// - No Dojo link and no /price link, ever.
+//
+// ™ rule (12/08), and Tim's call (12/16): the visible name reads "Ninja 360™ Digital Media" at its
+// first use on a page, once per page. On today's pages the footer IS that first use, so the ™ is on
+// by default. A page whose own copy shows the name earlier (Step 8) passes nameTM={false}.
+// The ™ is visible text only: BUSINESS.name, schema, alt text, aria labels, <title> and meta stay
+// "Ninja 360 Digital Media". The footer's M.A.P. line gets no ™ (the header logo already used it).
+import { BUSINESS, NAV } from '../consts.ts';
+
+interface Props {
+  /** Show ™ on the name ("Ninja 360™ Digital Media"). Turn off when the page used the name first. */
+  nameTM?: boolean;
+}
+const { nameTM = true } = Astro.props;
+
+const displayName = nameTM ? BUSINESS.name.replace('Ninja 360', 'Ninja 360™') : BUSINESS.name;
+const here = Astro.url.pathname.replace(/\.html$/, '') || '/';
+const year = new Date().getFullYear();
+
+const SOCIAL_LABELS: Record<string, string> = {
+  'tiktok.com': 'TikTok',
+  'linkedin.com': 'LinkedIn',
+  'instagram.com': 'Instagram',
+  'youtube.com': 'YouTube',
+  'facebook.com': 'Facebook',
+};
+const social = BUSINESS.sameAs.map((href) => {
+  const host = new URL(href).hostname.replace(/^www\./, '');
+  return { href, label: SOCIAL_LABELS[host] ?? host };
+});
 ---
-<footer style="background:var(--charcoal);color:#fff;padding:28px 18px;text-align:center;font-size:13px">
-  <strong>{BUSINESS.name}</strong> &middot; {BUSINESS.cityState}<br/>
-  <a href={`tel:${BUSINESS.phoneDial}`} style="color:#FF6A00">{BUSINESS.phoneDisplay}</a> &middot;
-  <a href={BUSINESS.url} style="color:#FF6A00">ninja360.net</a><br/>
-  <em>{BUSINESS.tagline}</em>
+<footer class="site-footer">
+  <div class="inner">
+    <div class="brand">
+      <p class="name"><strong>{displayName}</strong> &middot; {BUSINESS.cityState}</p>
+      <p class="tagline">{BUSINESS.tagline}</p>
+      <ul class="contact">
+        <li><a href={`tel:${BUSINESS.phoneDial}`}>{BUSINESS.phoneDisplay}</a></li>
+        <li><a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a></li>
+      </ul>
+    </div>
+
+    <nav class="col" aria-labelledby="footer-pages-title">
+      <p class="col-title" id="footer-pages-title">Pages</p>
+      <ul>
+        {NAV.map((l) => (
+          <li><a href={l.href} aria-current={here === l.href ? 'page' : undefined}>{l.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="col">
+      <p class="col-title" id="footer-social-title">Follow us</p>
+      <ul aria-labelledby="footer-social-title">
+        {social.map((s) => (
+          <li><a href={s.href} rel="me noopener">{s.label}</a></li>
+        ))}
+      </ul>
+    </div>
+  </div>
+
+  <p class="legal">&copy; {year} {BUSINESS.name}</p>
 </footer>
+
+<style>
+  /* Charcoal with white links (12.5:1) and light grey secondary text (7.8:1).
+     Orange text on charcoal is only 4.3:1, under the 4.5:1 small-text minimum, so orange is used
+     for the focus ring and the hover underline, not for text. */
+  .site-footer {
+    background: var(--charcoal);
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .inner {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 28px 40px;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 40px 20px 24px;
+  }
+  p { margin: 0; }
+  ul { list-style: none; margin: 0; padding: 0; }
+
+  .name { font-size: 16px; }
+  .tagline { margin-top: 4px; color: #c9ccd3; font-style: italic; }
+  .contact { margin-top: 14px; }
+
+  .col-title {
+    margin-bottom: 6px;
+    color: #c9ccd3;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  a {
+    display: inline-block;
+    padding: 6px 0;
+    color: #fff;
+    text-decoration: none;
+  }
+  a:hover,
+  a[aria-current='page'] {
+    text-decoration: underline;
+    text-decoration-color: var(--orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+  a:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .legal {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 14px 20px 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    color: #c9ccd3;
+    font-size: 13px;
+  }
+
+  /* Phone: name and contact on top, the two link lists side by side; 44px-tall tap targets. */
+  @media (max-width: 767.98px) {
+    .inner { grid-template-columns: 1fr 1fr; padding: 32px 16px 20px; }
+    .brand { grid-column: 1 / -1; }
+    a { padding: 10px 0; min-height: 44px; }
+    .legal { padding: 14px 16px 22px; }
+  }
+</style>

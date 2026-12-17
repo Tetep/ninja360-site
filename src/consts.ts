@@ -21,6 +21,19 @@ export const BUSINESS = {
   ]
 };
 
+// Site navigation, in order. The footer reads it from here; the header (Step 5) still keeps its own
+// copy, to be switched over when the shared page layout lands (Step 7).
+// /work is a Phase 3 page, so it stays out until it exists.
+export const NAV = [
+  { href: '/', label: 'Home' },
+  { href: '/services', label: 'Services' },
+  { href: '/how-it-works', label: 'How It Works' },
+  { href: '/pricing', label: 'Pricing' },
+  { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
+  { href: '/free-audit', label: 'Free Visibility Audit' },
+];
+
 export const BRAND = {
   orange: '#FF6A00',
   charcoal: '#31343B',
