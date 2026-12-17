@@ -15,17 +15,7 @@
 // map pin. Later copy on the same page (the home h1, the footer tagline) must NOT add a second one.
 import { Image } from 'astro:assets';
 import logo from '../assets/brand/n360-logo-call-map.png';
-import { BUSINESS } from '../consts.ts';
-
-const NAV = [
-  { href: '/', label: 'Home' },
-  { href: '/services', label: 'Services' },
-  { href: '/how-it-works', label: 'How It Works' },
-  { href: '/pricing', label: 'Pricing' },
-  { href: '/about', label: 'About' },
-  { href: '/contact', label: 'Contact' },
-];
-const AUDIT = { href: '/free-audit', label: 'Free Visibility Audit' };
+import { AUDIT_CTA as AUDIT, BUSINESS, NAV } from '../consts.ts';
 
 const here = Astro.url.pathname.replace(/\.html$/, '') || '/';
 const logoAlt = `${BUSINESS.name} logo: ${BUSINESS.phoneDisplay}. ${BUSINESS.tagline}`;

@@ -10,7 +10,7 @@
 // by default. A page whose own copy shows the name earlier (Step 8) passes nameTM={false}.
 // The ™ is visible text only: BUSINESS.name, schema, alt text, aria labels, <title> and meta stay
 // "Ninja 360 Digital Media". The footer's M.A.P. line gets no ™ (the header logo already used it).
-import { BUSINESS, NAV } from '../consts.ts';
+import { AUDIT_CTA, BUSINESS, NAV } from '../consts.ts';
 
 interface Props {
   /** Show ™ on the name ("Ninja 360™ Digital Media"). Turn off when the page used the name first. */
@@ -19,6 +19,7 @@ interface Props {
 const { nameTM = true } = Astro.props;
 
 const displayName = nameTM ? BUSINESS.name.replace('Ninja 360', 'Ninja 360™') : BUSINESS.name;
+const links = [...NAV, AUDIT_CTA];
 const here = Astro.url.pathname.replace(/\.html$/, '') || '/';
 const year = new Date().getFullYear();
 
@@ -48,7 +49,7 @@ const social = BUSINESS.sameAs.map((href) => {
     <nav class="col" aria-labelledby="footer-pages-title">
       <p class="col-title" id="footer-pages-title">Pages</p>
       <ul>
-        {NAV.map((l) => (
+        {links.map((l) => (
           <li><a href={l.href} aria-current={here === l.href ? 'page' : undefined}>{l.label}</a></li>
         ))}
       </ul>

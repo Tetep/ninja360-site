@@ -21,8 +21,7 @@ export const BUSINESS = {
   ]
 };
 
-// Site navigation, in order. The footer reads it from here; the header (Step 5) still keeps its own
-// copy, to be switched over when the shared page layout lands (Step 7).
+// Site navigation, in order, shared by the header and the footer.
 // /work is a Phase 3 page, so it stays out until it exists.
 export const NAV = [
   { href: '/', label: 'Home' },
@@ -31,8 +30,9 @@ export const NAV = [
   { href: '/pricing', label: 'Pricing' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
-  { href: '/free-audit', label: 'Free Visibility Audit' },
 ];
+// The one call-to-action: the header shows it as the orange button, the footer as its last link.
+export const AUDIT_CTA = { href: '/free-audit', label: 'Free Visibility Audit' };
 
 export const BRAND = {
   orange: '#FF6A00',
