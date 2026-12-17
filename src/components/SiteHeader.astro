@@ -6,11 +6,15 @@
 //   The desktop nav and the menu panel are two copies of the same links; CSS shows one at a time.
 // - /work is a Phase 3 page, so it stays out of the nav until it exists.
 //
+// Logo: Tim's preferred Call / M.A.P. artwork (12/16), the same one the live /free-audit page uses.
+// src/assets/brand/n360-logo-call-map.png is the live transparent PNG with its padding trimmed,
+// resized to 844x240 (3x the 80px desktop height). Not redrawn or recolored.
+//
 // ™ rule (12/08): ™ once per page, at first use. The logo's "We put you on the M.A.P." line is the
-// first use on every page, and the artwork has no ™, so the header adds it here as text.
-// Later copy on the same page (the home h1, the footer tagline) must NOT add a second one.
+// first use on every page, and the artwork has no ™, so the header adds it here as text, after the
+// map pin. Later copy on the same page (the home h1, the footer tagline) must NOT add a second one.
 import { Image } from 'astro:assets';
-import logo from '../assets/brand/n360-lockup-call-v2.svg';
+import logo from '../assets/brand/n360-logo-call-map.png';
 import { BUSINESS } from '../consts.ts';
 
 const NAV = [
@@ -29,7 +33,7 @@ const logoAlt = `${BUSINESS.name} logo: ${BUSINESS.phoneDisplay}. ${BUSINESS.tag
 <header class="site-header">
   <div class="bar">
     <a class="logo" href={`tel:${BUSINESS.phoneDial}`} aria-label={BUSINESS.phoneDisplay}>
-      <Image src={logo} alt={logoAlt} width={327} height={80} loading="eager" />
+      <Image src={logo} alt={logoAlt} width={281} height={80} densities={[1, 2, 3]} loading="eager" />
       <span class="tm" aria-hidden="true">™</span>
     </a>
 
@@ -85,18 +89,20 @@ const logoAlt = `${BUSINESS.name} logo: ${BUSINESS.phoneDisplay}. ${BUSINESS.tag
     flex: 0 0 auto;
     line-height: 0;
     border-radius: 6px;
+    padding-right: calc(var(--logo-h) * 0.06); /* room for the ™, which sits past the pin */
   }
   .logo img {
     display: block;
-    width: calc(var(--logo-h) * 2453 / 600); /* the SVG's own aspect ratio */
+    width: calc(var(--logo-h) * 844 / 240); /* the PNG's own aspect ratio */
     height: auto;
   }
-  /* ™ after "M.A.P." — placed in % of the logo box, so it scales with the artwork. */
+  /* Small superscript ™ after the map pin, top level with the M.A.P. capitals.
+     Placed in units of the logo height, so it scales with the artwork. */
   .tm {
     position: absolute;
-    left: 79.1%;
-    top: 56%;
-    font: 700 calc(var(--logo-h) * 0.13) / 1 var(--font-body);
+    left: calc(var(--logo-h) * 3.44);
+    top: calc(var(--logo-h) * 0.665);
+    font: 700 calc(var(--logo-h) * 0.12) / 1 var(--font-body);
     color: #fff;
     pointer-events: none;
   }
@@ -197,7 +203,8 @@ const logoAlt = `${BUSINESS.name} logo: ${BUSINESS.phoneDisplay}. ${BUSINESS.tag
   }
   /* Phone: nav collapses behind the menu button. */
   @media (max-width: 767.98px) {
-    .site-header { --logo-h: min(56px, calc((100vw - 140px) * 600 / 2453)); }
+    /* As tall as fits beside the Menu button (logo + ™ room = 3.58 x height), never above desktop. */
+    .site-header { --logo-h: min(80px, calc((100vw - 140px) / 3.58)); }
     .bar { flex-wrap: nowrap; padding: 10px 16px; gap: 12px; }
     .nav-desktop { display: none; }
     .nav-mobile { display: block; }
