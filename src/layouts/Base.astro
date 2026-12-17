@@ -13,7 +13,10 @@
 //   schema              extra JSON-LD blocks (Service, FAQPage), one <script> each.
 //
 // ™ rule: no ™ in <title>, meta, social cards, alt text or JSON-LD. They all use BUSINESS.name.
-// Google Analytics (kit Step 9) is added in its own step.
+// Google Analytics (kit Step 9): the kit's script, verbatim, at the end of <head>. ID G-GNMQ3C84Q7 is
+// the only allowed one (kit locked rule 9) and is the one the live ninja360.net pages load. It loads
+// only when location.hostname is exactly 'ninja360.net', so localhost and the pages.dev previews never
+// send hits (www.ninja360.net would not either). Lead tracking (generate_lead) is Phase 2.
 import '../styles/tokens.css';
 import { BUSINESS } from '../consts.ts';
 import { organization, localBusiness, breadcrumbList, type Crumb } from '../schema.ts';
@@ -74,6 +77,20 @@ const jsonLd = [
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@400;500;600;700&family=Alfa+Slab+One&display=swap" rel="stylesheet" />
   {jsonLd.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
+
+  <script is:inline>
+    if (location.hostname === 'ninja360.net') {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-GNMQ3C84Q7';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-GNMQ3C84Q7');
+    }
+  </script>
 </head>
 <body>
   <slot />
