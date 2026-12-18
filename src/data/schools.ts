@@ -28,9 +28,8 @@ export const TOURS: Record<'nkc' | 'miege' | 'wolpers', Tour> = {
     place: 'Roeland Park, KS',
     kind: 'Matterport 3D',
     blurb: 'A full 3D walkthrough. Drag to look around, click to step forward, and view the whole building as a dollhouse.',
-    // TODO(Tim): the Bishop Miege Matterport model id. It was not on the live page and is not in Drive or Gmail.
-    // Paste only the m= value, e.g. 'AbC123xyz'. The page shows a visible "link needed" box until this is filled.
-    matterport: '',
+    // Model id from Tim (12/18). Paste only the m= value from my.matterport.com/show/?m=...
+    matterport: 'S2h5AJc2P2n',
   },
   wolpers: {
     title: 'MU Dorm: Wolpers Hall',
