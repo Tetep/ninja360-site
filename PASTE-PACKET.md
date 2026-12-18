@@ -1528,51 +1528,81 @@ Publish order, top to bottom. For **each** page in GHL:
 ---
 
 ## 12. Work: Schools & Athletics
-- **Slug / path:** `/work/schools`  _(flat fallback: `work-schools`)_
+- **Slug / path:** `/schools`  _(live slug; root, not `/work/schools`)_
 - **SEO Title:** School & Athletic Virtual Tours | Kansas City
 - **Meta description:** School and athletic 360 tours and drone video in Kansas City. Campus walkthroughs for families and recruits.
-- **301:** /school-virtual-tours/ -> /work/schools
+- **301:** /school-virtual-tours/ -> /schools
+- **Step settings:** Header and Footer **unchecked** (a checked GHL header shows a second nav bar). Author meta blank or "Ninja 360 Digital Media". No `og:type` line in the step's custom head code (GHL adds its own).
+- **Rework 2026-12-18:** NKC Early Education Center first and large, Bishop Miege (Matterport) second, MU Wolpers Hall third, videos below; Book a call + Call 844-360-NINJA; brand orange `#FF6A00`.
 
 **Paste this into the Custom JS/HTML element:**
 
 ```html
+<!-- /schools  -  GHL SEO Title: School &amp; Athletic Virtual Tours | Kansas City
+     Meta: School and athletic 360 tours and drone video in Kansas City. Campus walkthroughs for families and recruits.
+     Keep nav+footer in this block, and UNCHECK Header and Footer in the GHL step settings
+     (a checked GHL header is what puts a second nav bar on the page). Paste into a Custom JS/HTML element.
+     Order (Tim, 12/18): NKC Early Education Center (showstopper) > Bishop Miege (Matterport) > MU Wolpers Hall > videos. -->
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-.n-section{padding:56px 0}
-.n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
-.n-eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--n-red);font-weight:800}
-.n-h1{font-size:clamp(28px,5vw,46px);line-height:1.08;margin:10px 0 14px;font-weight:800;letter-spacing:-.02em}
-.n-h2{font-size:clamp(22px,3vw,32px);font-weight:800;margin:0 0 10px}
-.n-lead{font-size:18px;color:#d4d7dd;max-width:720px}
-.n-sub{color:var(--n-muted);max-width:760px;font-size:16px}
-.n-btn{display:inline-block;background:var(--n-red);color:#fff;font-weight:700;padding:14px 26px;border-radius:8px;text-decoration:none;font-size:16px}
-.n-btn:hover{background:var(--n-red-dk)}
-.n-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:22px}
-.wc{background:#fff;border:1px solid var(--n-line);border-radius:12px;overflow:hidden}
-.wc-embed{aspect-ratio:16/9;width:100%;border:0;display:block;background:#000}
-.wc-body{padding:13px 15px}
-.wc-name{font-weight:800;font-size:16px;margin:0}
-.wc-city{color:var(--n-muted);font-size:13px;margin:2px 0 7px}
-.wc-badges span{display:inline-block;font-size:11px;font-weight:700;background:#f0f2f5;color:#3b454f;border-radius:20px;padding:3px 9px}
-@media(max-width:780px){.n-grid{grid-template-columns:1fr}}
+.n-wide{max-width:1280px;margin:0 auto;padding:0 22px}
+.n-section{padding:56px 0;background:var(--n-soft);color:var(--n-ink)}
+.n-white{background:#fff}
+.n-dark{background:var(--n-black);color:#fff}
+.n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0 56px}
+.n-eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--n-muted);font-weight:800;margin:0}
+.n-eyebrow:before{content:"";width:22px;height:3px;background:var(--n-red);flex:none}
+.n-hero .n-eyebrow,.n-dark .n-eyebrow{color:#d4d7dd}
+.n-h1{font-size:clamp(30px,5vw,50px);line-height:1.08;margin:12px 0 14px;font-weight:800;letter-spacing:-.02em;max-width:820px}
+.n-h2{font-size:clamp(24px,3.2vw,36px);line-height:1.15;font-weight:800;margin:8px 0 4px}
+.n-show .n-h2{font-size:clamp(30px,4.4vw,52px)}
+.n-lead{font-size:18px;color:#d4d7dd;max-width:720px;margin:0}
+.n-place{margin:0 0 16px;font-size:15px;color:var(--n-muted)}
+.n-dark .n-place{color:#c9ccd3}
+.n-cap{margin:12px 0 0;font-size:14px;color:var(--n-muted)}
+.n-dark .n-cap{color:#d4d7dd}
+.n-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:26px}
+.n-btn{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--n-red);color:#111;font-weight:700;padding:12px 26px;border-radius:8px;text-decoration:none;font-size:17px}
+.n-btn:hover{background:#ff7f26;color:#111}
+.n-link{color:#fff;font-weight:700;font-size:17px;text-decoration:underline;text-decoration-color:var(--n-red);text-decoration-thickness:2px;text-underline-offset:4px}
+.n-link:hover{color:#fff}
+.n-note{margin:16px 0 0;font-size:14px;color:#c9ccd3}
+.n-note a{color:#fff;text-decoration:underline;text-decoration-color:var(--n-red);text-underline-offset:3px}
+.n-show{padding:8px 0 64px}
+.n-frame{position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;border-radius:14px;background:#000;margin-top:8px}
+.n-frame.n-big{min-height:420px;max-height:82vh;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.n-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.n-vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px 22px;margin-top:24px}
+.n-vid{margin:0}
+.n-lite{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#000}
+.n-lite img{width:100%;height:100%;object-fit:cover;display:block}
+.n-lite iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.n-play{position:absolute;left:14px;bottom:14px;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--n-red);color:#111}
+.n-vid figcaption{margin-top:10px}
+.n-vid figcaption strong{display:block;font-size:16px;line-height:1.3;color:var(--n-ink)}
+.n-vid figcaption span{display:block;font-size:14px;color:var(--n-muted)}
+.n-center{text-align:center}
+.n-center .n-actions{justify-content:center}
+.n-center p.n-lead{margin:0 auto}
+@media(max-width:760px){.n-hero{padding:48px 0 36px}.n-frame.n-big{aspect-ratio:4/5;min-height:0;max-height:none}}
 </style>
 
 <!-- NAV -->
 <style>
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo{display:flex;align-items:center;gap:.28em;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-links a.nv-cta{background:#FF6A00;color:#111;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-links a.nv-cta:hover{background:#ff7f26;color:#111}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
-<nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+<nav class="nv-nav" aria-label="Main"><div class="nv-in">
+  <a class="nv-logo" href="/" aria-label="Ninja 360 Digital Media, home">NINJA <span>360</span></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -1583,54 +1613,105 @@ Publish order, top to bottom. For **each** page in GHL:
   </div>
 </div></nav>
 
+<!-- HERO -->
 <section class="n-hero"><div class="n-wrap">
   <p class="n-eyebrow">Our Work &middot; Schools &amp; Athletics</p>
-  <h1 class="n-h1">School &amp; Athletic Virtual Tours</h1>
+  <h1 class="n-h1">Let families walk through your school before they ever visit.</h1>
   <p class="n-lead">Give families and recruits a full walkthrough of your campus, facilities, and athletics &mdash; anytime, from anywhere.</p>
-  <a class="n-btn" href="https://ninja360.net/#section-JXWJCHUYEK" style="margin-top:22px">Get My Free Visibility Audit</a>
+  <div class="n-actions">
+    <a class="n-btn" href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
+    <a class="n-link" href="tel:+18443606465">Call 844-360-NINJA</a>
+  </div>
+  <p class="n-note">Or start with a <a href="https://ninja360.net/#section-JXWJCHUYEK">free visibility audit</a>.</p>
 </div></section>
 
-<section class="n-section"><div class="n-wrap">
-  <p class="n-eyebrow">Selected work</p>
-  <h2 class="n-h2">Schools &amp; Athletics we've put on the map</h2>
-  <div class="n-grid">
-      <article class="wc">
-        <iframe class="wc-embed" src="https://kuula.co/share/collection/7qhgl?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3" loading="lazy" allowfullscreen title="NKC Early Education Center 360 virtual tour - Ninja-360"></iframe>
-        <div class="wc-body"><h3 class="wc-name">NKC Early Education Center</h3><p class="wc-city">North Kansas City, MO</p><div class="wc-badges"><span>360 Tour</span></div></div>
-      </article>
-      <article class="wc">
-        <iframe class="wc-embed" src="https://kuula.co/share/collection/7cz0w?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3" loading="lazy" allowfullscreen title="MU Dorm &ndash; Wolpers Hall 360 virtual tour - Ninja-360"></iframe>
-        <div class="wc-body"><h3 class="wc-name">MU Dorm &ndash; Wolpers Hall</h3><p class="wc-city">Columbia, MO</p><div class="wc-badges"><span>360 Tour</span></div></div>
-      </article>
-      <article class="wc">
-        <iframe class="wc-embed" src="https://www.youtube.com/embed/8DvMYjNC21U" loading="lazy" allowfullscreen title="Sky View Over William Jewell College video - Ninja-360"></iframe>
-        <div class="wc-body"><h3 class="wc-name">Sky View Over William Jewell College</h3><p class="wc-city">Liberty, MO</p><div class="wc-badges"><span>Video</span></div></div>
-      </article>
-      <article class="wc">
-        <iframe class="wc-embed" src="https://www.youtube.com/embed/0AWe6tF-lkg" loading="lazy" allowfullscreen title="Nixa High School Stadium video - Ninja-360"></iframe>
-        <div class="wc-body"><h3 class="wc-name">Nixa High School Stadium</h3><p class="wc-city">Nixa, MO</p><div class="wc-badges"><span>Video</span></div></div>
-      </article>
-      <article class="wc">
-        <iframe class="wc-embed" src="https://www.youtube.com/embed/Y_jqPnfiQuo" loading="lazy" allowfullscreen title="Marshall Intermediate Grand Opening video - Ninja-360"></iframe>
-        <div class="wc-body"><h3 class="wc-name">Marshall Intermediate Grand Opening</h3><p class="wc-city">Marshall, MO</p><div class="wc-badges"><span>Video</span></div></div>
-      </article>
-      <article class="wc">
-        <iframe class="wc-embed" src="https://www.youtube.com/embed/WIPvwiAatEM" loading="lazy" allowfullscreen title="Marshall Intermediate &ndash; Drop-off video - Ninja-360"></iframe>
-        <div class="wc-body"><h3 class="wc-name">Marshall Intermediate &ndash; Drop-off</h3><p class="wc-city">Marshall, MO</p><div class="wc-badges"><span>Video</span></div></div>
-      </article>
-      <article class="wc">
-        <iframe class="wc-embed" src="https://www.youtube.com/embed/ttDP1DDXzC0" loading="lazy" allowfullscreen title="Spainhower Primary &ndash; Drop-off video - Ninja-360"></iframe>
-        <div class="wc-body"><h3 class="wc-name">Spainhower Primary &ndash; Drop-off</h3><p class="wc-city"></p><div class="wc-badges"><span>Video</span></div></div>
-      </article>
+<!-- 1. NKC Early Education Center (showstopper) -->
+<section class="n-dark n-show"><div class="n-wide">
+  <p class="n-eyebrow">Featured tour</p>
+  <h2 class="n-h2">NKC Early Education Center</h2>
+  <p class="n-place">Gladstone, MO &middot; 360&deg; tour</p>
+  <div class="n-frame n-big">
+    <iframe src="https://kuula.co/share/collection/7qhgl?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3" loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen" title="NKC Early Education Center 360 virtual tour - Ninja 360"></iframe>
+  </div>
+  <p class="n-cap">Tap or drag to look around.</p>
+</div></section>
+
+<!-- 2. Bishop Miege High School (Matterport) -->
+<section class="n-section n-white"><div class="n-wrap">
+  <p class="n-eyebrow">Matterport 3D tour</p>
+  <h2 class="n-h2">Bishop Miege High School</h2>
+  <p class="n-place">Roeland Park, KS</p>
+  <div class="n-frame">
+    <iframe src="https://my.matterport.com/show/?m=S2h5AJc2P2n" loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen" title="Bishop Miege High School Matterport 3D tour - Ninja 360"></iframe>
   </div>
 </div></section>
 
-<section class="n-section" style="background:var(--n-black);color:#fff;text-align:center"><div class="n-wrap">
-  <p class="n-eyebrow">See what your customers see</p>
-  <h2 class="n-h2" style="color:#fff">Want this for your business?</h2>
-  <p class="n-lead" style="margin:0 auto 22px">Start with a free visibility audit.</p>
-  <a class="n-btn" href="https://ninja360.net/#section-JXWJCHUYEK">Get My Free Visibility Audit</a>
+<!-- 3. MU Dorm - Wolpers Hall -->
+<section class="n-section"><div class="n-wrap">
+  <p class="n-eyebrow">360&deg; tour</p>
+  <h2 class="n-h2">MU Dorm &ndash; Wolpers Hall</h2>
+  <p class="n-place">Columbia, MO</p>
+  <div class="n-frame">
+    <iframe src="https://kuula.co/share/collection/7cz0w?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3" loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen" title="MU Dorm - Wolpers Hall 360 virtual tour - Ninja 360"></iframe>
+  </div>
 </div></section>
+
+<!-- 4. Videos (thumbnail first; the player loads when someone presses play) -->
+<section class="n-section n-white"><div class="n-wrap">
+  <p class="n-eyebrow">Campus video</p>
+  <h2 class="n-h2">Aerial and campus video</h2>
+  <div class="n-vgrid">
+    <figure class="n-vid">
+      <a class="n-lite" href="https://www.youtube.com/watch?v=8DvMYjNC21U" data-yt="8DvMYjNC21U" data-title="Sky View Over William Jewell College video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Sky View Over William Jewell College, Liberty, MO"><img src="https://i.ytimg.com/vi/8DvMYjNC21U/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
+      <figcaption><strong>Sky View Over William Jewell College</strong><span>Liberty, MO</span></figcaption>
+    </figure>
+    <figure class="n-vid">
+      <a class="n-lite" href="https://www.youtube.com/watch?v=0AWe6tF-lkg" data-yt="0AWe6tF-lkg" data-title="Nixa High School Stadium video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Nixa High School Stadium, Nixa, MO"><img src="https://i.ytimg.com/vi/0AWe6tF-lkg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
+      <figcaption><strong>Nixa High School Stadium</strong><span>Nixa, MO</span></figcaption>
+    </figure>
+    <figure class="n-vid">
+      <a class="n-lite" href="https://www.youtube.com/watch?v=Y_jqPnfiQuo" data-yt="Y_jqPnfiQuo" data-title="Marshall Intermediate Grand Opening video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Marshall Intermediate Grand Opening, Marshall, MO"><img src="https://i.ytimg.com/vi/Y_jqPnfiQuo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
+      <figcaption><strong>Marshall Intermediate Grand Opening</strong><span>Marshall, MO</span></figcaption>
+    </figure>
+    <figure class="n-vid">
+      <a class="n-lite" href="https://www.youtube.com/watch?v=WIPvwiAatEM" data-yt="WIPvwiAatEM" data-title="Marshall Intermediate - Drop-off video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Marshall Intermediate Drop-off, Marshall, MO"><img src="https://i.ytimg.com/vi/WIPvwiAatEM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
+      <figcaption><strong>Marshall Intermediate &ndash; Drop-off</strong><span>Marshall, MO</span></figcaption>
+    </figure>
+    <figure class="n-vid">
+      <a class="n-lite" href="https://www.youtube.com/watch?v=ttDP1DDXzC0" data-yt="ttDP1DDXzC0" data-title="Spainhower Primary - Drop-off video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Spainhower Primary Drop-off, Marshall, MO"><img src="https://i.ytimg.com/vi/ttDP1DDXzC0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
+      <figcaption><strong>Spainhower Primary &ndash; Drop-off</strong><span>Marshall, MO</span></figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<!-- CLOSE -->
+<section class="n-section n-dark n-center"><div class="n-wrap">
+  <h2 class="n-h2" style="color:#fff">Let's look at your buildings together.</h2>
+  <p class="n-lead" style="margin-top:10px">Book a 30-minute call, or call us and we'll take it from there.</p>
+  <div class="n-actions">
+    <a class="n-btn" href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
+    <a class="n-link" href="tel:+18443606465">Call 844-360-NINJA</a>
+  </div>
+  <p class="n-note">Prefer email? <a href="mailto:info@ninja360.net">info@ninja360.net</a>. Or start with a <a href="https://ninja360.net/#section-JXWJCHUYEK">free visibility audit</a>.</p>
+</div></section>
+
+<script>
+/* Click-to-play: swap the thumbnail for the YouTube player. Without JS the card is a plain link to YouTube. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a.n-lite[data-yt]') : null;
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+  e.preventDefault();
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?autoplay=1&rel=0&playsinline=1';
+  f.title = a.getAttribute('data-title') || 'Video';
+  f.allow = 'autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  f.setAttribute('allowfullscreen', '');
+  var box = document.createElement('div');
+  box.className = 'n-lite';
+  box.appendChild(f);
+  a.parentNode.replaceChild(box, a);
+});
+</script>
 
 <!-- FOOTER -->
 <style>
@@ -1640,19 +1721,21 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA <span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
       <a href="tel:+18443606465">(844) 360-6465</a>
+      <a href="mailto:info@ninja360.net">info@ninja360.net</a>
+      <a href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
-      <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
+      <span style="display:block;margin:6px 0;font-size:14px">Gladstone, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
       <a href="https://www.facebook.com/KCNinja360">Facebook</a>
       <a href="https://www.instagram.com/kcninja360/">Instagram</a>
@@ -1661,7 +1744,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
+  <div class="nf-bottom">&copy; Ninja 360 Digital Media. All rights reserved.</div>
 </footer>
 ```
 
