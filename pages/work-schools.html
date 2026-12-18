@@ -1,14 +1,15 @@
 <!-- /schools  -  GHL SEO Title: School &amp; Athletic Virtual Tours | Kansas City
      Meta: School and athletic 360 tours and drone video in Kansas City. Campus walkthroughs for families and recruits.
-     NO NAV in this block: the live page keeps the site nav (n360-nav) as its own Custom HTML element above this one.
-     The footer stays in this block. Paste into the page's second Custom JS/HTML element.
+     BODY ONLY. No nav and no footer here: both come from components/site-header.html and
+     components/site-footer.html. Do not paste this file; paste dist/schools.html (body + shared footer)
+     into the page's second Custom JS/HTML element. Rebuild with: python3 scripts/build.py
      Order (Tim, 12/18): NKC Early Education Center (showstopper) > Bishop Miege (Matterport) > MU Wolpers Hall > videos. -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap');
 /* GHL wrapper of the live /schools step (section > rows > columns): remove its box and padding so the
    nav and the page run edge to edge. The id belongs to that step; if the step is rebuilt it does nothing. */
 #section-V47lNoSyX7,#section-V47lNoSyX7 .c-row,#section-V47lNoSyX7 .c-column,#section-V47lNoSyX7 .inner{padding:0!important;margin:0!important;max-width:none!important;width:100%!important}
-.n-hero,.n-section,.n-show,.nf-foot{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.5}
+.n-hero,.n-section,.n-show{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.5}
 .n-h1,.n-h2{font-family:'Playfair Display',Georgia,serif}
 :root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
@@ -165,37 +166,3 @@ document.addEventListener('click', function (e) {
   a.parentNode.replaceChild(box, a);
 });
 </script>
-
-<!-- FOOTER -->
-<style>
-.nf-foot{background:#23262b;color:#cfd3d9;padding:44px 0 18px}
-.nf-in{max-width:1080px;margin:0 auto;padding:0 22px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
-.nf-foot a{color:#cfd3d9;text-decoration:none;font-size:14px}
-.nf-foot a:hover{color:#fff}
-.nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
-.nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
-.nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
-@media(max-width:780px){.nf-in{grid-template-columns:1fr}.nf-col a{margin:0;padding:13px 0;font-size:15px}}
-</style>
-<footer class="nf-foot">
-  <div class="nf-in">
-    <div class="nf-brand"><b>NINJA <span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
-    <div class="nf-col"><p class="nf-h">Explore</p><a href="/">Home</a><a href="/about">About</a><a href="/work">Work</a><a href="/services">Services</a><a href="/how-it-works">How It Works</a><a href="/pricing">Pricing</a><a href="/contact">Contact</a></div>
-    <div class="nf-col">
-      <p class="nf-h">Contact</p>
-      <a href="tel:+18443606465">(844) 360-6465</a>
-      <a href="mailto:info@ninja360.net">info@ninja360.net</a>
-      <a href="https://links.ninja360.net/widget/bookings/ninja360-strategy">Book a call</a>
-      <a href="https://ninja360.net/free-audit">Free Visibility Audit</a>
-      <span style="display:block;margin:6px 0;font-size:14px">Gladstone, MO</span>
-      <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/ninja360net">Facebook</a>
-      <a href="https://www.instagram.com/ninja360net">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
-      <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
-    </div>
-  </div>
-  <div class="nf-bottom">&copy; Ninja 360 Digital Media. All rights reserved.</div>
-</footer>
