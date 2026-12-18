@@ -2,6 +2,7 @@
 // (ninja360.net/schools, 12/2026) except where marked.
 //
 // To add a video: append to VIDEOS (YouTube id, title, place). To add a tour: add to TOURS.
+// NKC EEC: the building is at Gladstone, MO (North Kansas City Schools district; verified 12/18 against the district/state listings).
 // Spainhower's place was blank on the live page; Marshall, MO is from the Marshall School
 // District's own listing (Spainhower Primary, K-2). Tim: confirm that is the building you filmed.
 
@@ -17,7 +18,7 @@ export interface Tour {
 export const TOURS: Record<'nkc' | 'miege' | 'wolpers', Tour> = {
   nkc: {
     title: 'NKC Early Education Center',
-    place: 'North Kansas City, MO',
+    place: 'Gladstone, MO',
     kind: '360° tour',
     blurb: 'Open it and look around. Tap a spot to move from room to room, the way a parent would on a visit.',
     kuula: '7qhgl',
