@@ -34,6 +34,10 @@ export const NAV = [
 // The one call-to-action: the header shows it as the orange button, the footer as its last link.
 export const AUDIT_CTA = { href: '/free-audit', label: 'Free Visibility Audit' };
 
+// Book-a-call: the 30-minute booking calendar the audit confirmation email already uses (GHL widget).
+// One place to change it if the calendar moves.
+export const BOOK_CALL = { href: 'https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd', label: 'Book a call' };
+
 export const BRAND = {
   orange: '#FF6A00',
   charcoal: '#31343B',

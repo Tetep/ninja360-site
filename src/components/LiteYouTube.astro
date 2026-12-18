@@ -1,0 +1,64 @@
+---
+// Click-to-play YouTube card: a thumbnail and play button that swap to the privacy-enhanced
+// youtube-nocookie player on click. A grid of these loads no YouTube iframes until someone plays one.
+// Works without JavaScript too: the card is a real link to the video on YouTube.
+// Page props: id (YouTube id), title (accessible name and alt context), place (shown under the title).
+import { ytThumb, ytWatch } from '../data/schools.ts';
+
+interface Props {
+  id: string;
+  title: string;
+  place?: string;
+}
+const { id, title, place } = Astro.props;
+---
+<figure class="lite-card">
+  <a class="lite" href={ytWatch(id)} data-yt={id} data-title={title} target="_blank" rel="noopener"
+     aria-label={`Play video: ${title}${place ? `, ${place}` : ''}`}>
+    <img src={ytThumb(id)} alt="" width="480" height="360" loading="lazy" decoding="async" />
+    <span class="play" aria-hidden="true">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z" /></svg>
+    </span>
+  </a>
+  <figcaption>
+    <strong>{title}</strong>
+    {place && <span>{place}</span>}
+  </figcaption>
+</figure>
+
+<script>
+  document.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a.lite[data-yt]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    const id = a.dataset.yt!;
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+    frame.title = a.dataset.title || 'Video';
+    frame.allow = 'autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allowFullscreen = true;
+    const box = document.createElement('div');
+    box.className = 'lite playing';
+    box.appendChild(frame);
+    a.replaceWith(box);
+    frame.focus();
+  });
+</script>
+
+<style is:global>
+  .lite-card { margin: 0; }
+  .lite-card figcaption { margin-top: 10px; display: grid; gap: 2px; }
+  .lite-card figcaption strong { font-size: 16px; line-height: 1.3; }
+  .lite-card figcaption span { font-size: 14px; color: #5a5e66; }
+  .lite { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: #000; }
+  .lite img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease, opacity 0.2s; opacity: 0.92; }
+  .lite:hover img { transform: scale(1.04); opacity: 1; }
+  .lite .play {
+    position: absolute; left: 14px; bottom: 14px; width: 48px; height: 48px; border-radius: 50%;
+    display: grid; place-items: center; background: var(--orange); color: #111;
+  }
+  .lite:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  .lite.playing iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  @media (prefers-reduced-motion: reduce) { .lite img { transition: none; } .lite:hover img { transform: none; } }
+</style>
