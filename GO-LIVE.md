@@ -172,6 +172,31 @@ Use `data/redirects.csv`. Cloudflare → **Rules → Redirect Rules**, 301 each 
 
 ---
 
+## Status 2026-12-18 — shared header/footer sweep, Schools rework
+
+**Live now (checked against ninja360.net on 12/18):**
+- Home, Work and Schools carry one shared header (`components/site-header.html`) and one shared footer
+  (`components/site-footer.html`). The older `components/nav.html` and `components/footer.html` are superseded.
+- Schools (`/schools`) is the reworked page: NKC Early Education Center (large), Bishop Miege (Matterport),
+  MU Wolpers Hall, then the videos. `pages/work-schools.html` and `pages/work.html` are body-only;
+  `python3 scripts/build.py` adds the footer and writes `dist/`. `dist/schools.html`, `dist/work.html`,
+  `dist/header.html` and `dist/footer.html` were byte-identical to the live elements when checked.
+- Book a call goes to `https://links.ninja360.net/widget/bookings/ninja360-strategy`.
+
+**Open:**
+- Home's body elements are not mirrored here yet (`pages/home.html` is the old version).
+- SEO titles in GHL still say "Ninja-360": Home ("... | Ninja-360 Local Visibility") and Work ("... | Ninja-360").
+  Home also has one "Ninja-360" in body copy.
+- The site-wide schema in the funnel head code still has `"name": "Ninja-360 Digital Media"` and the old social handles.
+- The other pages (about, how-it-works, services, pricing, restaurants and the rest of the work pages) still have
+  their old nav and footer.
+- Footer social links other than LinkedIn use the `ninja360net` handles; not confirmed to open.
+- Schools, waiting on Tim: a quote from a school (name and title), and confirmation of the "what a school gets"
+  claims (draft is in the Astro mock, PR #27). Confirm Spainhower is the building filmed.
+- Next: /restaurants "Step inside" tour wall (handoff from Murdoch, 12/18). 32 cards (28 Kuula tours + 4 films)
+  in three rows by metro. Media is on branch `astro/work-54th-street` under `public/media/54th-street/`; the
+  section file is with Tim. Then put the shared header and footer on that page and check it on a phone.
+
 ## Still-open content (non-blocking)
 - Tim's headshot on `/about` (upload to GHL media, drop into the marked box).
 - KPI / Key-Person-of-Influence content pass for About + How-It-Works (run the `ninja360-kpi-builder` skill).
