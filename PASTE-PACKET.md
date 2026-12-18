@@ -1582,6 +1582,8 @@ Publish order, top to bottom. For **each** page in GHL:
 .n-frame.n-big{min-height:420px;max-height:82vh;box-shadow:0 18px 50px rgba(0,0,0,.45)}
 .n-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
 .n-vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px 22px;margin-top:24px}
+.n-group{font-family:inherit;font-size:17px;line-height:1.35;font-weight:700;color:var(--n-ink);margin:34px 0 0}
+.n-vgrid-b{margin-top:14px}
 .n-vid{margin:0}
 .n-lite{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#000}
 .n-lite img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block}
@@ -1601,7 +1603,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 <!-- HERO -->
 <section class="n-hero"><div class="n-wrap">
-  <p class="n-eyebrow">Our Work &middot; Schools &amp; Athletics</p>
+  <p class="n-eyebrow">School virtual tours &middot; Kansas City</p>
   <h1 class="n-h1">Let families walk through your school before they ever visit.</h1>
   <p class="n-lead">Give families and recruits a full walkthrough of your campus, facilities, and athletics &mdash; anytime, from anywhere.</p>
   <div class="n-actions">
@@ -1631,7 +1633,7 @@ Publish order, top to bottom. For **each** page in GHL:
   <div class="n-frame">
     <iframe src="https://my.matterport.com/show/?m=S2h5AJc2P2n" loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen" title="Bishop Miege High School Matterport 3D tour - Ninja 360"></iframe>
   </div>
-  <p class="n-cap">Located in Roeland Park, KS. Created during COVID so families could tour the school online instead of in person.</p>
+  <p class="n-cap">Located in Roeland Park, KS. Lets families tour the school online without an in-person visit.</p>
 </div></section>
 
 <!-- 3. MU Dorm - Wolpers Hall -->
@@ -1658,17 +1660,20 @@ Publish order, top to bottom. For **each** page in GHL:
       <a class="n-lite" href="https://www.youtube.com/watch?v=0AWe6tF-lkg" data-yt="0AWe6tF-lkg" data-title="Nixa High School Stadium video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Nixa High School Stadium, Nixa, MO"><img src="https://i.ytimg.com/vi/0AWe6tF-lkg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
       <figcaption><strong>Nixa High School Stadium</strong><span>Nixa, MO</span></figcaption>
     </figure>
+  </div>
+  <h3 class="n-group">Marshall School District: new school opening and marketing.</h3>
+  <div class="n-vgrid n-vgrid-b">
     <figure class="n-vid">
       <a class="n-lite" href="https://www.youtube.com/watch?v=Y_jqPnfiQuo" data-yt="Y_jqPnfiQuo" data-title="Marshall Intermediate Grand Opening video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Marshall Intermediate Grand Opening, Marshall, MO"><img src="https://i.ytimg.com/vi/Y_jqPnfiQuo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
-      <figcaption><strong>Marshall Intermediate Grand Opening</strong><span>Marshall, MO</span><span>Marshall School District: new school opening and marketing.</span></figcaption>
+      <figcaption><strong>Marshall Intermediate Grand Opening</strong><span>Marshall, MO</span></figcaption>
     </figure>
     <figure class="n-vid">
       <a class="n-lite" href="https://www.youtube.com/watch?v=WIPvwiAatEM" data-yt="WIPvwiAatEM" data-title="Marshall Intermediate - Drop-off video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Marshall Intermediate Drop-off, Marshall, MO"><img src="https://i.ytimg.com/vi/WIPvwiAatEM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
-      <figcaption><strong>Marshall Intermediate &ndash; Drop-off</strong><span>Marshall, MO</span><span>Marshall School District: new school opening and marketing.</span></figcaption>
+      <figcaption><strong>Marshall Intermediate &ndash; Drop-off</strong><span>Marshall, MO</span></figcaption>
     </figure>
     <figure class="n-vid">
       <a class="n-lite" href="https://www.youtube.com/watch?v=ttDP1DDXzC0" data-yt="ttDP1DDXzC0" data-title="Spainhower Primary - Drop-off video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Spainhower Primary Drop-off, Marshall, MO"><img src="https://i.ytimg.com/vi/ttDP1DDXzC0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
-      <figcaption><strong>Spainhower Primary &ndash; Drop-off</strong><span>Marshall, MO</span><span>Marshall School District: new school opening and marketing.</span></figcaption>
+      <figcaption><strong>Spainhower Primary &ndash; Drop-off</strong><span>Marshall, MO</span></figcaption>
     </figure>
   </div>
 </div></section>
@@ -1717,7 +1722,7 @@ document.addEventListener('click', function (e) {
 <footer class="nf-foot">
   <div class="nf-in">
     <div class="nf-brand"><b>NINJA <span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
-    <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/contact">Contact</a></div>
+    <div class="nf-col"><p class="nf-h">Explore</p><a href="/">Home</a><a href="/about">About</a><a href="/work">Work</a><a href="/services">Services</a><a href="/how-it-works">How It Works</a><a href="/pricing">Pricing</a><a href="/contact">Contact</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
       <a href="tel:+18443606465">(844) 360-6465</a>
