@@ -1,0 +1,51 @@
+<!-- SITE HEADER  -  one header for every page (Home, Work, Schools first; sweep of 2026-12-18).
+     Paste into its own Custom JS/HTML element at the very top of the page. Remove any older nav
+     (n360-nav or nv-nav) from the page so there is only this one.
+     Logo: Tim's GHL Media file transparent-ninja-banner-with-map-pin.png (do not swap for another copy).
+     Brand: charcoal #31343B, orange #FF6A00, Poppins. No Portfolio link (Tim, 12/18). No JavaScript. -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
+/* GHL wraps this element in section > row > column boxes with padding. Zero only the boxes that hold the header. */
+[id^="section-"]:has(.nx-head),[id^="section-"]:has(.nx-head) div:has(.nx-head){padding:0!important;margin:0!important;max-width:none!important;width:100%!important;min-height:0!important}
+.nx-head,.nx-head *{box-sizing:border-box}
+.nx-head{position:fixed;top:0;left:0;right:0;z-index:9999;background:#31343B;border-bottom:1px solid rgba(255,255,255,.10);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.2}
+.nx-space{height:72px;background:#31343B}
+.nx-bar{max-width:1240px;margin:0 auto;height:72px;padding:0 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;position:relative}
+.nx-logo{display:flex;align-items:center;flex:none;text-decoration:none}
+.nx-logo img{display:block;height:56px;width:auto;max-width:none}
+.nx-toggle{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.nx-burger{display:none;flex:none;width:48px;height:48px;border-radius:8px;align-items:center;justify-content:center;color:#fff;cursor:pointer}
+.nx-links{display:flex;align-items:center;gap:22px}
+.nx-links a{color:#E7E9EE;text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
+.nx-links a:hover,.nx-links a:focus-visible{color:#fff;text-decoration:underline;text-decoration-color:#FF6A00;text-decoration-thickness:2px;text-underline-offset:6px}
+.nx-links a.nx-cta{background:#FF6A00;color:#111;font-weight:700;padding:11px 18px;border-radius:8px;text-decoration:none}
+.nx-links a.nx-cta:hover,.nx-links a.nx-cta:focus-visible{background:#ff7f26;color:#111;text-decoration:none}
+.nx-toggle:focus-visible+.nx-burger,.nx-head a:focus-visible{outline:2px solid #FF6A00;outline-offset:3px}
+@media(max-width:1020px){
+  .nx-space,.nx-bar{height:64px}
+  .nx-logo img{height:48px}
+  .nx-burger{display:flex}
+  .nx-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#31343B;border-top:1px solid rgba(255,255,255,.10);border-bottom:3px solid #FF6A00;padding:6px 0 14px;max-height:calc(100vh - 64px);overflow:auto}
+  .nx-toggle:checked~.nx-links{display:flex}
+  .nx-links a{display:flex;align-items:center;min-height:48px;padding:0 22px;font-size:16px}
+  .nx-links a.nx-cta{margin:8px 22px 0;justify-content:center;min-height:48px}
+}
+</style>
+<div class="nx-space" aria-hidden="true"></div>
+<nav class="nx-head" aria-label="Main"><div class="nx-bar">
+  <a class="nx-logo" href="https://ninja360.net/" aria-label="Ninja 360 Digital Media, home">
+    <img src="https://files.leadconnectorhq.com/file/6afe094e2c672846863250a5/transparent-ninja-banner-with-map-pin.png" alt="Ninja 360 Digital Media. Call 844-360-NINJA. We put you on the M.A.P." width="2139" height="735" decoding="async">
+  </a>
+  <input class="nx-toggle" type="checkbox" id="nxToggle" aria-label="Open menu">
+  <label class="nx-burger" for="nxToggle"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+  <div class="nx-links">
+    <a href="https://ninja360.net/">Home</a>
+    <a href="https://ninja360.net/how-it-works">How It Works</a>
+    <a href="https://ninja360.net/work">Work</a>
+    <a href="https://ninja360.net/services">Services</a>
+    <a href="https://ninja360.net/pricing">Pricing</a>
+    <a href="https://ninja360.net/about">About</a>
+    <a href="https://ninja360.net/contact">Contact</a>
+    <a class="nx-cta" href="https://ninja360.net/free-audit">Free Audit</a>
+  </div>
+</div></nav>
