@@ -1563,10 +1563,11 @@ Publish order, top to bottom. For **each** page in GHL:
 .n-dark .n-place{color:#c9ccd3}
 .n-cap{margin:12px 0 0;font-size:14px;color:var(--n-muted)}
 .n-dark .n-cap{color:#d4d7dd}
+.n-cap+.n-cap{margin-top:4px}
 .n-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:26px}
 .n-btn{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--n-red);color:#111;font-weight:700;padding:12px 26px;border-radius:8px;text-decoration:none;font-size:17px}
 .n-btn:hover{background:#ff7f26;color:#111}
-.n-link{color:#fff;font-weight:700;font-size:17px;text-decoration:underline;text-decoration-color:var(--n-red);text-decoration-thickness:2px;text-underline-offset:4px}
+.n-link{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:700;font-size:17px;text-decoration:underline;text-decoration-color:var(--n-red);text-decoration-thickness:2px;text-underline-offset:4px}
 .n-link:hover{color:#fff}
 .n-note{margin:16px 0 0;font-size:14px;color:#c9ccd3}
 .n-note a{color:#fff;text-decoration:underline;text-decoration-color:var(--n-red);text-underline-offset:3px}
@@ -1577,7 +1578,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .n-vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px 22px;margin-top:24px}
 .n-vid{margin:0}
 .n-lite{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#000}
-.n-lite img{width:100%;height:100%;object-fit:cover;display:block}
+.n-lite img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block}
 .n-lite iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
 .n-play{position:absolute;left:14px;bottom:14px;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--n-red);color:#111}
 .n-vid figcaption{margin-top:10px}
@@ -1586,7 +1587,10 @@ Publish order, top to bottom. For **each** page in GHL:
 .n-center{text-align:center}
 .n-center .n-actions{justify-content:center}
 .n-center p.n-lead{margin:0 auto}
-@media(max-width:760px){.n-hero{padding:48px 0 36px}.n-frame.n-big{aspect-ratio:4/5;min-height:0;max-height:none}}
+@media(max-width:760px){.n-hero{padding:48px 0 36px}.n-section{padding:44px 0}.n-wrap,.n-wide{padding:0 18px}.n-frame{aspect-ratio:1/1}.n-frame.n-big{aspect-ratio:4/5;min-height:0;max-height:none}.n-vgrid{grid-template-columns:1fr}}
+@media(max-height:520px){.n-frame,.n-frame.n-big{aspect-ratio:16/9;min-height:0;max-height:86vh}}
+@supports not (aspect-ratio:1/1){.n-frame,.n-lite{height:0;padding-top:56.25%}.n-frame.n-big{min-height:0;max-height:none}
+@media(max-width:760px){.n-frame{padding-top:100%}.n-frame.n-big{padding-top:125%}}}
 </style>
 
 <!-- HERO -->
@@ -1609,6 +1613,7 @@ Publish order, top to bottom. For **each** page in GHL:
   <div class="n-frame n-big">
     <iframe src="https://kuula.co/share/collection/7qhgl?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3" loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen" title="NKC Early Education Center 360 virtual tour - Ninja 360"></iframe>
   </div>
+  <p class="n-cap">Located in Gladstone, MO. Virtual tour and marketing tool provided to the North Kansas City School District.</p>
   <p class="n-cap">Tap or drag to look around.</p>
 </div></section>
 
@@ -1620,6 +1625,7 @@ Publish order, top to bottom. For **each** page in GHL:
   <div class="n-frame">
     <iframe src="https://my.matterport.com/show/?m=S2h5AJc2P2n" loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen" title="Bishop Miege High School Matterport 3D tour - Ninja 360"></iframe>
   </div>
+  <p class="n-cap">Located in Roeland Park, KS. Created during COVID so families could tour the school online instead of in person.</p>
 </div></section>
 
 <!-- 3. MU Dorm - Wolpers Hall -->
@@ -1630,6 +1636,7 @@ Publish order, top to bottom. For **each** page in GHL:
   <div class="n-frame">
     <iframe src="https://kuula.co/share/collection/7cz0w?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3" loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen" title="MU Dorm - Wolpers Hall 360 virtual tour - Ninja 360"></iframe>
   </div>
+  <p class="n-cap">Located in Columbia, MO. University of Missouri residence hall.</p>
 </div></section>
 
 <!-- 4. Videos (thumbnail first; the player loads when someone presses play) -->
@@ -1647,15 +1654,15 @@ Publish order, top to bottom. For **each** page in GHL:
     </figure>
     <figure class="n-vid">
       <a class="n-lite" href="https://www.youtube.com/watch?v=Y_jqPnfiQuo" data-yt="Y_jqPnfiQuo" data-title="Marshall Intermediate Grand Opening video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Marshall Intermediate Grand Opening, Marshall, MO"><img src="https://i.ytimg.com/vi/Y_jqPnfiQuo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
-      <figcaption><strong>Marshall Intermediate Grand Opening</strong><span>Marshall, MO</span></figcaption>
+      <figcaption><strong>Marshall Intermediate Grand Opening</strong><span>Marshall, MO</span><span>Marshall School District: new school opening and marketing.</span></figcaption>
     </figure>
     <figure class="n-vid">
       <a class="n-lite" href="https://www.youtube.com/watch?v=WIPvwiAatEM" data-yt="WIPvwiAatEM" data-title="Marshall Intermediate - Drop-off video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Marshall Intermediate Drop-off, Marshall, MO"><img src="https://i.ytimg.com/vi/WIPvwiAatEM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
-      <figcaption><strong>Marshall Intermediate &ndash; Drop-off</strong><span>Marshall, MO</span></figcaption>
+      <figcaption><strong>Marshall Intermediate &ndash; Drop-off</strong><span>Marshall, MO</span><span>Marshall School District: new school opening and marketing.</span></figcaption>
     </figure>
     <figure class="n-vid">
       <a class="n-lite" href="https://www.youtube.com/watch?v=ttDP1DDXzC0" data-yt="ttDP1DDXzC0" data-title="Spainhower Primary - Drop-off video - Ninja 360" target="_blank" rel="noopener" aria-label="Play video: Spainhower Primary Drop-off, Marshall, MO"><img src="https://i.ytimg.com/vi/ttDP1DDXzC0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="n-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></a>
-      <figcaption><strong>Spainhower Primary &ndash; Drop-off</strong><span>Marshall, MO</span></figcaption>
+      <figcaption><strong>Spainhower Primary &ndash; Drop-off</strong><span>Marshall, MO</span><span>Marshall School District: new school opening and marketing.</span></figcaption>
     </figure>
   </div>
 </div></section>
@@ -1699,7 +1706,7 @@ document.addEventListener('click', function (e) {
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
-@media(max-width:780px){.nf-in{grid-template-columns:1fr}}
+@media(max-width:780px){.nf-in{grid-template-columns:1fr}.nf-col a{margin:0;padding:13px 0;font-size:15px}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
@@ -1717,7 +1724,7 @@ document.addEventListener('click', function (e) {
       <a href="https://www.instagram.com/ninja360net">Instagram</a>
       <a href="https://www.youtube.com/@ninja360net">YouTube</a>
       <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
-      <a href="https://www.linkedin.com/company/ninja360net">LinkedIn</a>
+      <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
   <div class="nf-bottom">&copy; Ninja 360 Digital Media. All rights reserved.</div>
