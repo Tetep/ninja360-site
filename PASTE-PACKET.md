@@ -1532,7 +1532,8 @@ Publish order, top to bottom. For **each** page in GHL:
 - **SEO Title:** School & Athletic Virtual Tours | Kansas City
 - **Meta description:** School and athletic 360 tours and drone video in Kansas City. Campus walkthroughs for families and recruits.
 - **301:** /school-virtual-tours/ -> /schools
-- **Step settings:** Header and Footer **unchecked** (a checked GHL header shows a second nav bar). Author meta blank or "Ninja 360 Digital Media". No `og:type` line in the step's custom head code (GHL adds its own).
+- **Page layout (live, checked 12/18):** two Custom HTML elements. The first is the site nav (`n360-nav`, same as home, pricing and restaurants); its brand text must read "NINJA 360 Digital Media". The second is the block below, which has no nav of its own.
+- **Step settings:** Author meta blank or "Ninja 360 Digital Media". No `og:type` line in the step's custom head code (GHL adds its own).
 - **Rework 2026-12-18:** NKC Early Education Center first and large, Bishop Miege (Matterport) second, MU Wolpers Hall third, videos below; Book a call + Call 844-360-NINJA; brand orange `#FF6A00`.
 
 **Paste this into the Custom JS/HTML element:**
@@ -1540,8 +1541,8 @@ Publish order, top to bottom. For **each** page in GHL:
 ```html
 <!-- /schools  -  GHL SEO Title: School &amp; Athletic Virtual Tours | Kansas City
      Meta: School and athletic 360 tours and drone video in Kansas City. Campus walkthroughs for families and recruits.
-     Keep nav+footer in this block, and UNCHECK Header and Footer in the GHL step settings
-     (a checked GHL header is what puts a second nav bar on the page). Paste into a Custom JS/HTML element.
+     NO NAV in this block: the live page keeps the site nav (n360-nav) as its own Custom HTML element above this one.
+     The footer stays in this block. Paste into the page's second Custom JS/HTML element.
      Order (Tim, 12/18): NKC Early Education Center (showstopper) > Bishop Miege (Matterport) > MU Wolpers Hall > videos. -->
 <style>
 :root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
@@ -1588,31 +1589,6 @@ Publish order, top to bottom. For **each** page in GHL:
 @media(max-width:760px){.n-hero{padding:48px 0 36px}.n-frame.n-big{aspect-ratio:4/5;min-height:0;max-height:none}}
 </style>
 
-<!-- NAV -->
-<style>
-.nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
-.nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.nv-logo{display:flex;align-items:center;gap:.28em;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF6A00}
-.nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
-.nv-links a:hover{color:#fff}
-.nv-links a.nv-cta{background:#FF6A00;color:#111;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-links a.nv-cta:hover{background:#ff7f26;color:#111}
-@media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
-</style>
-<nav class="nv-nav" aria-label="Main"><div class="nv-in">
-  <a class="nv-logo" href="/" aria-label="Ninja 360 Digital Media, home">NINJA <span>360</span></a>
-  <div class="nv-links">
-    <a href="/how-it-works">How It Works</a>
-    <a href="/work">Work</a>
-    <a href="/services">Services</a>
-    <a href="/pricing">Pricing</a>
-    <a href="/about">About</a>
-    <a class="nv-cta" href="https://ninja360.net/#section-JXWJCHUYEK">Free Audit</a>
-  </div>
-</div></nav>
-
 <!-- HERO -->
 <section class="n-hero"><div class="n-wrap">
   <p class="n-eyebrow">Our Work &middot; Schools &amp; Athletics</p>
@@ -1622,7 +1598,7 @@ Publish order, top to bottom. For **each** page in GHL:
     <a class="n-btn" href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
     <a class="n-link" href="tel:+18443606465">Call 844-360-NINJA</a>
   </div>
-  <p class="n-note">Or start with a <a href="https://ninja360.net/#section-JXWJCHUYEK">free visibility audit</a>.</p>
+  <p class="n-note">Or start with a <a href="https://ninja360.net/free-audit">free visibility audit</a>.</p>
 </div></section>
 
 <!-- 1. NKC Early Education Center (showstopper) -->
@@ -1692,7 +1668,7 @@ Publish order, top to bottom. For **each** page in GHL:
     <a class="n-btn" href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
     <a class="n-link" href="tel:+18443606465">Call 844-360-NINJA</a>
   </div>
-  <p class="n-note">Prefer email? <a href="mailto:info@ninja360.net">info@ninja360.net</a>. Or start with a <a href="https://ninja360.net/#section-JXWJCHUYEK">free visibility audit</a>.</p>
+  <p class="n-note">Prefer email? <a href="mailto:info@ninja360.net">info@ninja360.net</a>. Or start with a <a href="https://ninja360.net/free-audit">free visibility audit</a>.</p>
 </div></section>
 
 <script>
@@ -1728,20 +1704,20 @@ document.addEventListener('click', function (e) {
 <footer class="nf-foot">
   <div class="nf-in">
     <div class="nf-brand"><b>NINJA <span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
-    <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
+    <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/contact">Contact</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
       <a href="tel:+18443606465">(844) 360-6465</a>
       <a href="mailto:info@ninja360.net">info@ninja360.net</a>
       <a href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
-      <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
+      <a href="https://ninja360.net/free-audit">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Gladstone, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
-      <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
+      <a href="https://www.linkedin.com/company/ninja360net">LinkedIn</a>
     </div>
   </div>
   <div class="nf-bottom">&copy; Ninja 360 Digital Media. All rights reserved.</div>
