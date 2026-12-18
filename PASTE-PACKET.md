@@ -1607,7 +1607,7 @@ Publish order, top to bottom. For **each** page in GHL:
   <h1 class="n-h1">Let families walk through your school before they ever visit.</h1>
   <p class="n-lead">Give families and recruits a full walkthrough of your campus, facilities, and athletics &mdash; anytime, from anywhere.</p>
   <div class="n-actions">
-    <a class="n-btn" href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
+    <a class="n-btn" href="https://links.ninja360.net/widget/bookings/ninja360-strategy">Book a call</a>
     <a class="n-link" href="tel:+18443606465">Call 844-360-NINJA</a>
   </div>
   <p class="n-note">Or start with a <a href="https://ninja360.net/free-audit">free visibility audit</a>.</p>
@@ -1683,7 +1683,7 @@ Publish order, top to bottom. For **each** page in GHL:
   <h2 class="n-h2" style="color:#fff">Let's look at your buildings together.</h2>
   <p class="n-lead" style="margin-top:10px">Book a 30-minute call, or call us and we'll take it from there.</p>
   <div class="n-actions">
-    <a class="n-btn" href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
+    <a class="n-btn" href="https://links.ninja360.net/widget/bookings/ninja360-strategy">Book a call</a>
     <a class="n-link" href="tel:+18443606465">Call 844-360-NINJA</a>
   </div>
   <p class="n-note">Prefer email? <a href="mailto:info@ninja360.net">info@ninja360.net</a>. Or start with a <a href="https://ninja360.net/free-audit">free visibility audit</a>.</p>
@@ -1727,7 +1727,7 @@ document.addEventListener('click', function (e) {
       <p class="nf-h">Contact</p>
       <a href="tel:+18443606465">(844) 360-6465</a>
       <a href="mailto:info@ninja360.net">info@ninja360.net</a>
-      <a href="https://links.ninja360.net/widget/booking/UFXx63AO1Q3X2j0UAXSd">Book a call</a>
+      <a href="https://links.ninja360.net/widget/bookings/ninja360-strategy">Book a call</a>
       <a href="https://ninja360.net/free-audit">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Gladstone, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
