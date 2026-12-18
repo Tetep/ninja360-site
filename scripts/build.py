@@ -13,7 +13,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 header = (root / "components/site-header.html").read_text()
 footer = (root / "components/site-footer.html").read_text()
 # slug -> body file. Add a page here once its body has no nav or footer of its own.
-PAGES = {"schools": "pages/work-schools.html"}
+PAGES = {"schools": "pages/work-schools.html", "work": "pages/work.html"}
 dist = root / "dist"; dist.mkdir(exist_ok=True)
 (dist / "header.html").write_text(header)
 (dist / "footer.html").write_text(footer)
