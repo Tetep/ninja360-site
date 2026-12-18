@@ -1545,6 +1545,12 @@ Publish order, top to bottom. For **each** page in GHL:
      The footer stays in this block. Paste into the page's second Custom JS/HTML element.
      Order (Tim, 12/18): NKC Early Education Center (showstopper) > Bishop Miege (Matterport) > MU Wolpers Hall > videos. -->
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap');
+/* GHL wrapper of the live /schools step (section > rows > columns): remove its box and padding so the
+   nav and the page run edge to edge. The id belongs to that step; if the step is rebuilt it does nothing. */
+#section-V47lNoSyX7,#section-V47lNoSyX7 .c-row,#section-V47lNoSyX7 .c-column,#section-V47lNoSyX7 .inner{padding:0!important;margin:0!important;max-width:none!important;width:100%!important}
+.n-hero,.n-section,.n-show,.nf-foot{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.5}
+.n-h1,.n-h2{font-family:'Playfair Display',Georgia,serif}
 :root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-wide{max-width:1280px;margin:0 auto;padding:0 22px}
