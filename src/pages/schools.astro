@@ -1,0 +1,225 @@
+---
+// /schools: the schools sales page (rebuild of the live GHL page ninja360.net/schools).
+// Order, per Tim (12/18): NKC Early Education Center as the showstopper (very large), Bishop Miege
+// (Matterport) second, MU Wolpers Hall third, then a grid of school videos, then what a school gets
+// and a book-a-call close.
+//
+// Brand/NAP: "Ninja 360 Digital Media"; tel:+18443606465 for the link, "Call 844-360-NINJA" as the label.
+// Option B: no street address anywhere on the page.
+// ™: no "Ninja 360" in the visible copy, so the footer keeps the page's one ™ (the header logo has the M.A.P. one).
+// Buttons: dark text on orange (white on #FF6A00 is under 3:1), same as the header's audit button.
+import Page from '../layouts/Page.astro';
+import LiteYouTube from '../components/LiteYouTube.astro';
+import { AUDIT_CTA, BOOK_CALL, BUSINESS } from '../consts.ts';
+import { TOURS, VIDEOS, kuulaSrc, matterportSrc } from '../data/schools.ts';
+
+const tel = `tel:${BUSINESS.phoneDial}`;
+const miegeReady = Boolean(TOURS.miege.matterport);
+if (!miegeReady) console.warn('[schools] Bishop Miege Matterport id is empty (src/data/schools.ts). The page shows a "link needed" box.');
+
+const GET = [
+  { tag: 'Tour', title: 'A walkable 360° tour', body: 'Families look around room by room, from a phone, a laptop or a front-office kiosk. No appointment, no parking, no schedule.' },
+  { tag: 'Google', title: 'Published where parents search', body: 'Your tour goes onto your Google listing, so a parent searching for your school can step inside before they ever call.' },
+  { tag: 'Website', title: 'Embedded on your own site', body: 'One link or embed on your admissions or enrollment page, and a QR code for the flyer, the open house and the front door.' },
+  { tag: 'Video', title: 'Aerial and campus video', body: 'Drone and ground video of the building, the grounds, drop-off and the big day, ready for your site, social and local news.' },
+];
+const STEPS = [
+  { n: '1', title: 'Make', body: 'We come to the building, capture it, and shoot the video. We work around your school day.' },
+  { n: '2', title: 'Amplify', body: 'We publish the tour to Google and give you the links, embeds and QR codes.' },
+  { n: '3', title: 'Promote', body: 'Your tour is live where families look. Updates and new angles are easy to add when the building changes.' },
+];
+const FAQ = [
+  { q: 'Do you work with early childhood and Head Start centers?', a: 'Yes. The North Kansas City Early Education Center tour above is an early-learning building, and the same approach fits any classroom-based program. Tell us how many sites you run and we will plan one clear process for all of them.' },
+  { q: 'Will you disrupt class time?', a: 'We schedule around your day and can capture before or after hours. We tell you in advance which rooms and areas we need.' },
+  { q: 'Can we show the tour on our own website?', a: 'Yes. You get a link and an embed for your site, plus a QR code for printed materials.' },
+  { q: 'Do you cover more than one building?', a: 'Yes. A district or a multi-site organization can have every building captured the same way, so the tours look like one family.' },
+];
+---
+<Page
+  title="School Virtual Tours in Kansas City | 360° Tours & Drone Video | Ninja 360"
+  description="Let families walk through your school before they visit. 360° and Matterport tours plus aerial video for Kansas City-area schools. Book a call or dial 1-844-360-6465."
+  path="/schools"
+  breadcrumb={[{ name: 'Our Work', path: '/work' }, { name: 'Schools', path: '/schools' }]}
+  schema={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    },
+  ]}
+>
+  <!-- 1. Hero -->
+  <section class="section dark hero">
+    <div class="wrap">
+      <p class="eyebrow">Schools &amp; early education</p>
+      <h1 class="page-h1">Let families walk through your school before they ever visit.</h1>
+      <p class="lead">From early education centers to high school campuses, we build 360° tours and aerial video that families can explore from a phone. On Google, on your website, on a QR code.</p>
+      <div class="actions">
+        <a class="btn" href={BOOK_CALL.href}>{BOOK_CALL.label}</a>
+        <a class="textlink" href={tel}>{BUSINESS.phoneDisplay}</a>
+      </div>
+      <p class="note">Takes 30 minutes. We will look at your buildings and tell you what we would capture.</p>
+    </div>
+  </section>
+
+  <!-- 2. Showstopper: NKC Early Education Center -->
+  <section class="section dark show" aria-labelledby="nkc-h">
+    <div class="wide">
+      <p class="eyebrow">Step inside</p>
+      <h2 id="nkc-h">{TOURS.nkc.title}</h2>
+      <p class="place">{TOURS.nkc.place} · {TOURS.nkc.kind}</p>
+      <div class="frame big">
+        <iframe src={kuulaSrc(TOURS.nkc.kuula!)} loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen"
+          title={`${TOURS.nkc.title}, 360° virtual tour`}></iframe>
+      </div>
+      <p class="caption">{TOURS.nkc.blurb}</p>
+    </div>
+  </section>
+
+  <!-- 3. Bishop Miege (Matterport) -->
+  <section class="section white" aria-labelledby="miege-h">
+    <div class="wrap">
+      <div class="tour-head">
+        <div>
+          <p class="eyebrow">Matterport 3D</p>
+          <h2 id="miege-h">{TOURS.miege.title}</h2>
+          <p class="place">{TOURS.miege.place} · {TOURS.miege.kind}</p>
+        </div>
+        <p class="blurb">{TOURS.miege.blurb}</p>
+      </div>
+      {miegeReady ? (
+        <div class="frame">
+          <iframe src={matterportSrc(TOURS.miege.matterport!)} loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen"
+            title={`${TOURS.miege.title}, Matterport 3D tour`}></iframe>
+        </div>
+      ) : (
+        <div class="frame missing" role="note">
+          <p><strong>Bishop Miege Matterport link needed.</strong></p>
+          <p>Paste the model id into <code>src/data/schools.ts</code> (TOURS.miege.matterport). This box disappears when it is set.</p>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <!-- 4. MU Wolpers Hall -->
+  <section class="section" aria-labelledby="wolpers-h">
+    <div class="wrap">
+      <div class="tour-head">
+        <div>
+          <p class="eyebrow">Residence hall</p>
+          <h2 id="wolpers-h">{TOURS.wolpers.title}</h2>
+          <p class="place">{TOURS.wolpers.place} · {TOURS.wolpers.kind}</p>
+        </div>
+        <p class="blurb">{TOURS.wolpers.blurb}</p>
+      </div>
+      <div class="frame">
+        <iframe src={kuulaSrc(TOURS.wolpers.kuula!)} loading="lazy" allowfullscreen allow="xr-spatial-tracking; fullscreen"
+          title={`${TOURS.wolpers.title}, 360° virtual tour`}></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Videos -->
+  <section class="section white" aria-labelledby="videos-h">
+    <div class="wrap">
+      <p class="eyebrow">Campus video</p>
+      <h2 id="videos-h">See it from the air and from the curb</h2>
+      <p class="sub">Aerial and ground video of campuses, stadiums, grand openings and the morning drop-off line.</p>
+      <div class="vgrid">
+        {VIDEOS.map((v) => <LiteYouTube id={v.id} title={v.title} place={v.place} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. What a school gets -->
+  <section class="section" aria-labelledby="get-h">
+    <div class="wrap">
+      <p class="eyebrow">What your school gets</p>
+      <h2 id="get-h">One shoot. Four ways families find you.</h2>
+      <div class="cards">
+        {GET.map((c) => (
+          <div class="card"><p class="tag">{c.tag}</p><h3>{c.title}</h3><p>{c.body}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. How it works -->
+  <section class="section white" aria-labelledby="how-h">
+    <div class="wrap narrow">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-h">Make it. Amplify it. Promote it.</h2>
+      <ol class="mapsteps">
+        {STEPS.map((s) => (
+          <li><span class="n" aria-hidden="true">{s.n}</span><div><h3>{s.title}</h3><p>{s.body}</p></div></li>
+        ))}
+      </ol>
+      <div class="faq">
+        {FAQ.map((f) => (
+          <details><summary>{f.q}</summary><p>{f.a}</p></details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Close -->
+  <section class="section dark" aria-labelledby="close-h">
+    <div class="wrap narrow center">
+      <p class="eyebrow">Ready when you are</p>
+      <h2 id="close-h">Let's look at your buildings together.</h2>
+      <p class="sub">Book a 30-minute call, or call us and we will pick it up from there.</p>
+      <div class="actions">
+        <a class="btn" href={BOOK_CALL.href}>{BOOK_CALL.label}</a>
+        <a class="textlink" href={tel}>{BUSINESS.phoneDisplay}</a>
+      </div>
+      <p class="note">Prefer email? <a class="inline" href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>. Or start with a <a class="inline" href={AUDIT_CTA.href}>free visibility audit</a>.</p>
+    </div>
+  </section>
+</Page>
+
+<style>
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 26px;
+    background: var(--orange); color: #111; font-weight: 700; font-size: 17px; border-radius: 8px; text-decoration: none;
+  }
+  .btn:hover { background: #ff7f26; }
+  .btn:focus-visible, .inline:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .inline { color: #fff; text-decoration-color: var(--orange); text-underline-offset: 3px; }
+
+  .hero { padding: 72px 0 56px; }
+  .hero .actions { margin-top: 28px; }
+
+  /* Showstopper: wider than the 1080 content column, and tall. */
+  .show { padding: 8px 0 64px; }
+  .wide { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+  .show h2 { margin: 0 0 4px; font-size: clamp(30px, 4.4vw, 52px); }
+  .place { margin: 0 0 16px; font-size: 15px; color: #c9ccd3; }
+  .white .place, .section:not(.dark):not(.white) .place { color: #5a5e66; }
+  .frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 14px; background: #000; margin-top: 8px; }
+  .frame.big { aspect-ratio: 16 / 9; min-height: 420px; max-height: 82vh; width: 100%; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); }
+  .frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .show .caption { max-width: 760px; color: #d6d8dd; }
+  .frame.missing {
+    display: grid; place-content: center; gap: 6px; padding: 24px; text-align: center; aspect-ratio: 16 / 9;
+    background: #fff7ef; border: 3px dashed var(--orange); color: var(--charcoal);
+  }
+  .frame.missing p { margin: 0; }
+
+  .tour-head { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 40px; align-items: end; margin-bottom: 8px; }
+  .tour-head h2 { margin: 0 0 4px; }
+  .tour-head .blurb { margin: 0 0 16px; color: #4b4f57; }
+
+  .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 26px 22px; margin-top: 26px; }
+
+  .mapsteps { list-style: none; margin: 26px 0 8px; padding: 0; display: grid; gap: 20px; }
+  .mapsteps li { display: grid; grid-template-columns: 52px 1fr; gap: 18px; align-items: start; }
+  .mapsteps .n { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--charcoal); color: #fff; font: 900 22px/1 var(--font-head); border-bottom: 4px solid var(--orange); }
+  .mapsteps h3 { margin: 4px 0 4px; }
+  .mapsteps p { margin: 0; color: #3f434a; }
+
+  @media (max-width: 760px) {
+    .tour-head { grid-template-columns: 1fr; }
+    .frame.big { aspect-ratio: 4 / 5; min-height: 0; max-height: none; }
+    .hero { padding: 48px 0 36px; }
+  }
+</style>
