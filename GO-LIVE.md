@@ -172,6 +172,26 @@ Use `data/redirects.csv`. Cloudflare → **Rules → Redirect Rules**, 301 each 
 
 ---
 
+## Status 2026-12-19 — /restaurants view ticker
+
+Tim asked for an old-time counter on `/restaurants` in place of the "5.5M+ Google Views" stat tile.
+
+- **Block:** `components/view-ticker.html` (one self-contained element, id `vtick`). Counts once from
+  `data-from` to `data-to` (millions) over `data-secs` seconds when scrolled into view, then stops and shows
+  the "+". Without JavaScript, or with reduced motion on, it shows the final number and does not move.
+  To reuse on another page, change those three values and the label text.
+- **On `/restaurants`:** set to 4 → 100 over 15 seconds. The stats row is three tiles (32 · 4 · 5); the
+  ticker band sits right under it. Label: "Views across Google and social media".
+- **Basis for the number (Tim, 12/19):** 5.5M Google views is the verified figure. 100 million is Tim's
+  estimate of total reach including 54th Street's own social posts; 54th Street has not given a number.
+  The "Verified proof" line under the tour wall and the page description still say 5.5 million+ Google views.
+- **Paste file for GoHighLevel:** `ghl/restaurants-body.html` is the page's body element as live on 12/19
+  with the ticker added (same as `src/fragments/restaurants-body.html`, but with the GHL media URLs).
+- **Not live until pasted:** this repo cannot change GoHighLevel. Paste the file into the body element of
+  the `/restaurants` step, save and publish.
+
+---
+
 ## Still-open content (non-blocking)
 - Tim's headshot on `/about` (upload to GHL media, drop into the marked box).
 - KPI / Key-Person-of-Influence content pass for About + How-It-Works (run the `ninja360-kpi-builder` skill).

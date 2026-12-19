@@ -98,12 +98,88 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)retu
 setInterval(function(){if(!st.isConnected)return;var o=cards.shift(),v=o.querySelector('video');o.className='hc-cd out';setTimeout(function(){if(v)v.pause();o.remove()},1700);cards.push(make(C[k++%C.length]));lay()},7000);})();
 </script>
 
-  <div class="stats">
+  <div class="stats s3">
     <div class="s"><div class="num"><span class="o">32</span></div><div class="lbl">Locations Captured</div></div>
     <div class="s"><div class="num">4</div><div class="lbl">States &middot; MO&middot;KS&middot;IL&middot;TX</div></div>
     <div class="s"><div class="num">5</div><div class="lbl">Metro Markets</div></div>
-    <div class="s"><div class="num"><span class="o">5.5M+</span></div><div class="lbl">Google Views</div></div>
   </div>
+  <!-- stats row is three across now: the views tile became the ticker below (2026-12-19) -->
+  <style>#n54 .stats.s3{grid-template-columns:repeat(3,1fr)}@media(max-width:860px){#n54 .stats.s3 .s{padding:22px 8px}#n54 .stats.s3 .s:nth-child(2){border-right:1px solid var(--line)}}</style>
+<!-- ===== VIEW TICKER V01 (2026-12-19) =====
+     Old-time mechanical counter. Counts once from data-from to data-to (millions) over data-secs seconds
+     when it scrolls into view, then stops and lights the "+".
+     Reuse on another page: change data-from / data-to / data-secs and the label text. One per page (id vtick).
+     No JavaScript or reduced motion: shows the final number, no animation. -->
+<style>
+#vtick,#vtick *{box-sizing:border-box;margin:0;padding:0}
+#vtick{--vt-orange:#FF6A00;--vt-cell:clamp(46px,11vw,104px);background:#0c0f15;border-bottom:1px solid rgba(255,255,255,.10);padding:clamp(26px,5vw,48px) 16px clamp(24px,4.4vw,42px);text-align:center;font-family:'Poppins',system-ui,Arial,sans-serif;color:#e9ebf0;overflow:hidden}
+#vtick .vt-kick{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;color:var(--vt-orange);margin-bottom:clamp(14px,2.4vw,22px)}
+#vtick .vt-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:clamp(10px,2.4vw,26px)}
+/* the housing */
+#vtick .vt-box{position:relative;display:inline-flex;padding:calc(var(--vt-cell)*.13);border-radius:calc(var(--vt-cell)*.14);background:linear-gradient(180deg,#5a5e68 0%,#31343B 18%,#1d2026 82%,#3d4048 100%);box-shadow:0 1px 0 rgba(255,255,255,.28) inset,0 -2px 0 rgba(0,0,0,.6) inset,0 18px 40px rgba(0,0,0,.55)}
+#vtick .vt-win{position:relative;display:flex;gap:calc(var(--vt-cell)*.045);padding:calc(var(--vt-cell)*.045);border-radius:calc(var(--vt-cell)*.07);background:#050608;box-shadow:0 2px 6px rgba(0,0,0,.9) inset}
+#vtick .vt-reel{position:relative;display:block;width:calc(var(--vt-cell)*.74);height:var(--vt-cell);overflow:hidden;border-radius:calc(var(--vt-cell)*.05);background:#15171c}
+#vtick .vt-strip{display:block;will-change:transform}
+#vtick .vt-strip b{display:block;height:var(--vt-cell);line-height:var(--vt-cell);font-family:'Alfa Slab One','Rockwell','Georgia',serif;font-weight:400;font-size:calc(var(--vt-cell)*.74);color:#f6efe0;text-align:center;text-shadow:0 2px 0 rgba(0,0,0,.55);position:relative;top:-.045em}
+/* drum shading: dark at the top and bottom edge, a soft highlight through the middle */
+#vtick .vt-reel::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.22) 20%,rgba(255,255,255,.07) 46%,rgba(255,255,255,0) 56%,rgba(0,0,0,.24) 80%,rgba(0,0,0,.84) 100%)}
+#vtick .vt-unit{position:relative;font-family:'Alfa Slab One','Rockwell','Georgia',serif;font-size:calc(var(--vt-cell)*.62);line-height:1;color:#fff;letter-spacing:.01em;text-transform:uppercase;white-space:nowrap}
+#vtick .vt-plus{color:var(--vt-orange);transition:opacity .5s ease,transform .5s cubic-bezier(.2,1.6,.4,1);display:inline-block}
+#vtick.vt-run .vt-plus{opacity:0;transform:scale(.4)}
+#vtick .vt-lbl{margin-top:clamp(12px,2vw,18px);font-size:clamp(13px,1.6vw,16px);font-weight:500;color:#aab0bd}
+#vtick .vt-lbl strong{color:#fff;font-weight:600}
+@media(max-width:520px){#vtick .vt-row{flex-direction:column;gap:12px}#vtick{--vt-cell:clamp(64px,21vw,84px)}#vtick .vt-unit{font-size:calc(var(--vt-cell)*.5)}#vtick .vt-plus{position:absolute;left:100%;top:0}}
+</style>
+<div id="vtick" data-from="4" data-to="100" data-secs="15">
+  <div class="vt-kick">And counting</div>
+  <div class="vt-row">
+    <div class="vt-box" role="img" aria-label="More than 100 million views">
+      <div class="vt-win" aria-hidden="true">
+        <span class="vt-reel"><span class="vt-strip"><b>1</b></span></span>
+        <span class="vt-reel"><span class="vt-strip"><b>0</b></span></span>
+        <span class="vt-reel"><span class="vt-strip"><b>0</b></span></span>
+      </div>
+    </div>
+    <div class="vt-unit" aria-hidden="true">Million<span class="vt-plus">+</span></div>
+  </div>
+  <p class="vt-lbl"><strong>Views</strong> across Google and social media</p>
+</div>
+<script>
+(function(){
+  var el=document.getElementById('vtick');if(!el||el.getAttribute('data-on'))return;el.setAttribute('data-on','1');
+  var from=parseFloat(el.getAttribute('data-from'))||0,to=parseFloat(el.getAttribute('data-to'))||100,
+      dur=(parseFloat(el.getAttribute('data-secs'))||15)*1000,
+      reels=[].slice.call(el.querySelectorAll('.vt-strip')),n=reels.length;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return; /* leave the final number showing */
+  /* each strip holds 0-9 and a second 0, so a wheel can roll from 9 round to 0 */
+  reels.forEach(function(s){var h='';for(var i=0;i<=10;i++)h+='<b>'+(i%10)+'</b>';s.innerHTML=h});
+  function show(v){ /* v can sit between two whole numbers while a wheel is mid-roll */
+    var whole=Math.floor(v),frac=v-whole,carry=true;
+    for(var i=n-1;i>=0;i--){
+      var p=Math.pow(10,n-1-i),d=Math.floor(whole/p)%10;
+      reels[i].style.transform='translateY('+(-(d+(carry?frac:0))*100/11)+'%)';
+      carry=carry&&d===9; /* the next wheel only moves while this one rolls 9 to 0 */
+    }
+  }
+  show(from);el.classList.add('vt-run');
+  function run(){
+    var t0=performance.now();
+    (function frame(now){
+      var p=Math.min(1,(now-t0)/dur),
+          v=from+(to-from)*(1-Math.pow(1-p,1.6)),            /* quick at first, slowing into the stop */
+          whole=Math.floor(v),f=Math.min(1,(v-whole)/0.5);    /* each count snaps over in the first half of its beat: the tick */
+      f=1-Math.pow(1-f,3);
+      if(p<1){show(Math.min(to,whole+f));requestAnimationFrame(frame)}
+      else{show(to);el.classList.remove('vt-run')}
+    })(t0);
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();run()}})},{threshold:.6});
+    io.observe(el.querySelector('.vt-box'));
+  }else run();
+})();
+</script>
+<!-- ===== /view ticker ===== -->
 
 <!-- ===== STEP INSIDE: 54th Street tour wall V04 (12/18) ===== -->
 <!-- 54th Street tour wall V04 (scoped build of the approved V03). Built 2026-12-18 by BUILD from Murdoch's V03 drop-in.
