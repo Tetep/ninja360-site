@@ -1,0 +1,23 @@
+---
+// /restaurants: the 54th Street Grill case study, ported from the live GHL page as Tim published it
+// on 12/18 (V05): hero C (live tour cards dealt over a street map, each with its state + pin), stats,
+// the 32-location tour wall, How we did it, On camera, CTA.
+//
+// The body is the live GHL body element, unchanged except that its media comes from this site's
+// public/media/54th-street/ instead of GHL Media Storage. It is generated, not hand-edited:
+// _handoff/tour-wall/build/rework.py writes out/astro-restaurants-body-V05.html, copied here as
+// src/fragments/restaurants-body.html. Header and footer come from Page, as on every page.
+//
+// Copy: the hero headline is two lines. Tim removed its third line on 12/18 and will choose a new one.
+// ™: the visible copy says "Ninja 360" without "Digital Media", so the footer keeps its ™.
+import Page from '../layouts/Page.astro';
+import body from '../fragments/restaurants-body.html?raw';
+---
+<Page
+  title="54th Street Grill — 32-Location Case Study | Ninja 360"
+  description="Ninja 360 captured and published the visibility media for all 32 54th Street Grill locations across 4 states — 5.5M+ cumulative Google views."
+  path="/restaurants"
+  breadcrumb={[{ name: 'Restaurants', path: '/restaurants' }]}
+>
+  <Fragment set:html={body} />
+</Page>
