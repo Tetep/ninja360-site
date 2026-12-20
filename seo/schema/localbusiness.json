@@ -8,10 +8,10 @@
   "areaServed": [ { "@type": "City", "name": "Gladstone, MO" }, { "@type": "Place", "name": "Kansas City metro (MO/KS)" } ],
   "address": { "@type": "PostalAddress", "addressLocality": "Gladstone", "addressRegion": "MO", "addressCountry": "US" },
   "sameAs": [
-    "https://www.facebook.com/KCNinja360",
-    "https://www.instagram.com/kcninja360/",
-    "https://www.youtube.com/@ninja360vr",
-    "https://www.tiktok.com/@ninja360digitalma",
+    "https://www.facebook.com/ninja360net",
+    "https://www.instagram.com/ninja360net",
+    "https://www.youtube.com/@ninja360net",
+    "https://www.tiktok.com/@ninja360net",
     "https://www.linkedin.com/company/ninja360/"
   ]
 }
