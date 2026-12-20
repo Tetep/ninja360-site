@@ -205,7 +205,7 @@ Publish order, top to bottom. For **each** page in GHL:
 <section class="n-section"><div class="n-wrap">
 
   <div class="row" style="border-top:0">
-    <img src="https://files.leadconnectorhq.com/file/6b281a384654d871791032c0/ninja-360-white-belt-badge-v02.webp" alt="Ninja-360 Make - White Belt">
+    <img src="https://files.leadconnectorhq.com/file/6b28217bb5461a1d58e501f3/ninja-360-white-belt-badge-v03.webp" alt="Ninja-360 Make - White Belt">
     <div>
       <p class="st">01 - Make</p>
       <h3>We Make Your Business Look Its Best<span class="belt">White Belt</span></h3>
@@ -214,7 +214,7 @@ Publish order, top to bottom. For **each** page in GHL:
   </div>
 
   <div class="row">
-    <img src="https://files.leadconnectorhq.com/file/6b281a389e14be218e159433/ninja-360-brown-belt-badge-v02.webp" alt="Ninja-360 Amplify - Brown Belt">
+    <img src="https://files.leadconnectorhq.com/file/6b28217b9e14be218e16b669/ninja-360-brown-belt-badge-v03.webp" alt="Ninja-360 Amplify - Brown Belt">
     <div>
       <p class="st">02 - Amplify</p>
       <h3>We Get You Showing Up on Google<span class="belt">Brown Belt</span></h3>
@@ -223,7 +223,7 @@ Publish order, top to bottom. For **each** page in GHL:
   </div>
 
   <div class="row">
-    <img src="https://files.leadconnectorhq.com/file/6b281a384654d871791032cb/ninja-360-black-belt-map-master-badge-v02.webp" alt="Ninja-360 Promote - Black Belt">
+    <img src="https://files.leadconnectorhq.com/file/6b28217b0fa10ffa2cfdee40/ninja-360-black-belt-map-master-badge-v03.webp" alt="Ninja-360 Promote - Black Belt">
     <div>
       <p class="st">03 - Promote</p>
       <h3>We Keep You Visible &amp; Top of Search<span class="belt">Black Belt</span></h3>
@@ -471,7 +471,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
       <!-- WHITE BELT -->
       <div class="n-card" style="display:flex;flex-direction:column">
-        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b281a384654d871791032c0/ninja-360-white-belt-badge-v02.webp" alt="Ninja-360 White Belt" width="96" height="96">
+        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b28217bb5461a1d58e501f3/ninja-360-white-belt-badge-v03.webp" alt="Ninja-360 White Belt" width="96" height="96">
         <p class="step">White Belt</p>
         <h3 class="n-h2" style="font-size:22px;margin:4px 0">Get on the map</h3>
         <p style="margin:6px 0 2px"><strong style="font-size:30px">$99</strong><span style="color:var(--n-muted)">/month</span></p>
@@ -488,7 +488,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <!-- BROWN BELT (anchor) -->
       <div class="n-card" style="display:flex;flex-direction:column;border:2px solid var(--n-red);position:relative">
         <span style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--n-red);color:#fff;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:4px 12px;border-radius:20px">Build fee waived</span>
-        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b281a389e14be218e159433/ninja-360-brown-belt-badge-v02.webp" alt="Ninja-360 Brown Belt" width="96" height="96">
+        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b28217b9e14be218e16b669/ninja-360-brown-belt-badge-v03.webp" alt="Ninja-360 Brown Belt" width="96" height="96">
         <p class="step">Brown Belt</p>
         <h3 class="n-h2" style="font-size:22px;margin:4px 0">Grow &amp; get chosen</h3>
         <p style="margin:6px 0 2px"><strong style="font-size:30px">$499</strong><span style="color:var(--n-muted)">/month</span></p>
@@ -506,7 +506,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <!-- BLACK BELT -->
       <div class="n-card" style="display:flex;flex-direction:column;background:var(--n-black);color:#fff">
         <span style="display:inline-block;background:var(--n-red);color:#fff;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:20px;width:max-content">Build fee waived</span>
-        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b281a384654d871791032cb/ninja-360-black-belt-map-master-badge-v02.webp" alt="Ninja-360 Black Belt" width="96" height="96">
+        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b28217b0fa10ffa2cfdee40/ninja-360-black-belt-map-master-badge-v03.webp" alt="Ninja-360 Black Belt" width="96" height="96">
         <p class="step" style="margin-top:10px">Black Belt</p>
         <h3 class="n-h2" style="font-size:22px;margin:4px 0;color:#fff">Own your market</h3>
         <p style="margin:6px 0 2px"><strong style="font-size:30px">$999</strong><span style="color:#aeb6c0">/month</span></p>
