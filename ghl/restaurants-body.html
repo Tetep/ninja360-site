@@ -105,9 +105,11 @@ setInterval(function(){if(!st.isConnected)return;var o=cards.shift(),v=o.querySe
   </div>
   <!-- stats row is three across now: the views tile became the ticker below (2026-12-19) -->
   <style>#n54 .stats.s3{grid-template-columns:repeat(3,1fr)}@media(max-width:860px){#n54 .stats.s3 .s{padding:22px 8px}#n54 .stats.s3 .s:nth-child(2){border-right:1px solid var(--line)}}</style>
-<!-- ===== VIEW TICKER V03 (2026-12-20) =====
+<!-- ===== VIEW TICKER V04 (2026-12-21) =====
      Old-time mechanical odometer showing the whole number, down to the ones wheel.
-     When it scrolls into view it starts at data-from and climbs to data-to over data-secs: the low wheels spin
+     V04 (Tim, 12/21): starts as soon as the page loads (no waiting for a scroll), runs 60 seconds instead of 300,
+     and the box stays centred (the "+" hangs off its right edge).
+     On load it starts at data-from and climbs to data-to over data-secs: the low wheels spin
      fast, everything slows down, and the last data-ticks counts tick over one at a time on the ones wheel
      (those take the final 4 seconds).
      Then it stops and lights the "+".
@@ -129,21 +131,21 @@ setInterval(function(){if(!st.isConnected)return;var o=cards.shift(),v=o.querySe
 /* drum shading: dark at the top and bottom edge, a soft highlight through the middle */
 #vtick .vt-reel::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.22) 20%,rgba(255,255,255,.07) 46%,rgba(255,255,255,0) 56%,rgba(0,0,0,.24) 80%,rgba(0,0,0,.84) 100%)}
 #vtick .vt-sep{display:block;width:calc(var(--vt-cell)*.2);font-family:'Alfa Slab One','Georgia',serif;font-size:calc(var(--vt-cell)*.55);line-height:1;color:#8d929c;text-align:center;margin-bottom:calc(var(--vt-cell)*.02)}
-#vtick .vt-plus{font-family:'Alfa Slab One','Georgia',serif;font-size:calc(var(--vt-cell)*.9);line-height:1;color:var(--vt-orange);display:inline-block;transition:opacity .5s ease,transform .5s cubic-bezier(.2,1.6,.4,1)}
+#vtick .vt-plus{font-family:'Alfa Slab One','Georgia',serif;font-size:calc(var(--vt-cell)*.9);line-height:1;color:var(--vt-orange);display:block;position:absolute;left:100%;top:50%;margin:-.5em 0 0 calc(var(--vt-cell)*.12);transition:opacity .5s ease,transform .5s cubic-bezier(.2,1.6,.4,1)}
 #vtick.vt-run .vt-plus{opacity:0;transform:scale(.4)}
 #vtick .vt-lbl{margin-top:clamp(12px,2vw,18px);font-size:clamp(13px,1.6vw,16px);font-weight:500;color:#aab0bd}
 #vtick .vt-lbl strong{color:#fff;font-weight:600}
-@media(max-width:560px){#vtick{--vt-cell:clamp(30px,10.4vw,50px);padding-left:6px;padding-right:6px}#vtick .vt-row{gap:4px}#vtick .vt-plus{font-size:calc(var(--vt-cell)*.75)}}
+@media(max-width:560px){#vtick{--vt-cell:clamp(30px,10.4vw,50px);padding-left:6px;padding-right:6px}#vtick .vt-plus{font-size:calc(var(--vt-cell)*.75);margin-left:4px}}
 </style>
-<div id="vtick" data-from="0" data-to="100000000" data-secs="300" data-ticks="40">
+<div id="vtick" data-from="0" data-to="100000000" data-secs="60" data-ticks="40">
   <div class="vt-kick">And counting</div>
   <div class="vt-row">
     <div class="vt-box" role="img" aria-label="More than 100,000,000 views">
       <div class="vt-win" aria-hidden="true">
         <span class="vt-reel"><span class="vt-strip"><b>1</b></span></span><span class="vt-reel"><span class="vt-strip"><b>0</b></span></span><span class="vt-reel"><span class="vt-strip"><b>0</b></span></span><span class="vt-sep">,</span><span class="vt-reel"><span class="vt-strip"><b>0</b></span></span><span class="vt-reel"><span class="vt-strip"><b>0</b></span></span><span class="vt-reel"><span class="vt-strip"><b>0</b></span></span><span class="vt-sep">,</span><span class="vt-reel"><span class="vt-strip"><b>0</b></span></span><span class="vt-reel"><span class="vt-strip"><b>0</b></span></span><span class="vt-reel"><span class="vt-strip"><b>0</b></span></span>
       </div>
+      <span class="vt-plus" aria-hidden="true">+</span>
     </div>
-    <span class="vt-plus" aria-hidden="true">+</span>
   </div>
   <p class="vt-lbl"><strong>Views</strong> across Google and social media</p>
 </div>
@@ -185,10 +187,7 @@ setInterval(function(){if(!st.isConnected)return;var o=cards.shift(),v=o.querySe
       else{last=null;show(to);el.classList.remove('vt-run')}
     })(t0);
   }
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();run()}})},{threshold:.6});
-    io.observe(el.querySelector('.vt-box'));
-  }else run();
+  run(); /* start on page load */
 })();
 </script>
 <!-- ===== /view ticker ===== -->
@@ -270,7 +269,7 @@ Keep the "(c) OpenStreetMap contributors" credit on each map card: it is require
   <div class="tw-in"><div class="tw-grid" id="tw-grid" hidden></div>
     <div class="tw-proof">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FF6A00"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#1a0b00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <p><b>Verified proof:</b> Every "Take a Virtual Tour" button on the official 54thstreetrestaurants.com opens a Ninja 360 tour or film: 28 360° tours and 4 drone films across all 32 locations. Those listings have earned 5.5 million+ cumulative Google views across the brand, with six locations past a quarter-million each.</p>
+      <p><b>Verified proof:</b> Every "Take a Virtual Tour" button on the official 54thstreetrestaurants.com opens a Ninja 360 tour or film: 28 360° tours and 4 drone films across all 32 locations.</p>
     </div>
   </div>
 </section>
