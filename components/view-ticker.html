@@ -1,7 +1,8 @@
-<!-- ===== VIEW TICKER V02 (2026-12-20) =====
+<!-- ===== VIEW TICKER V03 (2026-12-20) =====
      Old-time mechanical odometer showing the whole number, down to the ones wheel.
-     When it scrolls into view it starts at data-from and climbs to data-to: the low wheels spin fast,
-     everything slows down, and the last data-ticks counts tick over one at a time on the ones wheel.
+     When it scrolls into view it starts at data-from and climbs to data-to over data-secs: the low wheels spin
+     fast, everything slows down, and the last data-ticks counts tick over one at a time on the ones wheel
+     (those take the final 4 seconds).
      Then it stops and lights the "+".
      Reuse on another page: change data-from / data-to / data-secs / data-ticks and the label text.
      The number of wheels follows data-to (100,000,000 = 9 wheels). One per page (id vtick).
@@ -27,7 +28,7 @@
 #vtick .vt-lbl strong{color:#fff;font-weight:600}
 @media(max-width:560px){#vtick{--vt-cell:clamp(30px,10.4vw,50px);padding-left:6px;padding-right:6px}#vtick .vt-row{gap:4px}#vtick .vt-plus{font-size:calc(var(--vt-cell)*.75)}}
 </style>
-<div id="vtick" data-from="25000000" data-to="100000000" data-secs="14" data-ticks="40">
+<div id="vtick" data-from="0" data-to="100000000" data-secs="300" data-ticks="40">
   <div class="vt-kick">And counting</div>
   <div class="vt-row">
     <div class="vt-box" role="img" aria-label="More than 100,000,000 views">
@@ -43,7 +44,7 @@
 (function(){
   var el=document.getElementById('vtick');if(!el||el.getAttribute('data-on'))return;el.setAttribute('data-on','1');
   var from=parseFloat(el.getAttribute('data-from'))||0,to=parseFloat(el.getAttribute('data-to'))||100,
-      dur=(parseFloat(el.getAttribute('data-secs'))||14)*1000,
+      dur=(parseFloat(el.getAttribute('data-secs'))||14)*1000,tickdur=Math.min(dur*0.2,4000),
       ticks=Math.max(0,Math.min(to-from,parseInt(el.getAttribute('data-ticks'),10)||0));
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return; /* leave the final number showing */
   /* build one wheel per digit of data-to, with a comma every three */
@@ -67,7 +68,7 @@
   }
   show(from);el.classList.add('vt-run');
   function run(){
-    var t0=performance.now(),climb=dur*(ticks?0.8:1),mid=to-ticks;
+    var t0=performance.now(),climb=dur-(ticks?tickdur:0),mid=to-ticks;
     (function frame(now){
       var t=now-t0,v;
       if(t<climb){var p=t/climb;v=from+(mid-from)*(1-Math.pow(1-p,3))}              /* fast at first, slowing down */

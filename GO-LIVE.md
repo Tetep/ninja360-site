@@ -182,6 +182,7 @@ Tim asked for an old-time counter on `/restaurants` in place of the "5.5M+ Googl
   To reuse on another page, change those three values and the label text.
 - **On `/restaurants`:** set to 4 → 100 over 15 seconds. The stats row is three tiles (32 · 4 · 5); the
   ticker band sits right under it. Label: "Views across Google and social media".
+- **V03 (2026-12-20, Tim, preview):** starts at 0 and runs 5 minutes (`data-secs` 300); the last 40 ticks take the final 4 s.
 - **V02 (2026-12-20, Tim):** full odometer, nine wheels down to the ones. Starts at 25,000,000, the low wheels
   spin fast and slow down, the last 40 counts tick over one at a time, and it stops at 100,000,000 with the "+".
   Settings: `data-from`, `data-to`, `data-secs` (14), `data-ticks` (40). The wheel count follows `data-to`.
