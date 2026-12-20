@@ -1,0 +1,89 @@
+<!-- ===== SHOWCASE REEL V01 (2026-12-20) =====
+     Reusable block: 1 feature video + 3 cards, click-to-play (no YouTube load until tapped).
+     Used on: /services (after "01 - Make"), Home (paste as its own Custom HTML element).
+     Self-contained: own CSS (sr- prefix) + own JS, safe to paste next to other blocks.
+
+     SWAP VIDEO: each tile is one data-yt="ID" + the same ID in its <img> (twice: maxres + fallback).
+     Current IDs are Tim's personal channel (UCl7HxDD5yYLSHIdOiIgkIOg). When the copies are
+     re-uploaded to the Ninja 360 channel (@ninja360net), swap each ID for the new one.
+       feature  iv903BKQcQ4  Beautiful Sunset (Tim's favorite)
+       card 1   zltLmPcUVu8  Morning timelapse, Crane MO
+       card 2   1kdzKNv8YRQ  Missouri State Capitol, Jefferson City
+       card 3   7zd2rWysaGE  Jesse Hall, MU campus, Columbia
+-->
+<style>
+.sr{background:#31343B;color:#fff;padding:56px 0}
+.sr-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.sr-eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#FF8D2D;font-weight:800;margin:0}
+.sr-h2{font-size:clamp(22px,3vw,30px);font-weight:800;margin:8px 0 8px;line-height:1.15}
+.sr-sub{color:#c9cdd3;font-size:16px;max-width:680px;margin:0 0 22px}
+.sr-v{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;cursor:pointer}
+.sr-v img{width:100%;height:100%;object-fit:cover;display:block}
+.sr-v iframe{width:100%;height:100%;border:0;display:block}
+.sr-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.15);transition:background .2s}
+.sr-v:hover .sr-play{background:rgba(0,0,0,.04)}
+.sr-play b{width:58px;height:58px;border-radius:50%;background:#FF8D2D;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.sr-play b:after{content:"";border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.sr-feat{box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.sr-feat .sr-play b{width:76px;height:76px}
+.sr-feat .sr-play b:after{border-width:13px 0 13px 22px}
+.sr-cap{font-size:14px;color:#aeb4bd;margin:10px 0 0}
+.sr-cap strong{color:#fff;font-weight:700}
+.sr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.sr-btn{display:inline-block;background:#FF8D2D;color:#fff;font-weight:700;padding:14px 26px;border-radius:8px;text-decoration:none;font-size:16px;margin-top:26px}
+.sr-btn:hover{background:#E67A1C}
+@media(max-width:780px){
+  .sr{padding:44px 0}
+  .sr-grid{grid-template-columns:1fr;gap:18px}
+  .sr-btn{display:block;text-align:center}
+}
+</style>
+<section class="sr" aria-label="Showcase videos">
+  <div class="sr-wrap">
+    <p class="sr-eyebrow">Shot by Ninja 360</p>
+    <h2 class="sr-h2">This is how your business could look.</h2>
+    <p class="sr-sub">Drone, timelapse and cinematic video from around Missouri. The same eye and the same gear we bring to your business.</p>
+
+    <div class="sr-v sr-feat" data-yt="iv903BKQcQ4" data-title="Sunset from the air, shot by Ninja 360" role="button" tabindex="0" aria-label="Play sunset drone video">
+      <img src="https://i.ytimg.com/vi/iv903BKQcQ4/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/iv903BKQcQ4/hqdefault.jpg'" alt="Sunset from the air, drone video by Ninja 360" loading="lazy">
+      <span class="sr-play"><b></b></span>
+    </div>
+    <p class="sr-cap"><strong>Golden hour from the air.</strong> Drone, 4K.</p>
+
+    <div class="sr-grid">
+      <div>
+        <div class="sr-v" data-yt="zltLmPcUVu8" data-title="Morning timelapse in Crane, Missouri, shot by Ninja 360" role="button" tabindex="0" aria-label="Play Crane, Missouri morning timelapse">
+          <img src="https://i.ytimg.com/vi/zltLmPcUVu8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/zltLmPcUVu8/hqdefault.jpg'" alt="Morning timelapse in Crane, Missouri" loading="lazy">
+          <span class="sr-play"><b></b></span>
+        </div>
+        <p class="sr-cap"><strong>Morning timelapse</strong> &middot; Crane, MO</p>
+      </div>
+      <div>
+        <div class="sr-v" data-yt="1kdzKNv8YRQ" data-title="Missouri State Capitol drone video, shot by Ninja 360" role="button" tabindex="0" aria-label="Play Missouri State Capitol drone video">
+          <img src="https://i.ytimg.com/vi/1kdzKNv8YRQ/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/1kdzKNv8YRQ/hqdefault.jpg'" alt="Missouri State Capitol from the air, Jefferson City" loading="lazy">
+          <span class="sr-play"><b></b></span>
+        </div>
+        <p class="sr-cap"><strong>Missouri State Capitol</strong> &middot; Jefferson City</p>
+      </div>
+      <div>
+        <div class="sr-v" data-yt="7zd2rWysaGE" data-title="Jesse Hall at the University of Missouri, shot by Ninja 360" role="button" tabindex="0" aria-label="Play Jesse Hall drone video">
+          <img src="https://i.ytimg.com/vi/7zd2rWysaGE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/7zd2rWysaGE/hqdefault.jpg'" alt="Jesse Hall at the University of Missouri, Columbia" loading="lazy">
+          <span class="sr-play"><b></b></span>
+        </div>
+        <p class="sr-cap"><strong>Jesse Hall, Mizzou</strong> &middot; Columbia</p>
+      </div>
+    </div>
+
+    <a class="sr-btn" href="https://ninja360.net/#section-JXWJCHUYEK">Get My Free Visibility Audit</a>
+  </div>
+</section>
+<script>
+(function(){
+  if(window.__srInit)return;window.__srInit=1;
+  function play(f){if(!f||f.dataset.loaded)return;f.dataset.loaded="1";var id=f.getAttribute("data-yt");
+    f.innerHTML='<iframe src="https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="'+(f.getAttribute("data-title")||"")+'" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe>';}
+  document.addEventListener("click",function(e){var f=e.target.closest&&e.target.closest(".sr-v");if(f)play(f);});
+  document.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){var f=e.target.closest&&e.target.closest(".sr-v");if(f){e.preventDefault();play(f);}}});
+})();
+</script>
+<!-- ===== END SHOWCASE REEL V01 ===== -->
