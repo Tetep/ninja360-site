@@ -19,7 +19,8 @@ const title = (l: (typeof LOCS)[number]) => l.sub ? `${l.name} · ${l.sub}` : l.
 <Base
   title="54th Street Grill & Bar: 32 Locations in 360°"
   description="Ninja 360 Digital Media shot all 32 54th Street Grill & Bar locations across four states: 28 360° virtual tours and 4 drone films. Step inside any of them."
-  path="/restaurants">
+  path="/restaurants"
+  breadcrumb={[{ name: 'Restaurants', path: '/restaurants' }]}>
   <style is:global>
     .fs{--ink:#F5F3EF;--mute:#B3AFA8;--line:#34363D;--card:#24262C;--bg:#1B1C20;background:var(--bg);color:var(--ink)}
     .fs a{color:inherit;text-decoration:none}
