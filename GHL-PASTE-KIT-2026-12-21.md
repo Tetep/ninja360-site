@@ -1,21 +1,10 @@
 # GHL paste kit — 2026-12-21
 
-Everything here is ready to paste. Work top to bottom, in GoHighLevel → Sites → Websites → ninja360.net. It closes out the 2026-12-20 live review. The BBB seal item was dropped by Tim on 2026-12-21.
+Everything here is ready to paste. Work top to bottom, in GoHighLevel → Sites → Websites → ninja360.net. It closes out the 2026-12-20 live review. Tim dropped the BBB seal item and the logo swap (v2 ninja rejected) on 2026-12-21.
 
-## 1. Upload the v2 art to GHL Media (one time)
+## 1. Logos: no change
 
-Upload these to GHL Media Library. Kit files are in Drive "N360 Brand Kit v2" (`1Hu4lxumj1UTL_DroebZuzsnc1KJzzvNZ`) and in project files `brand-kit-v2/`.
-
-| Upload | Replaces (retired bad-hand art) | Where it's used |
-|---|---|---|
-| `assets/brand-v2/N360_OG-Share_1200x630_v2.jpg` (this repo) | `ninja360-preview-1200x630.jpg` | Every page → Page Settings → SEO → Social image (17 pages) |
-| `02_Logos/N360_Lockup-Call_1400w_v2.png` | `transparent-ninja-banner-with-map-pin.png` | Banner image: home, free-audit, real-estate, restaurants, schools, wellness-and-chiropractic, work |
-| `02_Logos/N360_Lockup-Primary-TM_1400w_v2.png` | `ninja360-logo-main-transparent.png` | Logo image: home, real-estate, restaurants, schools, wellness-and-chiropractic, work |
-| `05_Web/N360_Favicon_512x512_v2.png` | current favicon (uploaded Mar 2026) | Site Settings → Favicon |
-
-When you swap each image, give it this alt text:
-- Banner: `Ninja 360 Digital Media. Call 844-360-NINJA. We put you on the M.A.P.`
-- Logo: `Ninja 360 Digital Media logo`
+Tim's original ninja mark (Drive "Ninja-360 — Brand Assets") is the approved logo, and the live site already uses it. The v2 vector ninja was rejected on 2026-12-21. Leave the current logos, share image and favicon as they are.
 
 ## 2. Site-wide Head schema (fixes the Kansas City address, old handles and self-review stars)
 
