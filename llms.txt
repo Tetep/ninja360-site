@@ -11,7 +11,7 @@
 ## Business identity (canonical NAP — matches every listing)
 - Public name: Ninja 360 Digital Media
 - Legal entity: NINJA-360 DIGITAL MEDIA LLC
-- Address: 3205 NE 70th Ter, Gladstone, MO 64119 (service-area business; by appointment)
+- Location: Gladstone, MO (service-area business serving the Kansas City metro; by appointment)
 - Phone: (844) 360-6465
 - Email: info@ninja360.net
 - Website: https://ninja360.net
@@ -19,6 +19,7 @@
 - Primary category: Drone service (drone photography)
 - Secondary categories: Aerial photographer, Video production service, Photographer, Marketing agency, Internet marketing service
 - Founder: Tim Petet, Google Certified Photographer, FAA Part 107
+- BBB Accredited Business (BBB Midwest Plains, accredited December 2026)
 - Service area: Gladstone, Liberty, North Kansas City, Parkville, Smithville, Kearney,
   and Kansas City, Missouri (Northland first; greater Kansas City metro by arrangement)
 - Positioning: a local VISIBILITY system, not a "virtual tour company." Drone, tours,
@@ -28,30 +29,31 @@
 ## Core pages
 - [Home](https://ninja360.net/): the problem (invisible on Google) and the M.A.P. fix.
 - [How It Works](https://ninja360.net/how-it-works): the M.A.P. System explained — Make, Amplify, Promote.
-- [Pricing](https://ninja360.net/pricing): the Belt System (see Offer below).
+- [Pricing](https://ninja360.net/pricing): pricing is by quote, after a free visibility audit.
 - [Services](https://ninja360.net/services): drone, Google & custom 360 tours, Matterport, photo/video, GBP optimization, local listings.
 - [About](https://ninja360.net/about): founder Tim Petet — Google Certified Photographer; why Ninja 360 exists.
 - [Our Work](https://ninja360.net/work): portfolio by industry.
 
+## Drone services in Kansas City
+Every drone page serves Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. All flights by an FAA Part 107 certified pilot.
+- [Drone Photography](https://ninja360.net/drone-photography-kansas-city): drone photography, aerial video and FPV fly-throughs that show the whole place.
+- [FPV Drone Video](https://ninja360.net/fpv-drone-video-kansas-city): one-take indoor FPV fly-throughs, from the curb to the back room. Films include 54th Street and Five Four Draft House locations.
+- [Drone Mapping](https://ninja360.net/drone-mapping-kansas-city): current aerial site maps and 3D models to measure and share.
+- [Construction Progress](https://ninja360.net/drone-construction-progress-kansas-city): scheduled construction progress flights by drone, same flight path every visit.
+
 ## Work by industry
-- [Restaurants](https://ninja360.net/restaurants): flagship — 54th Street Grill, a 15+ location chain across MO & TX.
+- [Restaurants](https://ninja360.net/restaurants): flagship — 54th Street Grill & Bar, 32 locations across four states, every one captured and published by Ninja 360.
 - [Real Estate](https://ninja360.net/real-estate): residential & commercial 360 tours.
 - [Automotive](https://ninja360.net/automotive), [Gyms & Fitness](https://ninja360.net/gyms-fitness), [Hotels & Hospitality](https://ninja360.net/hospitality), [Schools & Athletics](https://ninja360.net/schools), [Parks & Events](https://ninja360.net/parks-and-recreation), [Medical & Dental](https://ninja360.net/medical-and-dental), [Wellness & Chiropractic](https://ninja360.net/wellness-and-chiropractic).
 
-## Offer (Belt System V3, effective 2026-10-22)
+## Offer
 - Free Visibility Audit — every engagement starts here: https://ninja360.net/#section-JXWJCHUYEK
-- White Belt "Get on the map": $300 build (one shoot + Google 360 tour + GBP optimization + an
-  "Inside" page on ninja360.net), then $99/month for 6 months of listing upkeep.
-- Brown Belt "Get chosen": $1,000 build (adds custom Kuula tour, product video, citations, and
-  missed-call text-back / review requests / booking via GoHighLevel), then $299/month for 12 months.
-- Black Belt "Facilities Ninja": Matterport digital twins and asset capture for multi-site and
-  facilities clients. By invitation; custom scope.
-- Add-ons: cinematic shots, drone video packs, FPV, seasonal refresh shoots.
+- Pricing is by quote. Take the free visibility audit and we'll quote your plan.
 
 ## Contact
 - Phone: (844) 360-6465
 - Email: info@ninja360.net
-- YouTube: https://www.youtube.com/@ninja360vr
-- Facebook: https://www.facebook.com/KCNinja360
-- Instagram: https://www.instagram.com/kcninja360/
+- YouTube: https://www.youtube.com/@ninja360net
+- Facebook: https://www.facebook.com/ninja360net
+- Instagram: https://www.instagram.com/ninja360net
 - LinkedIn: https://www.linkedin.com/company/ninja360/
