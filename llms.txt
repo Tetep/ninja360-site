@@ -34,6 +34,13 @@
 - [About](https://ninja360.net/about): founder Tim Petet — Google Certified Photographer; why Ninja 360 exists.
 - [Our Work](https://ninja360.net/work): portfolio by industry.
 
+## Drone services in Kansas City
+Every drone page serves Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. All flights by an FAA Part 107 certified pilot.
+- [Drone Photography](https://ninja360.net/drone-photography-kansas-city): drone photography, aerial video and FPV fly-throughs that show the whole place.
+- [FPV Drone Video](https://ninja360.net/fpv-drone-video-kansas-city): one-take indoor FPV fly-throughs, from the curb to the back room. Films include 54th Street and Five Four Draft House locations.
+- [Drone Mapping](https://ninja360.net/drone-mapping-kansas-city): current aerial site maps and 3D models to measure and share.
+- [Construction Progress](https://ninja360.net/drone-construction-progress-kansas-city): scheduled construction progress flights by drone, same flight path every visit.
+
 ## Work by industry
 - [Restaurants](https://ninja360.net/restaurants): flagship — 54th Street Grill & Bar, 32 locations across four states, every one captured and published by Ninja 360.
 - [Real Estate](https://ninja360.net/real-estate): residential & commercial 360 tours.
