@@ -64,3 +64,8 @@ Set the canonical to the page's own clean URL, for example `https://ninja360.net
 These pages use a different nav (it has "Portfolio", which 301s to /work) and have no footer.
 - Add the site footer section, so they show ©, Gladstone, MO, the phone and the email.
 - Change the nav item "Portfolio" to "Work" (`/work`).
+
+## 10. BBB Accredited seal in the footer (added 2026-12-21, official seal from BBB)
+Fastest: one paste covers every page. GHL → Sites → Websites → ninja360.net → Settings → Tracking Code → **Footer code** → paste the whole of `components/bbb-seal-sitewide.html` → Save → Publish. The seal appears above the © line on every page that has the footer.
+Long way (same result, no script): when you re-paste any page body, the repo copy already has the seal block (`<div class="nf-bbb">`) above the © line.
+Seal HTML (exact, from BBB): profile 0714-1000088875, image seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png. Do not edit it.
