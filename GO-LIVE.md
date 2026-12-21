@@ -197,6 +197,24 @@ Use `data/redirects.csv`. Cloudflare → **Rules → Redirect Rules**, 301 each 
   in three rows by metro. Media is on branch `astro/work-54th-street` under `public/media/54th-street/`; the
   section file is with Tim. Then put the shared header and footer on that page and check it on a phone.
 
+## Status 2026-12-20 — Our Work page refresh (not live yet)
+
+Tim asked for a simple refresh of `/work`: it looked plain, and he set the tile order.
+
+- **Look:** the `/restaurants` look (dark, Playfair + Poppins + Alfa Slab), same as `/restaurants`,
+  `/schools` and `/wellness-and-chiropractic`. Page id `nwk`.
+- **Order:** Restaurants, Wellness & Chiropractic, Schools & Campuses, Parks & Recreation are the four
+  large photo tiles. Medical & Dental, Real Estate, Automotive, Gyms & Fitness, Hotels & Hospitality
+  sit underneath as smaller cards.
+- **Photos:** each tile uses a photo already live on its industry page (54th Street Lewisville, SpeakEasy
+  Spa couples suite, Bishop Miege gymnasium). Parks uses the YouTube thumbnail of the CPKC Stadium reel.
+- **Copy fix:** the old page said "15+ location" restaurant chain; it is 32.
+- **Stats row:** 32 locations · 4 states · 9 industries · 54M+ views of our work on Google Maps. The 54M+
+  figure is copied from the live Schools and Wellness pages; Tim to confirm it.
+- **Paste:** `dist/work.html` into the body element of the `/work` step. Header element unchanged.
+
+---
+
 ## Still-open content (non-blocking)
 - Tim's headshot on `/about` (upload to GHL media, drop into the marked box).
 - KPI / Key-Person-of-Influence content pass for About + How-It-Works (run the `ninja360-kpi-builder` skill).
