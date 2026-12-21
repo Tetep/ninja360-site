@@ -26,7 +26,7 @@ You do NOT need to download anything. I just need the SHARE LINK for each projec
   (looks like https://virtualtour.ninja-360.com/share/collection/XXXX).
 
 ### YouTube (videos / interviews)
-1. Go to youtube.com/@ninja360vr -> Videos.
+1. Go to youtube.com/@ninja360net -> Videos.
 2. Open the video, click "Share", copy the link
    (or just copy the watch URL: https://www.youtube.com/watch?v=XXXXX).
 
