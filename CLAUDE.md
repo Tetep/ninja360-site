@@ -73,7 +73,7 @@ Drive, not this repo):
 - **™ rule:** ™ on the NINJA 360 wordmark (nav logo) and on "We put you on the M.A.P.", once per
   page on the first/largest use. © on site, art, photos, video. No ® anywhere yet. No ™ in
   business-name fields or on the mascot/avatar.
-- **BBB:** accredited (BBB Midwest Plains) 2026-12-18. Use only the official seal from the BBB login.
+- **BBB:** accredited (BBB Midwest Plains) 2026-12-18. Use only the official seal from the BBB login. Official dynamic seal (issued 2026-12-21, profile 0714-1000088875) is in every repo footer and in `components/bbb-seal-sitewide.html` (one-paste GHL footer code).
 - **Strategy spine (from Drive `000 - MASTER INDEX`):** **M.A.P. System** (Make → Amplify →
   Promote) · micro-niche = **local visibility in Kansas City** (not marketing / SEO /
   photography / drone / virtual-tours) · markets: primary **restaurants & cafés**, secondary

@@ -10,7 +10,7 @@ I crawled all 17 sitemap pages, plus privacy, terms and llms.txt, and checked th
 3. **Schema address says Kansas City** on 12 pages (ProfessionalService `addressLocality`). The NAP rule says Gladstone. The repo's `seo/HEAD-SCHEMA.md` is already correct. Re-paste its site-wide block into GHL Head.
 4. **About page is stale.** Live it shows broken images (`YOUR-GHL-HEADSHOT-URL` and four `REPLACE-GHL-URL-…` badges). The repo version (with Pavan) was never pasted. Re-paste `pages/about.html`.
 5. **No ™ anywhere on the live site**, so the trademark specimen isn't ready. Re-pasting the nav from the PR adds NINJA 360™. Also add ™ to the first "We put you on the M.A.P." on home (that's a GHL native heading).
-6. ~~BBB seal on the site~~ Dropped by Tim 2026-12-21.
+6. BBB seal on the site: reinstated 2026-12-21 once BBB issued the official dynamic seal. Repo footers carry it; GHL step = paste kit section 10.
 
 ## P2
 7. **Retired social handles** are in schema sameAs on 14 pages and in llms.txt: `@ninja360vr` (YouTube returns 404), `KCNinja360`, `kcninja360` and `ninja360digitalma`. The PR fixes them. Re-paste the pages and Head schema.

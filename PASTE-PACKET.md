@@ -138,6 +138,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -276,6 +277,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -412,6 +414,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -579,6 +582,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -702,6 +706,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -836,6 +841,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nx-fbot">&copy; Ninja 360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1027,6 +1033,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1166,6 +1173,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1283,6 +1291,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1414,6 +1423,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1538,6 +1548,7 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1779,6 +1790,7 @@ document.addEventListener('click', function (e) {
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nx-fbot">&copy; Ninja 360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1915,6 +1927,7 @@ document.addEventListener('click', function (e) {
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -2039,6 +2052,7 @@ document.addEventListener('click', function (e) {
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -2180,6 +2194,7 @@ document.addEventListener('click', function (e) {
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
+  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```

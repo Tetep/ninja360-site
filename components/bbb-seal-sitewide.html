@@ -1,0 +1,16 @@
+<!-- BBB Accredited seal, site-wide. Paste ONCE in GHL: Sites > Websites > ninja360.net > Settings > Tracking Code > Footer (body) code. -->
+<!-- It drops BBB's official dynamic seal above the copyright line on every page footer (.nf-bottom or .nx-fbot). Pages without a footer are skipped. -->
+<script>
+(function(){
+  var SEAL='<a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a>';
+  function add(){
+    if(document.querySelector('.nf-bbb')) return;
+    var b=document.querySelector('.nf-bottom, .nx-fbot'); if(!b) return;
+    var d=document.createElement('div'); d.className='nf-bbb';
+    d.style.cssText='max-width:1080px;margin:18px auto 0;padding:0 22px';
+    d.innerHTML=SEAL; b.parentNode.insertBefore(d,b);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
+  setTimeout(add,1500);
+})();
+</script>
