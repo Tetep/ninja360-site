@@ -64,10 +64,16 @@ Drive, not this repo):
   with locality/region/country only and lists `areaServed` (Gladstone, MO + Kansas City metro).
   If a field truly requires a street (legal / third-party records), flag it to Tim — don't fill
   it here. Inventory: Drive `_Inbox` → `2026-11-13 — 3205 ADDRESS INVENTORY`.
-- **Brand orange is `#FF6A00`** — one hex everywhere (charcoal `#31343B`). The website CSS still
-  carries `#FF8D2D` (`--n-red`) and the embroidery SVGs `#FC7202`; both are drift to be fixed to
-  `#FF6A00`, not a second palette. Logo kit = Drive `Ninja-360 — Brand Assets` (5 PNGs, opaque
-  white, 700×360 — not overlay-ready); true vector = the `N360_Patch_*.svg` files.
+- **Brand orange is `#FF6A00`** — one hex everywhere (charcoal `#31343B`; hover shade `#E65F00`).
+  `#FF8D2D`, `#FC7202` and `#FF6203` are retired (locked by Tim 2026-12-08); repo CSS was swept
+  to `#FF6A00` on 2026-12-20. **Approved logos = Tim's original ninja mark** in Drive
+  `Ninja-360 — Brand Assets` (`1BNJr1St-QYVa-SCX-MBNsnDrAW0Q9UfR`; "Ninja mark (final).png" and
+  lockups), the same art the live site uses. The AI-drawn **Brand Kit v2 vector ninja is REJECTED**
+  by Tim (2026-12-21): never swap it onto the site or any asset. Old Funko-style logo stays retired.
+- **™ rule:** ™ on the NINJA 360 wordmark (nav logo) and on "We put you on the M.A.P.", once per
+  page on the first/largest use. © on site, art, photos, video. No ® anywhere yet. No ™ in
+  business-name fields or on the mascot/avatar.
+- **BBB:** accredited (BBB Midwest Plains) 2026-12-18. Use only the official seal from the BBB login.
 - **Strategy spine (from Drive `000 - MASTER INDEX`):** **M.A.P. System** (Make → Amplify →
   Promote) · micro-niche = **local visibility in Kansas City** (not marketing / SEO /
   photography / drone / virtual-tours) · markets: primary **restaurants & cafés**, secondary
