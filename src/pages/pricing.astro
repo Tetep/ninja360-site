@@ -1,0 +1,24 @@
+---
+// Pricing. Copy ported from the live https://ninja360.net/pricing (12/16): prices were pulled
+// on 11/18 and the page is a "Get a quote" call to action. Live wins over pages/pricing.html on
+// main, which still has $ belt cards. No dollar amounts, no priceRange (locked rule 5).
+// The kit also asks for belt names and what each includes; the live page shows none, so that is
+// left for Tim to decide (see the Step 8 report).
+// ™: no "Ninja 360" in the visible copy, so the footer's name keeps it.
+import Page from '../layouts/Page.astro';
+import { AUDIT_CTA } from '../consts.ts';
+---
+<Page
+  title="Pricing | Ninja 360 Kansas City"
+  description="Get a quote for local visibility in Kansas City. Every plan starts with a free visibility audit."
+  path="/pricing"
+  breadcrumb={[{ name: 'Pricing', path: '/pricing' }]}
+>
+  <section class="section">
+    <div class="wrap narrow center">
+      <h1 class="page-h1">Get a quote</h1>
+      <p class="lead">Take the free visibility audit and we'll quote your plan.</p>
+      <div class="actions"><a class="cta" href={AUDIT_CTA.href}>Get My Free Audit + Quote</a></div>
+    </div>
+  </section>
+</Page>

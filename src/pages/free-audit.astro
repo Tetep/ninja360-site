@@ -1,0 +1,65 @@
+---
+// Free Visibility Audit (the money path). Built to the kit's spec, which matches the live page:
+// video, M.A.P. tiles, headline, subtitle, then the form area. The tile and intro lines are the
+// live page's own. Live shows the video as a "Promo Video" popup; the kit asks for it inline.
+// The GHL audit form is Phase 2: a marked placeholder with one button to the live form.
+// Meta description: the live page has none, so it uses the page's subtitle.
+// ™: no "Ninja 360" in the visible copy, so the footer's name keeps it; the M.A.P. ™ is on the
+// header logo.
+import Page from '../layouts/Page.astro';
+import YouTube from '../components/YouTube.astro';
+
+const TILES = [
+  { letter: 'M', word: 'Make', line: 'capture how you really look' },
+  { letter: 'A', word: 'Amplify', line: 'get seen where people search' },
+  { letter: 'P', word: 'Promote', line: 'stay the obvious choice' },
+];
+---
+<Page
+  title="Free Visibility Audit | Ninja 360 Digital Media"
+  description="A simple visibility audit to see where you stand today. We give you our free suggestions for improvements, based on our experience and M.A.P. strategy."
+  path="/free-audit"
+  breadcrumb={[{ name: 'Free Visibility Audit', path: '/free-audit' }]}
+>
+  <section class="section">
+    <div class="wrap narrow center">
+      <YouTube id="nVWaaVwOBHU" title="Free visibility audit: promo video" />
+
+      <div class="how">
+        <p class="eyebrow">How it works</p>
+        <p class="sub">Everything we do runs on one system — the <strong>M.A.P.</strong></p>
+        <ul class="tiles">
+          {TILES.map((t) => (
+            <li><span class="letter" aria-hidden="true">{t.letter}</span><span class="word">{t.word}</span><span class="line">{t.line}</span></li>
+          ))}
+        </ul>
+        <p class="sub">It starts right here — a quick read on <strong>who you are</strong> and <strong>where you're located</strong>.</p>
+      </div>
+
+      <h1 class="audit-h1">Mind if we take a look at your place?</h1>
+      <p class="lead">A simple visibility audit to see where you stand today.</p>
+      <p class="lead">We give you our free suggestions for improvements, based on our experience and M.A.P. strategy.</p>
+
+      <div class="placeholder">
+        <p class="ph-label">Audit form: Phase 2</p>
+        <p>The GoHighLevel audit form goes here in Phase 2. Until then, the button opens the live form.</p>
+        <a class="cta" href="https://ninja360.net/free-audit">Free Visibility Audit</a>
+      </div>
+    </div>
+  </section>
+</Page>
+
+<style>
+  .how { margin-top: 34px; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 18px 0; padding: 0; list-style: none; }
+  .tiles li { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 18px 10px; border: 1px solid #e2e4e7; border-top: 3px solid var(--orange); border-radius: 12px; background: #fff; }
+  .letter { font: 900 40px/1 var(--font-head); color: var(--charcoal); }
+  .word { font-weight: 700; }
+  .line { font-size: 14px; color: #4b4f57; }
+  @media (max-width: 480px) { .tiles { grid-template-columns: 1fr; } }
+
+  /* Kit sizes: 28px on two lines up to 480px, 40px from 481px to 1024px, 48px above. */
+  .audit-h1 { max-width: 15ch; margin: 36px auto 12px; font-size: 48px; line-height: 1.12; color: var(--charcoal); }
+  @media (max-width: 1024px) { .audit-h1 { font-size: 40px; } }
+  @media (max-width: 480px) { .audit-h1 { font-size: 28px; } }
+</style>

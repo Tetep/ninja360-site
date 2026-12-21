@@ -1,36 +1,96 @@
 ---
+// Document shell: <head> (title, meta, canonical, social cards, JSON-LD) and <body>.
+// Public pages use Page.astro, which wraps this with the header and footer.
+//
+// Props:
+//   title               the whole <title>, brand included (Step 8 carries the live ones over
+//                       verbatim, so Base adds no suffix). Also og:title and twitter:title.
+//   description         the page's meta description.
+//   path                the page's slug, e.g. "/about". Drives canonical and og:url.
+//   noindex             404 and the like: robots noindex, no canonical, no og:url.
+//   breadcrumb          trail after Home, ending at this page: [{ name: 'About', path: '/about' }].
+//                       Every page except home passes one; it becomes BreadcrumbList JSON-LD.
+//   schema              extra JSON-LD blocks (Service, FAQPage), one <script> each.
+//
+// ™ rule: no ™ in <title>, meta, social cards, alt text or JSON-LD. They all use BUSINESS.name.
+// Google Analytics (kit Step 9): the kit's script, verbatim, at the end of <head>. ID G-GNMQ3C84Q7 is
+// the only allowed one (kit locked rule 9) and is the one the live ninja360.net pages load. It loads
+// only when location.hostname is exactly 'ninja360.net', so localhost and the pages.dev previews never
+// send hits (www.ninja360.net would not either). Lead tracking (generate_lead) is Phase 2.
 import '../styles/tokens.css';
 import { BUSINESS } from '../consts.ts';
-const { title, description, path = '' } = Astro.props;
+import { organization, localBusiness, breadcrumbList, type Crumb } from '../schema.ts';
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  noindex?: boolean;
+  breadcrumb?: Crumb[];
+  schema?: Record<string, unknown>[];
+}
+
+const { title, description, path = '', noindex = false, breadcrumb, schema = [] } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
-const org = {
-  "@context":"https://schema.org","@type":"Organization",
-  "name": BUSINESS.name, "legalName": BUSINESS.legalName, "url": BUSINESS.url,
-  "telephone": BUSINESS.phoneDial, "email": BUSINESS.email, "sameAs": BUSINESS.sameAs
+
+// Social card: Tim's Call / M.A.P. logo on the header's #111, 1200x630 (public/ninja-360-digital-media-og.png).
+const ogImage = {
+  url: new URL('/ninja-360-digital-media-og.png', Astro.site).href,
+  width: 1200,
+  height: 630,
+  alt: `${BUSINESS.name} logo: ${BUSINESS.phoneDisplay}. ${BUSINESS.tagline}`,
 };
-const local = {
-  "@context":"https://schema.org","@type":"LocalBusiness",
-  "name": BUSINESS.name, "url": BUSINESS.url, "telephone": BUSINESS.phoneDial,
-  "areaServed": BUSINESS.areaServed,           // Option B: areaServed, NOT PostalAddress street
-  "openingHours": "Mo-Fr 09:00-17:00"
-};
+
+const jsonLd = [
+  organization(),
+  localBusiness(),
+  ...(breadcrumb && breadcrumb.length ? [breadcrumbList(breadcrumb, Astro.site)] : []),
+  ...schema,
+];
 ---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title} | {BUSINESS.name}</title>
+  <title>{title}</title>
   <meta name="description" content={description} />
-  <link rel="canonical" href={canonical} />
+  {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content={BUSINESS.name} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:site_name" content={BUSINESS.name} />
-  <meta property="og:url" content={canonical} />
+  {!noindex && <meta property="og:url" content={canonical} />}
+  <meta property="og:image" content={ogImage.url} />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content={String(ogImage.width)} />
+  <meta property="og:image:height" content={String(ogImage.height)} />
+  <meta property="og:image:alt" content={ogImage.alt} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage.url} />
+  <meta name="twitter:image:alt" content={ogImage.alt} />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@400;500;600;700&family=Alfa+Slab+One&display=swap" rel="stylesheet" />
-  <script type="application/ld+json" set:html={JSON.stringify(org)} />
-  <script type="application/ld+json" set:html={JSON.stringify(local)} />
+  {jsonLd.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
+
+  <script is:inline>
+    if (location.hostname === 'ninja360.net') {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-GNMQ3C84Q7';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-GNMQ3C84Q7');
+    }
+  </script>
 </head>
 <body>
   <slot />

@@ -1,0 +1,86 @@
+/* Shared building blocks for page content (Phase 1 Step 8). Global, so every page can use them.
+   Colour rule: orange #FF6A00 is too light for small text on white (2.9:1) or on charcoal (4.3:1),
+   so it is used for bars, borders, focus and buttons, and text stays charcoal, white or grey. */
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 760px; }
+.section { padding: 56px 0; }
+.section.white { background: #fff; }
+.section.dark { background: var(--charcoal); color: #fff; }
+.center { text-align: center; }
+.center .lead, .center .sub { margin-left: auto; margin-right: auto; }
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #4b4f57;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 22px;
+  height: 3px;
+  margin-right: 10px;
+  vertical-align: middle;
+  background: var(--orange);
+}
+.dark .eyebrow { color: #d6d8dd; }
+
+.page-h1 {
+  margin: 0 0 14px;
+  font-size: clamp(32px, 5.2vw, 52px);
+  line-height: 1.1;
+  color: inherit;
+}
+.section h2 {
+  margin: 0 0 12px;
+  font-size: clamp(26px, 3.4vw, 38px);
+  line-height: 1.15;
+}
+.section h3 { margin: 0 0 8px; font-size: 21px; line-height: 1.25; }
+.lead { max-width: 680px; font-size: 19px; color: #3f434a; }
+.dark .lead { color: #d6d8dd; }
+.sub { max-width: 720px; color: #4b4f57; }
+.dark .sub { color: #c9ccd3; }
+.note { margin: 10px 0 0; font-size: 14px; color: #5a5e66; }
+.dark .note { color: #c9ccd3; }
+
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 22px; }
+.center .actions { justify-content: center; }
+.cta { min-height: 44px; padding: 12px 22px; }
+.textlink { display: inline-flex; align-items: center; min-height: 44px; color: var(--charcoal); font-weight: 600; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.dark .textlink { color: #fff; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 26px; }
+/* Five cards fit one row on desktop instead of leaving one alone on a second row. */
+.cards.five { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.card { padding: 22px; border: 1px solid #e2e4e7; border-top: 3px solid var(--orange); border-radius: 12px; background: #fff; }
+.card .tag { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5a5e66; }
+.card p:last-child { margin-bottom: 0; }
+
+.media { margin-top: 28px; }
+.caption { margin: 10px 0 0; font-size: 15px; color: #4b4f57; }
+.dark .caption { color: #c9ccd3; }
+
+/* M.A.P. steps: art + text, alternating on wide screens. */
+.steps { display: grid; gap: 34px; margin-top: 34px; }
+.step { display: grid; grid-template-columns: 240px 1fr; gap: 28px; align-items: center; }
+.step img { width: 240px; height: auto; }
+.step .num { margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5a5e66; }
+.step .kicker { margin: 0 0 6px; font-weight: 600; color: #3f434a; }
+.step .belt { display: inline-block; margin: 0 0 8px; padding: 2px 10px; border: 1px solid #c9ccd3; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3f434a; }
+@media (max-width: 720px) {
+  .step { grid-template-columns: 1fr; gap: 14px; text-align: center; }
+  .step img { width: 200px; margin: 0 auto; }
+}
+
+/* Phase 2 placeholders (forms, widgets): plain to see on the preview, so they can't be missed. */
+.placeholder { margin-top: 26px; padding: 24px; border: 2px dashed #8a8f98; border-radius: 12px; background: #fff; text-align: center; }
+.placeholder .ph-label { margin: 0 0 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #4b4f57; }
+
+.faq { margin-top: 22px; }
+.faq details { border-bottom: 1px solid #e2e4e7; }
+.faq summary { min-height: 48px; padding: 14px 0; font-weight: 600; cursor: pointer; }
+.faq details p { margin: 0 0 16px; color: #3f434a; }
