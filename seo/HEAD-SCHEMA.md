@@ -72,16 +72,17 @@ hold multiple blocks. VideoObject blocks already live in services/about/work-res
 
 ---
 
-## /how-it-works — FAQPage (matches the visible FAQ on the page)
+## /how-it-works — FAQPage (matches the visible FAQ on the page; V02 2026-12-20, no prices)
 ```html
 <script type="application/ld+json">
 {
   "@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"What is the M.A.P. System?","acceptedAnswer":{"@type":"Answer","text":"M.A.P. stands for Make, Amplify, Promote. Make = capture high-quality photo, video, drone and 360 content. Amplify = optimize and publish it to Google Maps, Search, your website and listings. Promote = keep you active and visible so you keep getting chosen."}},
-    {"@type":"Question","name":"How long until I see results?","acceptedAnswer":{"@type":"Answer","text":"Your media and Google Business Profile improvements go live quickly. Local visibility compounds over weeks as Google indexes the updates and you stay consistently active."}},
-    {"@type":"Question","name":"Do I need a website to work with Ninja 360?","acceptedAnswer":{"@type":"Answer","text":"No. Much of local visibility lives on your Google Business Profile, Maps, and listings. We can also embed tours and video into any site you do have."}},
-    {"@type":"Question","name":"What areas does Ninja 360 serve?","acceptedAnswer":{"@type":"Answer","text":"We're based in Kansas City and serve the greater KC metro across Missouri and Kansas, plus multi-location clients in other markets."}},
-    {"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"Three plans: White Belt $99/month, Brown Belt $499/month, and Black Belt $999/month. Every engagement starts with a free visibility audit."}}
+    {"@type":"Question","name":"Which belt is right for me?","acceptedAnswer":{"@type":"Answer","text":"New business or new location: White gets you on the map. Established: Brown gets you chosen. Chains and multi-location: Black. Your free audit and a quick call make it clear."}},
+    {"@type":"Question","name":"What happens on capture day?","acceptedAnswer":{"@type":"Answer","text":"We come to you and shoot your 360 tour, photos and, depending on your package, drone and video. Most shoots take about an hour. We schedule around your busy times."}},
+    {"@type":"Question","name":"How long until I'm live?","acceptedAnswer":{"@type":"Answer","text":"We shoot within 7 days of signing. White Belt goes live within 14 days of the shoot, Brown within 21. Visibility keeps building every month after that."}},
+    {"@type":"Question","name":"Do I need a website?","acceptedAnswer":{"@type":"Answer","text":"No. Much of local visibility lives on your Google Business Profile, Maps and listings. If you have a site, we embed your tour and video there too. If you don't, Brown Belt can include one."}},
+    {"@type":"Question","name":"What areas do you serve?","acceptedAnswer":{"@type":"Answer","text":"We're based in Gladstone and serve the greater Kansas City metro across Missouri and Kansas, plus multi-location clients in other markets."}},
+    {"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on your belt or the services you pick. You get a clear quote after your free audit and call, before anything starts."}}
   ]
 }
 </script>
