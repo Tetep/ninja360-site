@@ -1,110 +1,158 @@
-<!-- /work  -  GHL SEO Title: Our Work | Kansas City Visibility & Virtual Tours | Ninja 360
-     Keep nav + footer native. Paste body into a Custom JS/HTML element. -->
+<!-- /work  -  GHL SEO Title: Our Work | Kansas City Visibility &amp; Virtual Tours | Ninja 360
+     BODY ONLY, V02 (2026-12-20): the /restaurants look (dark, Playfair + Poppins + Alfa Slab), same as
+     /restaurants, /schools and /wellness-and-chiropractic. Tim's tile order: Restaurants, Wellness,
+     Schools, Parks & Recreation first, with photos; the other five industries underneath.
+     No nav and no footer here: both come from components/site-header.html and components/site-footer.html.
+     Do not paste this file; paste dist/work.html (body + shared footer) into the page's body
+     Custom JS/HTML element. Rebuild with: python3 scripts/build.py
+     Tile photos are ones already live on each industry page. Card links are the live root slugs. -->
 <style>
-:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
-.n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-.n-section{padding:56px 0}
-.n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
-.n-eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--n-red);font-weight:800}
-.n-h1{font-size:clamp(28px,5vw,46px);line-height:1.08;margin:10px 0 14px;font-weight:800;letter-spacing:-.02em}
-.n-h2{font-size:clamp(22px,3vw,32px);font-weight:800;margin:0 0 10px}
-.n-lead{font-size:18px;color:#d4d7dd;max-width:700px}
-.n-sub{color:var(--n-muted);max-width:720px;font-size:16px}
-.n-btn{display:inline-block;background:var(--n-red);color:#fff;font-weight:700;padding:14px 26px;border-radius:8px;text-decoration:none;font-size:16px}
-.n-btn:hover{background:var(--n-red-dk)}
-.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
-.vcard{display:block;text-decoration:none;color:var(--n-ink);background:#fff;border:1px solid var(--n-line);border-radius:12px;padding:22px;transition:.15s}
-.vcard:hover{border-color:var(--n-red);box-shadow:0 6px 18px rgba(0,0,0,.06)}
-.vcard .vt{font-weight:800;font-size:18px}
-.vcard .vd{color:var(--n-muted);font-size:14px;margin-top:4px}
-.vcard .va{color:var(--n-red);font-weight:700;font-size:14px;margin-top:10px;display:inline-block}
-.feat{border:2px solid var(--n-red)}
-.feat .badge{display:inline-block;background:var(--n-red);color:#fff;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;border-radius:20px;padding:3px 10px;margin-bottom:8px}
-@media(max-width:780px){.vgrid{grid-template-columns:1fr}}
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Playfair+Display:wght@700;900&family=Poppins:wght@400;500;600;700&display=swap');
+html,body{overflow-x:hidden}
+#nwk{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+#nwk,#nwk *{box-sizing:border-box;margin:0;padding:0}
+#nwk{--orange:#FF6A00;--ink:#0A0C10;--paper:#0f1218;--line:rgba(255,255,255,.10);--muted:#aab0bd;font-family:'Poppins',system-ui,Arial,sans-serif;color:#e9ebf0;background:var(--ink);line-height:1.55;overflow-x:hidden}
+#nwk .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+#nwk h1,#nwk h2,#nwk h3{font-family:'Playfair Display',Georgia,serif;color:#fff}
+#nwk h2{font-size:clamp(28px,4vw,44px);font-weight:900;margin-top:10px;line-height:1.1}
+#nwk .eyebrow{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;color:var(--orange)}
+#nwk .lead{color:var(--muted);max-width:760px;margin:12px 0 0;font-size:16px}
+#nwk .btn{display:inline-block;background:var(--orange);color:#111;text-decoration:none;font-weight:700;font-size:16px;padding:15px 30px;border-radius:9px}
+#nwk .btn:hover,#nwk .btn:focus-visible{background:#ff7d22}
+#nwk .ghost{display:inline-block;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 22px;border-radius:9px;border:1px solid rgba(255,255,255,.28)}
+#nwk .ghost:hover,#nwk .ghost:focus-visible{border-color:var(--orange);color:#ffb072}
+#nwk a:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+/* hero */
+#nwk .hc{position:relative;overflow:hidden;background:#0A0C10;border-bottom:1px solid var(--line)}
+#nwk .hc-glow{position:absolute;inset:0;background:radial-gradient(720px 440px at 82% 40%,rgba(255,106,0,.22),transparent 65%),radial-gradient(900px 500px at 8% 115%,rgba(255,106,0,.08),transparent 60%)}
+#nwk .hc-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:72px 22px 70px}
+#nwk .hc h1{font-size:clamp(34px,4.6vw,60px);line-height:1.04;font-weight:900;letter-spacing:-.5px;margin-top:12px;max-width:860px}
+#nwk .hc h1 .o{color:var(--orange)}
+#nwk .hc .sub{font-size:clamp(15px,1.8vw,18px);color:#d6dae2;max-width:640px;margin-top:16px}
+#nwk .ctas{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;margin-top:26px}
+/* stats band (as /restaurants) */
+#nwk .stats{display:grid;grid-template-columns:repeat(4,1fr);background:#0c0f15;border-bottom:1px solid var(--line)}
+#nwk .stats .s{padding:26px 14px;text-align:center;border-right:1px solid var(--line)}
+#nwk .stats .s:last-child{border-right:0}
+#nwk .stats .num{font-family:'Alfa Slab One',Georgia,serif;font-size:clamp(28px,4.2vw,46px);color:#fff;line-height:1}
+#nwk .stats .num .o{color:var(--orange)}
+#nwk .stats .lbl{margin-top:8px;font-size:12px;color:var(--muted);font-weight:500}
+/* the four featured industries */
+#nwk .feat{padding:76px 0 70px;background:var(--paper)}
+#nwk .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:34px}
+#nwk .tile{position:relative;display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#141821;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s}
+#nwk .tile:hover,#nwk .tile:focus-visible{transform:translateY(-4px);border-color:rgba(255,106,0,.6);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+#nwk .tile .ph{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111 radial-gradient(420px 220px at 70% 30%,rgba(255,106,0,.20),transparent 70%)}
+#nwk .tile .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.06) saturate(1.05);transition:transform 6s ease-out}
+#nwk .tile:hover .ph img{transform:scale(1.08)}
+#nwk .tile .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.55))}
+#nwk .chip{position:absolute;left:14px;top:14px;z-index:2;font-family:'Alfa Slab One',Georgia,serif;font-size:12.5px;color:#fff;background:rgba(255,106,0,.95);padding:4px 10px;border-radius:6px}
+#nwk .tile .tx{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+#nwk .tile small{font-size:12px;font-weight:600;color:#ffb072}
+#nwk .tile h3{font-size:clamp(22px,2.6vw,28px);font-weight:900;line-height:1.15;margin-top:2px}
+#nwk .tile p{margin-top:8px;color:var(--muted);font-size:14.5px}
+#nwk .go{display:inline-block;margin-top:auto;padding-top:16px;font-size:14px;font-weight:700;color:#fff}
+#nwk .go b{color:var(--orange);font-weight:700;transition:margin-left .25s;display:inline-block}
+#nwk a:hover .go b{margin-left:5px}
+/* the other industries */
+#nwk .more{padding:74px 0;background:var(--ink);border-top:1px solid var(--line)}
+#nwk .cols{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:30px}
+#nwk .c{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#12161e;border:1px solid var(--line);border-radius:14px;padding:22px 18px;transition:transform .35s,border-color .35s}
+#nwk .c:hover,#nwk .c:focus-visible{transform:translateY(-4px);border-color:rgba(255,106,0,.6)}
+#nwk .c h3{font-size:18px;line-height:1.2}
+#nwk .c p{margin-top:8px;color:var(--muted);font-size:13.5px}
+/* closing call to action */
+#nwk .cta{padding:76px 0;text-align:center;background:radial-gradient(820px 340px at 50% 120%,rgba(255,106,0,.22),transparent 60%),var(--ink);border-top:1px solid var(--line)}
+#nwk .cta h2{font-size:clamp(26px,4.2vw,44px)}
+#nwk .cta p{color:var(--muted);max-width:640px;margin:14px auto 26px;font-size:17px}
+#nwk .cta small{display:block;margin-top:14px;color:#7d8391;font-size:12.5px}
+#nwk .cta .eyebrow{color:var(--orange);font-size:12.5px;margin:0 auto}
+@media(max-width:1000px){#nwk .cols{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){
+  #nwk .stats{grid-template-columns:repeat(2,1fr)}
+  #nwk .stats .s:nth-child(2){border-right:0}
+  #nwk .stats .s:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  #nwk .hc-in{padding:52px 22px 50px}
+  #nwk .feat{padding:56px 0 52px}
+  #nwk .more,#nwk .cta{padding:56px 0}
+}
+@media(max-width:700px){
+  #nwk .tiles{grid-template-columns:1fr;gap:18px}
+  #nwk .cols{grid-template-columns:1fr 1fr;gap:12px}
+  #nwk .c{padding:18px 14px}
+}
+@media(max-width:420px){#nwk .cols{grid-template-columns:1fr}#nwk .ctas .btn,#nwk .ctas .ghost{width:100%;text-align:center}}
+@supports not (aspect-ratio:1/1){#nwk .tile .ph{height:0;padding-top:56.25%}}
+@media(prefers-reduced-motion:reduce){#nwk .tile,#nwk .c,#nwk .tile .ph img,#nwk .go b{transition:none}#nwk .tile:hover,#nwk .c:hover{transform:none}#nwk .tile:hover .ph img{transform:none}}
 </style>
 
-<!-- NAV -->
-<style>
-.nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
-.nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF6A00}
-.nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
-.nv-links a:hover{color:#fff}
-.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E65F00}
-@media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
-</style>
-<nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
-  <div class="nv-links">
-    <a href="/how-it-works">How It Works</a>
-    <a href="/work">Work</a>
-    <a href="/services">Services</a>
-    <a href="/pricing">Pricing</a>
-    <a href="/about">About</a>
-    <a class="nv-cta" href="https://ninja360.net/#section-JXWJCHUYEK">Free Audit</a>
+<div id="nwk">
+
+<section class="hc" aria-labelledby="nwk-h">
+  <div class="hc-glow" aria-hidden="true"></div>
+  <div class="hc-in">
+    <p class="eyebrow">Our work</p>
+    <h1 id="nwk-h">Real businesses.<br><span class="o">Found and chosen on Google.</span></h1>
+    <p class="sub">A decade of putting Kansas City businesses on the map, from single storefronts to a 32-location restaurant brand. Pick your industry and step inside the work.</p>
+    <div class="ctas"><a class="btn" href="https://ninja360.net/free-audit">Get My Free Visibility Audit</a><a class="ghost" href="#nwk-feat">See the work &darr;</a></div>
   </div>
-</div></nav>
+</section>
 
+<div class="stats">
+  <div class="s"><div class="num"><span class="o">32</span></div><div class="lbl">Locations, one restaurant brand</div></div>
+  <div class="s"><div class="num">4</div><div class="lbl">States &middot; MO&middot;KS&middot;IL&middot;TX</div></div>
+  <div class="s"><div class="num">9</div><div class="lbl">Industries on the M.A.P.</div></div>
+  <div class="s"><div class="num">54M<span class="o">+</span></div><div class="lbl">Views of our work on Google Maps</div></div>
+</div>
 
-<section class="n-hero"><div class="n-wrap">
-  <p class="n-eyebrow">Our Work</p>
-  <h1 class="n-h1">Real businesses. Found and chosen on Google.</h1>
-  <p class="n-lead">A decade of putting Kansas City businesses on the map &mdash; from single storefronts to a 15+ location restaurant chain. Browse by industry.</p>
-  <a class="n-btn" href="https://ninja360.net/#section-JXWJCHUYEK" style="margin-top:22px">Get My Free Visibility Audit</a>
-</div></section>
-
-<section class="n-section"><div class="n-wrap">
-  <div class="vgrid">
-    <a class="vcard feat" href="/work/restaurants"><span class="badge">Flagship</span><div class="vt">Restaurants</div><div class="vd">15+ location chain case study (54th Street Grill) plus single-location restaurants.</div><span class="va">See the work &rarr;</span></a>
-    <a class="vcard" href="/work/real-estate"><div class="vt">Real Estate</div><div class="vd">Residential &amp; commercial tours for listings, Zillow, and social.</div><span class="va">See the work &rarr;</span></a>
-    <a class="vcard" href="/work/automotive"><div class="vt">Automotive</div><div class="vd">Dealership lots, showrooms, and service departments.</div><span class="va">See the work &rarr;</span></a>
-    <a class="vcard" href="/work/gyms-fitness"><div class="vt">Gyms &amp; Fitness</div><div class="vd">Equipment, classes, and facilities that drive walk-ins.</div><span class="va">See the work &rarr;</span></a>
-    <a class="vcard" href="/work/hospitality"><div class="vt">Hotels &amp; Hospitality</div><div class="vd">Rooms, lobbies, and amenities that drive direct bookings.</div><span class="va">See the work &rarr;</span></a>
-    <a class="vcard" href="/work/schools"><div class="vt">Schools &amp; Athletics</div><div class="vd">Campus and athletics walkthroughs for families and recruits.</div><span class="va">See the work &rarr;</span></a>
-    <a class="vcard" href="/work/parks-events"><div class="vt">Parks &amp; Events</div><div class="vd">Venues, parks, and events captured in immersive 360.</div><span class="va">See the work &rarr;</span></a>
-    <a class="vcard" href="/work/medical-dental"><div class="vt">Medical &amp; Dental</div><div class="vd">Trust-building visuals and Google visibility for practices.</div><span class="va">See the work &rarr;</span></a>
-    <a class="vcard" href="/work/wellness-chiro"><div class="vt">Wellness &amp; Chiropractic</div><div class="vd">Get your practice found where patients are searching.</div><span class="va">See the work &rarr;</span></a>
-  </div>
-</div></section>
-
-<section class="n-section" style="background:var(--n-black);color:#fff;text-align:center"><div class="n-wrap">
-  <p class="n-eyebrow">See what your customers see</p>
-  <h2 class="n-h2" style="color:#fff">Your business could be next.</h2>
-  <p class="n-lead" style="margin:0 auto 22px">Start with a free visibility audit and see exactly where you stand on Google.</p>
-  <a class="n-btn" href="https://ninja360.net/#section-JXWJCHUYEK">Get My Free Visibility Audit</a>
-</div></section>
-
-<!-- FOOTER -->
-<style>
-.nf-foot{background:#23262b;color:#cfd3d9;padding:44px 0 18px}
-.nf-in{max-width:1080px;margin:0 auto;padding:0 22px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
-.nf-foot a{color:#cfd3d9;text-decoration:none;font-size:14px}
-.nf-foot a:hover{color:#fff}
-.nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
-.nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
-.nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
-@media(max-width:780px){.nf-in{grid-template-columns:1fr}}
-</style>
-<footer class="nf-foot">
-  <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
-    <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
-    <div class="nf-col">
-      <p class="nf-h">Contact</p>
-      <a href="tel:+18443606465">(844) 360-6465</a>
-      <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
-      <span style="display:block;margin:6px 0;font-size:14px">Gladstone, MO</span>
-      <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/ninja360net">Facebook</a>
-      <a href="https://www.instagram.com/ninja360net">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
-      <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
+<section class="feat" id="nwk-feat">
+  <div class="wrap">
+    <p class="eyebrow">Featured work</p>
+    <h2>Step inside the work.</h2>
+    <p class="lead">Four industries where you can walk the rooms, watch the films and see what a customer sees before they ever visit.</p>
+    <div class="tiles">
+      <a class="tile" href="https://ninja360.net/restaurants">
+        <div class="ph"><img src="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b260c200fa10ffa2cb896f7.jpg" alt="Inside 54th Street Grill &amp; Bar in Lewisville, TX: 360 virtual tour by Ninja 360" loading="lazy"><span class="chip">32 locations</span></div>
+        <div class="tx"><small>54th Street Grill &amp; Bar &middot; 4 states</small><h3>Restaurants</h3><p>One brand, 32 locations, every one of them captured and published. Tour the whole rollout, location by location.</p><span class="go">See the work <b>&rarr;</b></span></div>
+      </a>
+      <a class="tile" href="https://ninja360.net/wellness-and-chiropractic">
+        <div class="ph"><img src="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690d14654d87179dc90d9.webp" alt="Couples suite at The SpeakEasy Spa, Kansas City, MO: 3D tour by Ninja 360" loading="lazy"><span class="chip">18 films + 3D</span></div>
+        <div class="tx"><small>The SpeakEasy Spa &middot; Kansas City, MO</small><h3>Wellness &amp; Chiropractic</h3><p>Short films and a 3D walkthrough of every room, so new clients feel the calm before they book.</p><span class="go">See the work <b>&rarr;</b></span></div>
+      </a>
+      <a class="tile" href="https://ninja360.net/schools">
+        <div class="ph"><img src="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b26238bb5461a1d58a248a1.webp" alt="Gymnasium at Bishop Miege High School, Roeland Park, KS: 3D tour by Ninja 360" loading="lazy"><span class="chip">45,000+ sq ft in 3D</span></div>
+        <div class="tx"><small>Bishop Miege High School &middot; Roeland Park, KS</small><h3>Schools &amp; Campuses</h3><p>360&deg; tours, 3D walkthroughs and drone film, so families and recruits can walk the campus before they visit.</p><span class="go">See the work <b>&rarr;</b></span></div>
+      </a>
+      <a class="tile" href="https://ninja360.net/parks-and-recreation">
+        <div class="ph"><img src="https://i.ytimg.com/vi/yjIPaWmI9_U/hqdefault.jpg" alt="CPKC Stadium in Kansas City, MO: cinematic reel by Ninja 360" loading="lazy"><span class="chip">360&deg; tours + film</span></div>
+        <div class="tx"><small>Hodge Park &middot; Shoal Creek Park &middot; Parade of Hearts</small><h3>Parks &amp; Recreation</h3><p>Parks, venues and events in 360&deg;, so visitors and planners can see the space before they arrive.</p><span class="go">See the work <b>&rarr;</b></span></div>
+      </a>
     </div>
   </div>
-  <div class="nf-bottom">&copy; Ninja 360 Digital Media. All rights reserved.</div>
-</footer>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <p class="eyebrow">More industries</p>
+    <h2>Whatever you run, we put it on the map.</h2>
+    <div class="cols">
+      <a class="c" href="https://ninja360.net/medical-and-dental"><h3>Medical &amp; Dental</h3><p>Trust-building visuals and Google visibility for practices.</p><span class="go">See the work <b>&rarr;</b></span></a>
+      <a class="c" href="https://ninja360.net/real-estate"><h3>Real Estate</h3><p>Residential and commercial tours for listings, Zillow and social.</p><span class="go">See the work <b>&rarr;</b></span></a>
+      <a class="c" href="https://ninja360.net/automotive"><h3>Automotive</h3><p>Dealership lots, showrooms and service departments.</p><span class="go">See the work <b>&rarr;</b></span></a>
+      <a class="c" href="https://ninja360.net/gyms-fitness"><h3>Gyms &amp; Fitness</h3><p>Equipment, classes and facilities that drive walk-ins.</p><span class="go">See the work <b>&rarr;</b></span></a>
+      <a class="c" href="https://ninja360.net/hospitality"><h3>Hotels &amp; Hospitality</h3><p>Rooms, lobbies and amenities that drive direct bookings.</p><span class="go">See the work <b>&rarr;</b></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <p class="eyebrow">See what your customers see</p>
+    <h2>Your business could be next.</h2>
+    <p>Start with a free visibility audit and see exactly where you stand on Google.</p>
+    <a class="btn" href="https://ninja360.net/free-audit">Get My Free Visibility Audit &rarr;</a>
+    <small>Free visibility audit &middot; No obligation &middot; Kansas City based</small>
+  </div>
+</section>
+
+</div>
