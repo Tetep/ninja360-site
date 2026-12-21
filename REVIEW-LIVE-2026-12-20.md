@@ -1,16 +1,12 @@
 # ninja360.net live review — 2026-12-20
 
-I crawled all 17 sitemap pages, plus privacy, terms and llms.txt, and checked them against the locked brand rules (orange #FF6A00, the ™ rule, Gladstone for NAP and Kansas City for marketing, Brand Kit v2 logos, BBB). All internal links return 200.
+I crawled all 17 sitemap pages, plus privacy, terms and llms.txt, and checked them against the locked brand rules (orange #FF6A00, the ™ rule, Gladstone for NAP and Kansas City for marketing, BBB). All internal links return 200.
 
 **Status 2026-12-21:** [PR #31](https://github.com/Tetep/ninja360-site/pull/31) is merged and llms.txt is live. Everything left is in `GHL-PASTE-KIT-2026-12-21.md`, ready to paste.
 
 ## P1: Tim does these in GHL (they need the builder or a media upload)
-1. **Every logo on the site is a retired bad-hand version** (thumb with blob fingers):
-   - The OG/social share image `ninja360-preview-1200x630.jpg` is on all 17 pages.
-   - The call banner `transparent-ninja-banner-with-map-pin.png` is on home, free-audit, real-estate, restaurants, schools, wellness and work.
-   - `ninja360-logo-main-transparent.png` is on home, real-estate, restaurants, schools, wellness and work.
-   - Replace them with Brand Kit v2: banner → `02_Logos/N360_Lockup-Call_1400w_v2.png`, square logo → `02_Logos/N360_Lockup-Primary-TM_1400w_v2.png`, OG image → a 1200x630 made from the Primary-TM lockup (not in the kit yet).
-2. **Favicon** is a file uploaded in March 2026 (it predates v2). Swap in `05_Web/N360_Favicon_512x512_v2.png` under GHL Site Settings → Favicon.
+1. ~~Swap logos to Brand Kit v2~~ Dropped 2026-12-21: Tim rejected the v2 ninja; the live logos are his approved art.
+2. ~~Favicon swap~~ Dropped with item 1.
 3. **Schema address says Kansas City** on 12 pages (ProfessionalService `addressLocality`). The NAP rule says Gladstone. The repo's `seo/HEAD-SCHEMA.md` is already correct. Re-paste its site-wide block into GHL Head.
 4. **About page is stale.** Live it shows broken images (`YOUR-GHL-HEADSHOT-URL` and four `REPLACE-GHL-URL-…` badges). The repo version (with Pavan) was never pasted. Re-paste `pages/about.html`.
 5. **No ™ anywhere on the live site**, so the trademark specimen isn't ready. Re-pasting the nav from the PR adds NINJA 360™. Also add ™ to the first "We put you on the M.A.P." on home (that's a GHL native heading).
