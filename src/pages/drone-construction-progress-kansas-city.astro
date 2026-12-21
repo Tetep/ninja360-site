@@ -1,0 +1,135 @@
+---
+// /drone-construction-progress-kansas-city: drone service page V01 (2026-12-20), the same page that is live on the GHL site.
+// The body is generated, not hand-edited: _handoff/industry-pages/drone-services/build.py writes
+// out/astro-drone-construction-progress-kansas-city-body-V01.html, copied here as src/fragments/drone-construction-progress-body.html. Posters are in
+// public/media/drone/. Header and footer come from Page, as on every page.
+// Copy rules kept: no prices, no street address, and the body has no trademark symbol (the footer carries it).
+import Page from '../layouts/Page.astro';
+import { ORG_ID } from '../schema.ts';
+import body from '../fragments/drone-construction-progress-body.html?raw';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    provider: { '@id': ORG_ID },
+    "name": "Construction Progress Drone Services Kansas City",
+    "serviceType": "Construction progress photography",
+    "description": "Construction progress photography by drone in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. Same flight path, every visit.",
+    "url": "https://ninja360.net/drone-construction-progress-kansas-city",
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Kansas City",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "MO"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Overland Park",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "KS"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Olathe",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "KS"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Lenexa",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "KS"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Lee's Summit",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "MO"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Independence",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "MO"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is construction progress photography?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is a dated visual record of a project as it is built. With a drone, the same views are captured from the air on every visit, so owners, contractors and lenders can see exactly how far the job has come."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often should a jobsite be flown?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the pace of the job. Fast-moving projects are often flown weekly, most are flown every two weeks or monthly, and some only at milestones such as foundation, topping out, dry-in and completion."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you fly construction sites in Overland Park, Olathe, Lenexa, Lee's Summit and Independence?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We cover the whole Kansas City metro in both Missouri and Kansas, including all five."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you document the inside of the building too?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We scan interiors in 3D with Matterport at key stages, so you have a walkable record of framing and rough-in before the walls close."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it safe to fly over an active jobsite?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Flights are planned with your superintendent, flown under FAA Part 107 rules and scheduled around cranes and crews. We also check the airspace for every address before the first visit."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much do construction drone services cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pricing depends on how often we fly and what is delivered each visit. Tell us about the project and the schedule and we will send a quote."
+        }
+      }
+    ]
+  }
+];
+---
+<Page
+  title={"Construction Progress Photography & Drone Services | Kansas City"}
+  description={"Construction progress photography by drone in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. Same flight path, every visit."}
+  path="/drone-construction-progress-kansas-city"
+  breadcrumb={[{ name: 'Services', path: '/services' }, { name: "Construction Progress", path: '/drone-construction-progress-kansas-city' }]}
+  schema={schema}
+>
+  <Fragment set:html={body} />
+</Page>
