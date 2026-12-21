@@ -20,11 +20,11 @@ hold multiple blocks. VideoObject blocks already live in services/about/work-res
   "priceRange":"$99–$999/mo",
   "address":{"@type":"PostalAddress","addressLocality":"Gladstone","addressRegion":"MO","addressCountry":"US"},
   "founder":{"@type":"Person","name":"Tim Petet"},
-  "sameAs":["https://www.youtube.com/@ninja360vr","https://www.facebook.com/KCNinja360","https://www.instagram.com/kcninja360/","https://www.linkedin.com/company/ninja360/","https://www.tiktok.com/@ninja360digitalma"]
+  "sameAs":["https://www.youtube.com/@ninja360net","https://www.facebook.com/ninja360net","https://www.instagram.com/ninja360net","https://www.linkedin.com/company/ninja360/","https://www.tiktok.com/@ninja360net"]
 }
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Ninja 360","url":"https://ninja360.net"}
+{"@context":"https://schema.org","@type":"WebSite","name":"Ninja 360 Digital Media","alternateName":["Ninja 360","Ninja360"],"url":"https://ninja360.net/"}
 </script>
 ```
 
@@ -43,7 +43,7 @@ hold multiple blocks. VideoObject blocks already live in services/about/work-res
   "hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Google Certified Photographer"}],
   "alumniOf":["VinSolutions","Autotrader","dealer.com","ScriptPro"],
   "homeLocation":{"@type":"Place","name":"Kansas City, Missouri"},
-  "sameAs":["https://www.youtube.com/@ninja360vr","https://www.linkedin.com/company/ninja360/","https://www.facebook.com/KCNinja360","https://www.instagram.com/kcninja360/"]
+  "sameAs":["https://www.youtube.com/@ninja360net","https://www.linkedin.com/company/ninja360/","https://www.facebook.com/ninja360net","https://www.instagram.com/ninja360net"]
 }
 </script>
 ```
