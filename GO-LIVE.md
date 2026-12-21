@@ -172,6 +172,35 @@ Use `data/redirects.csv`. Cloudflare → **Rules → Redirect Rules**, 301 each 
 
 ---
 
+## Status 2026-12-19 — /restaurants view ticker
+
+Tim asked for an old-time counter on `/restaurants` in place of the "5.5M+ Google Views" stat tile.
+
+- **Block:** `components/view-ticker.html` (one self-contained element, id `vtick`). Counts once from
+  `data-from` to `data-to` (millions) over `data-secs` seconds when scrolled into view, then stops and shows
+  the "+". Without JavaScript, or with reduced motion on, it shows the final number and does not move.
+  To reuse on another page, change those three values and the label text.
+- **On `/restaurants`:** set to 4 → 100 over 15 seconds. The stats row is three tiles (32 · 4 · 5); the
+  ticker band sits right under it. Label: "Views across Google and social media".
+- **V04 (2026-12-21, Tim; not live until pasted):** starts as soon as the page loads instead of waiting for a
+  scroll; runs 60 seconds instead of 300 (`data-secs`); the box stays centred with the "+" hanging off its
+  right edge; the 5.5 million+ sentence is removed from the "Verified proof" line. Also to change in
+  GoHighLevel's SEO settings (not in the code): the page description still ends "5.5M+ cumulative Google
+  views." New text: "Ninja 360 captured and published the visibility media for all 32 54th Street Grill &
+  Bar locations across 4 states."
+- **V03 (2026-12-20, Tim, preview):** starts at 0 and runs 5 minutes (`data-secs` 300); the last 40 ticks take the final 4 s.
+- **V02 (2026-12-20, Tim):** full odometer, nine wheels down to the ones. Starts at 25,000,000, the low wheels
+  spin fast and slow down, the last 40 counts tick over one at a time, and it stops at 100,000,000 with the "+".
+  Settings: `data-from`, `data-to`, `data-secs` (14), `data-ticks` (40). The wheel count follows `data-to`.
+- **Basis for the number (Tim, 12/19):** 5.5M Google views is the verified figure. 100 million is Tim's
+  estimate of total reach including 54th Street's own social posts; 54th Street has not given a number.
+- **Paste file for GoHighLevel:** `ghl/restaurants-body.html` is the page's body element as live on 12/19
+  with the ticker added (same as `src/fragments/restaurants-body.html`, but with the GHL media URLs).
+- **Not live until pasted:** this repo cannot change GoHighLevel. Paste the file into the body element of
+  the `/restaurants` step, save and publish.
+
+---
+
 ## Still-open content (non-blocking)
 - Tim's headshot on `/about` (upload to GHL media, drop into the marked box).
 - KPI / Key-Person-of-Influence content pass for About + How-It-Works (run the `ninja360-kpi-builder` skill).
