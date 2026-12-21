@@ -23,16 +23,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -46,7 +46,7 @@ Publish order, top to bottom. For **each** page in GHL:
      KEEP your existing GHL nav at the top, your native AUDIT FORM section
      (#section-JXWJCHUYEK), and your footer. This replaces the middle content
      sections only. StoryBrand: customer = hero, Ninja-360 = guide.
-     Brand palette: charcoal #31343B + orange #FF8D2D (from ninja-360.com).
+     Brand palette: charcoal #31343B + orange #FF6A00 (from ninja-360.com).
      GHL PAGE SEO:
        Title: Get Found on Google in Kansas City | Ninja-360 Local Visibility
        Meta:  Ninja-360 puts Kansas City businesses on the map - better visuals,
@@ -54,7 +54,7 @@ Publish order, top to bottom. For **each** page in GHL:
               Start with a free visibility audit. -->
 
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:84px 0}
@@ -113,7 +113,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -127,10 +127,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -150,7 +150,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -174,16 +174,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -251,7 +251,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -265,10 +265,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -288,7 +288,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -313,16 +313,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -387,7 +387,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -401,10 +401,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -427,16 +427,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -554,7 +554,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -568,10 +568,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -591,7 +591,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -614,16 +614,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -677,7 +677,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -691,10 +691,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -848,7 +848,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -877,16 +877,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -1002,7 +1002,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -1016,10 +1016,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -1039,7 +1039,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -1068,16 +1068,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -1141,7 +1141,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -1155,10 +1155,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -1178,7 +1178,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -1204,16 +1204,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -1258,7 +1258,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -1272,10 +1272,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -1295,7 +1295,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -1321,16 +1321,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -1389,7 +1389,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -1403,10 +1403,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -1426,7 +1426,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -1452,16 +1452,16 @@ Publish order, top to bottom. For **each** page in GHL:
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -1513,7 +1513,7 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -1527,10 +1527,10 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -1791,7 +1791,7 @@ document.addEventListener('click', function (e) {
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -1817,16 +1817,16 @@ document.addEventListener('click', function (e) {
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -1890,7 +1890,7 @@ document.addEventListener('click', function (e) {
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -1904,10 +1904,10 @@ document.addEventListener('click', function (e) {
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -1927,7 +1927,7 @@ document.addEventListener('click', function (e) {
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -1953,16 +1953,16 @@ document.addEventListener('click', function (e) {
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -2014,7 +2014,7 @@ document.addEventListener('click', function (e) {
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -2028,10 +2028,10 @@ document.addEventListener('click', function (e) {
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
@@ -2051,7 +2051,7 @@ document.addEventListener('click', function (e) {
 
 ```html
 <style>
-:root{--n-red:#FF8D2D;--n-red-dk:#E67A1C;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
+:root{--n-red:#FF6A00;--n-red-dk:#E65F00;--n-black:#31343B;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9;}
 .n-wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .n-section{padding:56px 0}
 .n-hero{background:linear-gradient(135deg,#31343B,#23262b);color:#fff;padding:72px 0}
@@ -2077,16 +2077,16 @@ document.addEventListener('click', function (e) {
 .nv-nav{position:sticky;top:0;z-index:50;background:#31343B;border-bottom:1px solid rgba(255,255,255,.08)}
 .nv-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nv-logo{display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;margin-right:auto;color:#fff}
-.nv-logo span{color:#FF8D2D}
+.nv-logo span{color:#FF6A00}
 .nv-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nv-links a{color:#d4d7dd;text-decoration:none;font-weight:600;font-size:14px}
 .nv-links a:hover{color:#fff}
-.nv-cta{background:#FF8D2D;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
-.nv-cta:hover{background:#E67A1C}
+.nv-cta{background:#FF6A00;color:#fff !important;padding:9px 16px;border-radius:7px;font-weight:700}
+.nv-cta:hover{background:#E65F00}
 @media(max-width:640px){.nv-logo{font-size:18px}.nv-links{gap:13px;font-size:13px;width:100%;justify-content:flex-start}}
 </style>
 <nav class="nv-nav"><div class="nv-in">
-  <a class="nv-logo" href="/">NINJA<span>360</span></a>
+  <a class="nv-logo" href="/">NINJA<span>360</span><sup style="font-size:.5em;margin-left:2px;vertical-align:super">™</sup></a>
   <div class="nv-links">
     <a href="/how-it-works">How It Works</a>
     <a href="/work">Work</a>
@@ -2137,7 +2137,7 @@ document.addEventListener('click', function (e) {
         <div class="wc-body"><h3 class="wc-name">Adjustments While Pregnant</h3><p class="wc-city"></p><div class="wc-badges"><span>Video</span></div></div>
       </article>
   </div>
-  <p class="n-sub" style="margin-top:18px">Kobler Chiropractic is a multi-location case study &mdash; see the full video series on our <a href="https://www.youtube.com/@ninja360vr" style="color:var(--n-red);font-weight:700">YouTube channel</a>.</p>
+  <p class="n-sub" style="margin-top:18px">Kobler Chiropractic is a multi-location case study &mdash; see the full video series on our <a href="https://www.youtube.com/@ninja360net" style="color:var(--n-red);font-weight:700">YouTube channel</a>.</p>
 </div></section>
 
 <section class="n-section" style="background:var(--n-black);color:#fff;text-align:center"><div class="n-wrap">
@@ -2155,7 +2155,7 @@ document.addEventListener('click', function (e) {
 .nf-foot a:hover{color:#fff}
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
-.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF8D2D}
+.nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
@@ -2169,10 +2169,10 @@ document.addEventListener('click', function (e) {
       <a href="https://ninja360.net/#section-JXWJCHUYEK">Free Visibility Audit</a>
       <span style="display:block;margin:6px 0;font-size:14px">Kansas City, MO</span>
       <p class="nf-h" style="margin-top:14px">Follow</p>
-      <a href="https://www.facebook.com/KCNinja360">Facebook</a>
-      <a href="https://www.instagram.com/kcninja360/">Instagram</a>
-      <a href="https://www.youtube.com/@ninja360vr">YouTube</a>
-      <a href="https://www.tiktok.com/@ninja360digitalma">TikTok</a>
+      <a href="https://www.facebook.com/ninja360net">Facebook</a>
+      <a href="https://www.instagram.com/ninja360net">Instagram</a>
+      <a href="https://www.youtube.com/@ninja360net">YouTube</a>
+      <a href="https://www.tiktok.com/@ninja360net">TikTok</a>
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
