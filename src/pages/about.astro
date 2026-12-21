@@ -80,16 +80,19 @@ const SKILLS = ['Google Certified Photographer', 'Web Development', 'Graphic Des
     </div>
   </section>
 
-  <section class="section white">
-    <div class="wrap founder">
-      <Image src={tim} alt="Tim Petet, Ninja 360 founder, Kansas City" width={320} height={400} densities={[1, 2]} loading="lazy" class="founder-photo" />
+  <section class="section dark">
+    <div class="wrap">
+    <article class="founder">
+      <Image src={tim} alt="Tim Petet, Ninja 360 founder, Kansas City" width={190} height={238} densities={[1, 2]} loading="lazy" class="founder-photo" />
       <div>
-        <p class="eyebrow">The root of the philosophy</p>
-        <h2>Tim Petet — Owner / Operator</h2>
+        <p class="founder-lane">The root of the philosophy</p>
+        <h2 class="founder-name">Tim Petet</h2>
+        <p class="founder-role">Owner / Operator</p>
         <ul class="skills">{SKILLS.map((s) => <li>{s}</li>)}</ul>
         <p class="sub">Every philosophy above is autobiography before it's strategy. Tim is a Kansas City native and a web developer-turned-photographer who spent years building marketing technology for the big leagues — VinSolutions, Autotrader, dealer.com, ScriptPro — and brought everything he learned back to Main Street.</p>
         <p class="sub">Ninja 360 began as a hobby: Google virtual tours, born from a fascination with virtual reality. The work was good enough that Google made him a Certified Photographer, and being findable turned the hobby into a business. With formal training in marketing and sales, he now does the same for the businesses he grew up around — building their websites, optimizing their Google Business Profiles, managing their listings, and telling their stories the way he'd want his own told.</p>
       </div>
+    </article>
     </div>
   </section>
 
@@ -112,13 +115,19 @@ const SKILLS = ['Google Certified Photographer', 'Web Development', 'Graphic Des
   .root { margin: 18px 0 6px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #4b4f57; }
   blockquote { margin: 0; padding: 2px 0 2px 18px; border-left: 3px solid var(--orange); font-style: italic; font-size: 18px; color: #2c2f35; }
 
-  .founder { display: grid; grid-template-columns: 320px 1fr; gap: 36px; align-items: start; }
-  .founder-photo { width: 320px; height: auto; border-radius: 14px; }
+  /* Tim's card in the same look as Pavan's (Tim, 12/21: "restyle"); copy unchanged. */
+  .founder { display: grid; grid-template-columns: 240px 1fr; gap: 28px; align-items: center; padding: 26px 28px; border: 1px solid rgba(255, 106, 0, 0.35); border-radius: 16px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015)); }
+  .founder-photo { justify-self: center; width: 190px; height: 190px; border: 2px solid rgba(255, 106, 0, 0.7); border-radius: 50%; object-fit: cover; object-position: 50% 18%; }
+  .founder-lane { display: inline-block; margin: 0 0 12px; padding: 4px 12px; border: 1px solid rgba(255, 106, 0, 0.5); border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; }
+  .founder-name { margin: 0 0 8px; font-family: var(--font-body); font-size: clamp(26px, 3.4vw, 34px); letter-spacing: 0.03em; text-transform: uppercase; }
+  .founder-role { margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #d6d8dd; }
+  .founder .sub { color: #d6d8dd; }
   .skills { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 18px; padding: 0; list-style: none; }
-  .skills li { padding: 4px 12px; border: 1px solid #c9ccd3; border-radius: 999px; font-size: 13px; font-weight: 600; color: #3f434a; }
-  @media (max-width: 760px) {
-    .founder { grid-template-columns: 1fr; }
-    .founder-photo { width: min(320px, 100%); }
+  .skills li { padding: 4px 12px; border: 1px solid rgba(255, 106, 0, 0.5); border-radius: 999px; font-size: 13px; font-weight: 600; color: #f0e6d8; }
+  @media (max-width: 720px) {
+    .founder { grid-template-columns: 1fr; gap: 18px; padding: 28px 20px; text-align: center; }
+    .skills { justify-content: center; }
+    .founder .sub { text-align: left; }
   }
 
   .motto { margin: 6px 0 18px; font: 700 clamp(22px, 3vw, 30px)/1.25 var(--font-head); color: var(--charcoal); }
