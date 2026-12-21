@@ -42,6 +42,6 @@ Locked card: Drive `Ninja-360 — Business Identity Standard + Platform Punchlis
 - Phone: **(844) 360-6465** · Email: **info@ninja360.net** · Handle: **@ninja360net**
 - Site: **ninja360.net**
 - Phone rule (corrected 2026-11-15): advertising uses the vanity **Call 844-360-NINJA** (it dials correctly like 1-800-MATTRESS — the switch routes on the first 10 digits and drops the extra letter). Only tappable/machine-read surfaces (tel: links, schema telephone) use the bare digits **1-844-360-6465**.
-- - Brand orange **#FF6A00** (charcoal #31343B). `styles/ninja360.css` + page CSS still use #FF8D2D — drift, fix to #FF6A00.
+- - Brand orange **#FF6A00** only (charcoal #31343B, hover #E65F00). #FF8D2D / #FC7202 / #FF6203 retired; repo swept 2026-12-20.
   - - Listing category: primary **Drone service**; secondary Aerial photographer / Video production service / Photographer / Marketing agency / Internet marketing service (10/19 decision; the 10/27 card drifted — Ter not Terrace, no Commercial photographer)
 - Positioning: local **visibility** system - "get found and chosen on Google." NOT "virtual tour company."
