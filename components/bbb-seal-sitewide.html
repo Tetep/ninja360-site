@@ -7,8 +7,8 @@
     if(document.querySelector('.nf-bbb')) return;
     var b=document.querySelector('.nf-bottom, .nx-fbot'); if(!b) return;
     var d=document.createElement('div'); d.className='nf-bbb';
-    d.style.cssText='max-width:1080px;margin:18px auto 0;padding:0 22px';
-    d.innerHTML=SEAL; b.parentNode.insertBefore(d,b);
+    d.style.cssText='max-width:'+(b.className.indexOf('nx-fbot')>-1?1240:1080)+'px;margin:18px auto 0;padding:0 22px';
+    d.innerHTML=SEAL; var i=d.querySelector('img'); i.style.maxWidth='100%'; i.style.height='auto'; b.parentNode.insertBefore(d,b);
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
   setTimeout(add,1500);
