@@ -3,19 +3,34 @@
 // pages/services.html on main. Kept verbatim except "Ninja-360" -> "Ninja 360" (locked rule 1).
 // Schema: the kit's three Service blocks (src/schema.ts), plus the breadcrumb.
 // ™: no "Ninja 360" in the visible copy, so the footer's name keeps it.
+// 12/20: the Drone card links the three drone service pages (same change as the live GHL /services).
+// 12/20 later: FPV drone video (/fpv-drone-video-kansas-city) added to the Drone and Video cards (GHL /services V03).
 import Page from '../layouts/Page.astro';
 import YouTube from '../components/YouTube.astro';
 import { AUDIT_CTA } from '../consts.ts';
 import { services } from '../schema.ts';
 
-const CAPTURE = [
-  { tag: 'Drone', title: 'Drone Photography', body: 'Aerial photo & video that makes your location and brand stand out.' },
+type Card = { tag: string; title: string; body: string; links?: { href: string; label: string }[] };
+
+const CAPTURE: Card[] = [
+  {
+    tag: 'Drone', title: 'Drone Photography', body: 'Aerial photo & video that makes your location and brand stand out.',
+    links: [
+      { href: '/drone-photography-kansas-city', label: 'Drone photography' },
+      { href: '/fpv-drone-video-kansas-city', label: 'FPV fly-through video' },
+      { href: '/drone-mapping-kansas-city', label: 'Drone mapping & 3D site maps' },
+      { href: '/drone-construction-progress-kansas-city', label: 'Construction progress photography' },
+    ],
+  },
   { tag: '360 Tours', title: 'Google & Custom 360 Virtual Tours', body: 'Immersive tours for Google Maps/Search, your website, Zillow, email, and social.' },
   { tag: 'Matterport', title: 'Matterport Walkthroughs', body: 'Dollhouse 3D walkthroughs for real estate, hospitality, and large spaces.' },
   { tag: 'Photo', title: 'Professional & Product Photography', body: 'Clean, on-brand stills for your profile, site, and listings.' },
-  { tag: 'Video', title: 'Video & Social Content', body: 'Reels, FPV, and interview-style video for YouTube, TikTok, and Facebook.' },
+  {
+    tag: 'Video', title: 'Video & Social Content', body: 'Reels, FPV, and interview-style video for YouTube, TikTok, and Facebook.',
+    links: [{ href: '/fpv-drone-video-kansas-city', label: 'FPV fly-through films' }],
+  },
 ];
-const PUBLISH = [
+const PUBLISH: Card[] = [
   { tag: 'Google', title: 'Google Business Profile Optimization', body: 'Complete, optimized, and publishing to Google Maps & Search.' },
   { tag: 'Listings', title: 'Local Listings & Citations', body: 'Consistent name, address, and phone across the web.' },
   { tag: 'Web', title: 'Website & Embeds', body: 'Tours, video, and QR codes embedded where they convert.' },
@@ -47,7 +62,14 @@ const PUBLISH = [
       <p class="sub">High-quality media that builds instant trust and shows customers why to choose you.</p>
       <div class="cards five">
         {CAPTURE.map((c) => (
-          <div class="card"><p class="tag">{c.tag}</p><h3>{c.title}</h3><p>{c.body}</p></div>
+          <div class="card">
+            <p class="tag">{c.tag}</p><h3>{c.title}</h3><p>{c.body}</p>
+            {c.links && (
+              <ul class="card-links">
+                {c.links.map((l) => <li><a class="textlink" href={l.href}>{l.label}</a></li>)}
+              </ul>
+            )}
+          </div>
         ))}
       </div>
     </div>
