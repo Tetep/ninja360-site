@@ -1,0 +1,135 @@
+---
+// /drone-photography-kansas-city: drone service page V03 (2026-12-21), the same page that is live on the GHL site.
+// The body is generated, not hand-edited: _handoff/industry-pages/drone-services/build.py writes
+// out/astro-drone-photography-kansas-city-body-V03.html, copied here as src/fragments/drone-photography-body.html. Posters are in
+// public/media/drone/. Header and footer come from Page, as on every page.
+// Copy rules kept: no prices, no street address, and the body has no trademark symbol (the footer carries it).
+import Page from '../layouts/Page.astro';
+import { ORG_ID } from '../schema.ts';
+import body from '../fragments/drone-photography-body.html?raw';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    provider: { '@id': ORG_ID },
+    "name": "Drone Photography Kansas City",
+    "serviceType": "Drone photography",
+    "description": "Drone photography, aerial video and FPV fly-throughs in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. FAA Part 107 certified.",
+    "url": "https://ninja360.net/drone-photography-kansas-city",
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Kansas City",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Missouri"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Overland Park",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Kansas"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Olathe",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Kansas"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Lenexa",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Kansas"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Lee's Summit",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Missouri"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Independence",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Missouri"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is your drone pilot FAA certified?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Ninja 360 Digital Media is led by Tim Petet, an FAA Part 107 certified drone pilot, and commercial flights are planned and flown under Part 107 rules."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you fly near downtown Kansas City or the airports?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Often, yes. Parts of the metro sit inside controlled airspace around the downtown airport, KCI, Johnson County Executive in Olathe and New Century AirCenter. We check every address first and request FAA authorization (LAANC) when it is required. Some spots have altitude limits and a few cannot be flown at all. We will tell you before you book."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does drone photography cost in Kansas City?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the location, the airspace and what you need delivered: a few stills, a full video, an FPV fly-through or a mix. Tell us about the shoot and we will send a quote."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if the weather is bad on shoot day?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Wind, rain and low clouds ground drones. We watch the forecast with you and move the flight to the next good window."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a drone service near me?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you are in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit, Independence or anywhere in between, yes. We fly across the metro in both Missouri and Kansas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you do more than drone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Drone is one part of what we shoot. We also build 360° virtual tours, Matterport 3D walkthroughs and video, and publish them where customers look."
+        }
+      }
+    ]
+  }
+];
+---
+<Page
+  title={"Drone Photography Kansas City | Aerial & FPV Video | Ninja 360"}
+  description={"Drone photography, aerial video and FPV fly-throughs in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. FAA Part 107 certified."}
+  path="/drone-photography-kansas-city"
+  breadcrumb={[{ name: 'Services', path: '/services' }, { name: "Drone Photography", path: '/drone-photography-kansas-city' }]}
+  schema={schema}
+>
+  <Fragment set:html={body} />
+</Page>
