@@ -53,15 +53,18 @@ Drive, not this repo):
   entity only is NINJA-360 DIGITAL MEDIA LLC) · Phone **(844) 360-6465** · Site **ninja360.net** ·
   Positioning: local **visibility** system ("get found and chosen on Google"), NOT a
   "virtual tour company."
-- **Phone rule (Identity Standard, 2026-11-10):** anything a customer can tap or dial shows
-  **1-844-360-6465**. "360-NINJA" is a spoken/sung mnemonic only — N-I-N-J-A is five letters, a
-  keypad takes four, so "Call 844-360-NINJA" mis-dials. Never put "Call" in front of 360-NINJA.
-- **ADDRESS HOLD (Tim, 2026-11-13):** until the 3205 inventory is reviewed and an address
-  policy is decided, **no new asset, page, draft, schema, or listing gets `3205 NE 70th Ter`.**
-  If a field requires an address, leave it blank and flag it. The address already appears in
-  every page footer, the JSON-LD, `/about`, `llms.txt`, README and BELT-SYSTEM-V3 — leave those
-  as they are until the decision; don't add more. Inventory + open decision: Drive `_Inbox` →
-  `2026-11-13 — 3205 ADDRESS INVENTORY` (BUILD → Murdoch + FACE).
+- **Phone (corrected 2026-11-15):** On anything tappable or machine-read (`tel:` links, schema `telephone`), the destination
+  must be `+18443606465` (1-844-360-6465). The visible label may use the vanity form
+  “Call 844-360-NINJA” — it dials correctly like 1-800-MATTRESS (the switch routes on the first 10
+  digits and drops the extra letter). Advertising and on-screen copy use 844-360-NINJA freely; only
+  the underlying `href`/schema value must be the bare digits.
+- **ADDRESS POLICY — Option B, service-area posture (Tim, decided 2026-11-14; replaces the
+  11/13 hold):** public surfaces carry **Gladstone, MO** only — never a street address or ZIP.
+  Footer, `/about` NAP, `llms.txt` and README say "Gladstone, MO"; JSON-LD keeps a PostalAddress
+  with locality/region/country only and lists `areaServed` (Gladstone, MO + Kansas City metro).
+  If a field truly requires a street (legal / third-party records), flag it to Tim — don't fill
+  it here. Inventory: the 2026-11-13 address inventory doc in Drive `_Inbox` (find it by
+  searching "address inventory"; its id and title stay out of this repo).
 - **Brand orange is `#FF6A00`** — one hex everywhere (charcoal `#31343B`). The website CSS still
   carries `#FF8D2D` (`--n-red`) and the embroidery SVGs `#FC7202`; both are drift to be fixed to
   `#FF6A00`, not a second palette. Logo kit = Drive `Ninja-360 — Brand Assets` (5 PNGs, opaque
@@ -70,8 +73,9 @@ Drive, not this repo):
   Promote) · micro-niche = **local visibility in Kansas City** (not marketing / SEO /
   photography / drone / virtual-tours) · markets: primary **restaurants & cafés**, secondary
   dental/chiro/wellness, white-whale multi-location chains · product ladder (**Belt System V3**,
-  canonical 2026-10-22 — see `BELT-SYSTEM-V3.md`): **Free Visibility Audit → White Belt
-  ($300 build · $99/mo · 6-mo) → Brown Belt ($1,000 build · $299/mo · 12-mo) → Black Belt
+  canonical 2026-10-22 — see `BELT-SYSTEM-V3.md`; prices live only in Drive, never in this
+  public repo): **Free Visibility Audit → White Belt (6-mo term) → Brown Belt (12-mo term) →
+  Black Belt
   "Facilities Ninja" (by invitation only, custom SOW, not sold off the page)**. No
   Chain/Enterprise tier. **No paid ads, no social management** (Rule 48). Frameworks: **KPI 5 Ps
   + StoryBrand SB7** (customer = hero, Ninja-360 = guide).

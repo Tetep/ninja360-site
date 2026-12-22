@@ -1,9 +1,11 @@
 # Belt System V3 — Operating Pack (repo mirror)
 
-**Canonical source:** Drive `Ninja-360 Core` → `03 - Product — Belt System V3 Operating Pack (CANONICAL) — 2026-10-22`
-(https://drive.google.com/file/d/115PxzjK8HrQqrN66EhpwRX6ocNnANqn7/view). **If this file and the
+**Canonical source:** Drive `Ninja-360 Core` → `03 - Product — Belt System V3 Operating Pack (CANONICAL) — 2026-10-22`.
+**If this file and the
 Drive doc disagree, Drive wins.** Effective 2026-10-22. Owner: Tim Petet. Supersedes the Jun 26/29
 pricing doc §1–2, the Business Core belt tiers, and every Lucid/Gabe-dependent figure.
+
+**Public mirror:** every price below is shown as [price]. Current prices live only in Drive.
 
 **Principle:** low price, high volume. The build fee carries human labor; the monthly is carried by
 GHL automation plus a small fixed routine. Google-first. **No social management. No paid ads**
@@ -13,8 +15,8 @@ GHL automation plus a small fixed routine. Google-first. **No social management.
 
 | | WHITE BELT — "Get on the map" | BROWN BELT — "Get chosen" | BLACK BELT — "Facilities Ninja" |
 |---|---|---|---|
-| Build | **$300**, paid in full at signing ($150 for Local Spotlight campaign clients) | **$1,000** — $500 at signing / $500 at go-live | By invitation. Custom SOW. |
-| Monthly | **$99** | **$299** | — |
+| Build | **[price]**, paid in full at signing ([price] for Local Spotlight campaign clients) | **[price]** — [price] at signing / [price] at go-live | By invitation. Custom SOW. |
+| Monthly | **[price]** | **[price]** | — |
 | Term | 6 months | 12 months | — |
 | Delivery | ≤14 days from shoot | ≤21 days from shoot | — |
 | Buyer | Owner who isn't showing up on Google | Owner who wants the phone to ring and the listing to sell | Multi-site owners, facilities, chains (digital twins) |
@@ -22,8 +24,8 @@ GHL automation plus a small fixed routine. Google-first. **No social management.
 
 Ads line (both): **"No ads. Just your listing, working."**
 
-**Add-ons (any belt, priced as-is in QB):** Cinematic Shot single $400 / 3-pack $999 · Drone Video
-3-Pack $999 · FPV Upgrade $2,000 / Live Action $3,000 · Seasonal Refresh Shoot (quote) · Social
+**Add-ons (any belt, priced as-is in QB):** Cinematic Shot single [price] / 3-pack [price] · Drone Video
+3-Pack [price] · FPV Upgrade [price] / Live Action [price] · Seasonal Refresh Shoot (quote) · Social
 Video Cutdowns (quote; client posts) · Extra Location (quote) · Rush Delivery (quote).
 
 ## 2. White Belt — scope
@@ -54,7 +56,7 @@ Business Connect, Bing Places, Yelp, Facebook — NAP matched to Google) · **GH
 
 **Monthly:** White routine, plus six GHL turnkeys running — missed-call text-back · review requests ·
 chat widget + Google Business Messages · booking calendar w/ reminders · unified inbox · review
-widget · Kuula hosting + ≤2 tour edits/month · GHL phone/SMS usage pass-through (≈$5–15/mo,
+widget · Kuula hosting + ≤2 tour edits/month · GHL phone/SMS usage pass-through (≈[price]–[price]/mo,
 itemized).
 
 **Not included:** weekly posting, monthly new video, mini-shoots, social management, paid ads,
@@ -67,7 +69,7 @@ FB/IG admin access · website access or dev contact for widget embed.
 
 Matterport digital twin + 360 interior/exterior + roof + asset capture (MEP, refrigeration, major
 equipment make/model/serial) + aerial ortho/orbit/45s, hosted on the Facility Intelligence platform
-(Pavan). Priced by SOW per site; QB anchors: Matterport Base $300 + $0.15/sq ft · hosting $50/mo
+(Pavan). Priced by SOW per site; QB anchors: Matterport Base [price] + [price]/sq ft · hosting [price]/mo
 min (3-mo min). **No Stripe product, agreement, or GHL build until the first scoped deal.** First
 target: 54th Street. Pavan partnership terms must be in writing before the first paid deal.
 
@@ -89,8 +91,8 @@ target: 54th Street. Pavan partnership terms must be in writing before the first
 
 ## 6. GHL build spec (snapshot "Ninja 360 Client — V3")
 
-- **Agency products:** White Build $300 · White Build (Campaign) $150 · White Sub $99/mo · Brown
-  Build Deposit $500 · Brown Build Completion $500 · Brown Sub $299/mo.
+- **Agency products:** White Build [price] · White Build (Campaign) [price] · White Sub [price]/mo · Brown
+  Build Deposit [price] · Brown Build Completion [price] · Brown Sub [price]/mo.
 - **Agreements:** White · Brown (merge fields: contact name, business, address, contract length,
   build fee, monthly, start-at-go-live clause).
 - **Snapshot:** custom fields (Belt, Go-Live Date, Tour URL, Kuula URL, Inside Page URL, GBP Link,
@@ -110,12 +112,11 @@ target: 54th Street. Pavan partnership terms must be in writing before the first
   is completed.
 - 48 h notice to cancel a shoot; weather/airspace reschedules free.
 - Ninja 360 owns work product; client gets a perpetual non-exclusive license. Hosted tour access
-  ends at termination unless hosting continues at $50/mo.
+  ends at termination unless hosting continues at [price]/mo.
 - Reviews answered in the client's voice; Brown review requests only to customers the client marks
   as served; no incentives.
 - No paid advertising under the agreement.
-- Signer: James Petet, Ninja 360 Digital Media LLC, 3205 NE 70th Ter, Gladstone, MO 64119,
-  (844) 360-6465.
+- Signer: James Petet, Ninja 360 Digital Media LLC, Gladstone, MO, (844) 360-6465.
 
 ## 8. Standing sales lines
 
@@ -132,19 +133,19 @@ target: 54th Street. Pavan partnership terms must be in writing before the first
 ## 9. What this means for the site
 
 - `/pricing`: two cards (White, Brown) + one Facilities Ninja line + the "No ads" line. Remove
-  $999, "annual refresh included," "premium tier," any Chain/Enterprise tier.
+  [price], "annual refresh included," "premium tier," any Chain/Enterprise tier.
 - Both card CTAs → Free Visibility Audit (`https://ninja360.net/#section-JXWJCHUYEK`).
 - Audit reports live at `/audits/{slug}`, noindex.
 
 ## 10. Open items (from the Drive pack's reconciliation checklist)
 
-- Stripe: archive 3 Black prices; Brown Sub → $299; add White Build (Campaign) $150 — Tim
+- Stripe: archive 3 Black prices; Brown Sub → [price]; add White Build (Campaign) [price] — Tim
 - QB: mirror Stripe; inactivate BLT Black ×3, MAP Starter/Growth/Pro, PKG Website-Ready/Cinematic —
   Mr. T stages, Tim clicks
 - GHL: products + two agreements; snapshot with turnkeys — Tim / Pavan
 - `/pricing` rebuild — BUILD (this repo → GHL)
 - Pavan partnership terms in writing before first Black deal — Tim
-- Decide: $150 campaign price is a *campaign price*, not a "waived build fee" (early-termination
+- Decide: [price] campaign price is a *campaign price*, not a "waived build fee" (early-termination
   clause) — state it in the agreement.
 - Decide: go-live → first charge on the next 15th can leave up to a month unbilled; say so in the
   agreement if intended.

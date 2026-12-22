@@ -17,8 +17,7 @@ hold multiple blocks. VideoObject blocks already live in services/about/work-res
   "url":"https://ninja360.net",
   "telephone":"+1-844-360-6465",
   "areaServed":"Kansas City metro (MO/KS)",
-  "priceRange":"$99–$999/mo",
-  "address":{"@type":"PostalAddress","streetAddress":"3205 NE 70th Ter","addressLocality":"Gladstone","addressRegion":"MO","postalCode":"64119","addressCountry":"US"},
+  "address":{"@type":"PostalAddress","addressLocality":"Gladstone","addressRegion":"MO","addressCountry":"US"},
   "founder":{"@type":"Person","name":"Tim Petet"},
   "sameAs":["https://www.youtube.com/@ninja360vr","https://www.facebook.com/KCNinja360","https://www.instagram.com/kcninja360/","https://www.linkedin.com/company/ninja360/","https://www.tiktok.com/@ninja360digitalma"]
 }
@@ -81,7 +80,7 @@ hold multiple blocks. VideoObject blocks already live in services/about/work-res
     {"@type":"Question","name":"How long until I see results?","acceptedAnswer":{"@type":"Answer","text":"Your media and Google Business Profile improvements go live quickly. Local visibility compounds over weeks as Google indexes the updates and you stay consistently active."}},
     {"@type":"Question","name":"Do I need a website to work with Ninja 360?","acceptedAnswer":{"@type":"Answer","text":"No. Much of local visibility lives on your Google Business Profile, Maps, and listings. We can also embed tours and video into any site you do have."}},
     {"@type":"Question","name":"What areas does Ninja 360 serve?","acceptedAnswer":{"@type":"Answer","text":"We're based in Kansas City and serve the greater KC metro across Missouri and Kansas, plus multi-location clients in other markets."}},
-    {"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"Three plans: White Belt $99/month, Brown Belt $499/month, and Black Belt $999/month. Every engagement starts with a free visibility audit."}}
+    {"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on your belt or the services you pick. You get a clear quote after your free audit and call, before anything starts."}}
   ]
 }
 </script>
