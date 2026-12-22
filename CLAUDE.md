@@ -63,7 +63,8 @@ Drive, not this repo):
   Footer, `/about` NAP, `llms.txt` and README say "Gladstone, MO"; JSON-LD keeps a PostalAddress
   with locality/region/country only and lists `areaServed` (Gladstone, MO + Kansas City metro).
   If a field truly requires a street (legal / third-party records), flag it to Tim — don't fill
-  it here. Inventory: Drive `_Inbox` → `2026-11-13 — 3205 ADDRESS INVENTORY`.
+  it here. Inventory: the 2026-11-13 address inventory doc in Drive `_Inbox` (find it by
+  searching "address inventory"; its id and title stay out of this repo).
 - **Brand orange is `#FF6A00`** — one hex everywhere (charcoal `#31343B`; hover shade `#E65F00`).
   `#FF8D2D`, `#FC7202` and `#FF6203` are retired (locked by Tim 2026-12-08); repo CSS was swept
   to `#FF6A00` on 2026-12-20. **Approved logos = Tim's original ninja mark** in Drive
@@ -78,8 +79,9 @@ Drive, not this repo):
   Promote) · micro-niche = **local visibility in Kansas City** (not marketing / SEO /
   photography / drone / virtual-tours) · markets: primary **restaurants & cafés**, secondary
   dental/chiro/wellness, white-whale multi-location chains · product ladder (**Belt System V3**,
-  canonical 2026-10-22 — see `BELT-SYSTEM-V3.md`): **Free Visibility Audit → White Belt
-  ($300 build · $99/mo · 6-mo) → Brown Belt ($1,000 build · $299/mo · 12-mo) → Black Belt
+  canonical 2026-10-22 — see `BELT-SYSTEM-V3.md`; prices live only in Drive, never in this
+  public repo): **Free Visibility Audit → White Belt (6-mo term) → Brown Belt (12-mo term) →
+  Black Belt
   "Facilities Ninja" (by invitation only, custom SOW, not sold off the page)**. No
   Chain/Enterprise tier. **No paid ads, no social management** (Rule 48). Frameworks: **KPI 5 Ps
   + StoryBrand SB7** (customer = hero, Ninja-360 = guide).
