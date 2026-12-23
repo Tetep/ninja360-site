@@ -66,7 +66,7 @@ These pages use a different nav (it has "Portfolio", which 301s to /work) and ha
 - Change the nav item "Portfolio" to "Work" (`/work`).
 
 ## 10. BBB Accredited seal in the footer (added 2026-12-21, official seal from BBB)
-**Placement changed 2026-12-23 (Tim): the seal sits right under the footer logo, and the tagline that was under the logo is gone.** The Explore, Contact and Follow columns and the © line stay as they are.
+**Placement changed 2026-12-23 (Tim): the seal sits right under the footer logo, and the tagline that was under the logo is gone.** **Live on ninja360.net 2026-12-23:** the browser session pasted the V02 code and Tim confirmed the footer is working. The Explore, Contact and Follow columns and the © line stay as they are.
 Fastest: one paste covers every page. GHL → Sites → Websites → ninja360.net → Settings → Tracking Code → **Footer code** → replace the earlier seal script (V01, seal above the © line) with the whole of `components/bbb-seal-sitewide.html` (V02) → Save → Publish. On every page that has a footer it hides the tagline and puts the seal under the logo. Leave any other code in that box alone.
 Long way (same result, no script): when you re-paste any page body, the repo copy already has the seal block (`<div class="nf-bbb">`) under the logo and no tagline.
 Seal HTML (exact, from BBB): profile 0714-1000088875, image seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png. Do not edit it.
