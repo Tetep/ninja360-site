@@ -118,12 +118,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -138,7 +139,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -257,12 +257,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -277,7 +278,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -394,12 +394,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -414,7 +415,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -560,12 +560,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -580,7 +581,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -684,12 +684,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -704,7 +705,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -798,7 +798,8 @@ Publish order, top to bottom. For **each** page in GHL:
 .nx-foot{background:#31343B;border-top:3px solid #FF6A00;color:#D4D7DD;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.55;padding:44px 0 20px}
 .nx-fin{max-width:1240px;margin:0 auto;padding:0 22px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
 .nx-fbrand img{display:block;width:170px;height:auto;margin:-6px 0 10px -8px}
-.nx-fbrand p{margin:0;max-width:300px}
+.nx-fbrand .nf-bbb{margin:6px 0 0}
+.nx-fbrand .nf-bbb img{display:block;width:auto;max-width:100%;height:auto;margin:0}
 .nx-fh{margin:0 0 10px;color:#fff;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 .nx-fcol a,.nx-fcol span{display:block;padding:5px 0;color:#D4D7DD;text-decoration:none}
 .nx-fcol a:hover,.nx-fcol a:focus-visible{color:#fff;text-decoration:underline;text-decoration-color:#FF6A00;text-decoration-thickness:2px;text-underline-offset:4px}
@@ -811,7 +812,7 @@ Publish order, top to bottom. For **each** page in GHL:
   <div class="nx-fin">
     <div class="nx-fbrand">
       <img src="https://files.leadconnectorhq.com/file/6b08d7645374a3433db50b35/ninja360-logo-main-transparent.png" alt="Ninja 360 Digital Media. We put you on the M.A.P." width="1254" height="1254" loading="lazy" decoding="async">
-      <p>Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p>
+      <div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
     </div>
     <div class="nx-fcol">
       <p class="nx-fh">Explore</p>
@@ -839,7 +840,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nx-fbot">&copy; Ninja 360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1011,12 +1011,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -1031,7 +1032,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1151,12 +1151,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -1171,7 +1172,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1269,12 +1269,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -1289,7 +1290,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1401,12 +1401,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -1421,7 +1422,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1526,12 +1526,13 @@ Publish order, top to bottom. For **each** page in GHL:
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -1546,7 +1547,6 @@ Publish order, top to bottom. For **each** page in GHL:
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1747,7 +1747,8 @@ document.addEventListener('click', function (e) {
 .nx-foot{background:#31343B;border-top:3px solid #FF6A00;color:#D4D7DD;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.55;padding:44px 0 20px}
 .nx-fin{max-width:1240px;margin:0 auto;padding:0 22px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
 .nx-fbrand img{display:block;width:170px;height:auto;margin:-6px 0 10px -8px}
-.nx-fbrand p{margin:0;max-width:300px}
+.nx-fbrand .nf-bbb{margin:6px 0 0}
+.nx-fbrand .nf-bbb img{display:block;width:auto;max-width:100%;height:auto;margin:0}
 .nx-fh{margin:0 0 10px;color:#fff;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 .nx-fcol a,.nx-fcol span{display:block;padding:5px 0;color:#D4D7DD;text-decoration:none}
 .nx-fcol a:hover,.nx-fcol a:focus-visible{color:#fff;text-decoration:underline;text-decoration-color:#FF6A00;text-decoration-thickness:2px;text-underline-offset:4px}
@@ -1760,7 +1761,7 @@ document.addEventListener('click', function (e) {
   <div class="nx-fin">
     <div class="nx-fbrand">
       <img src="https://files.leadconnectorhq.com/file/6b08d7645374a3433db50b35/ninja360-logo-main-transparent.png" alt="Ninja 360 Digital Media. We put you on the M.A.P." width="1254" height="1254" loading="lazy" decoding="async">
-      <p>Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p>
+      <div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
     </div>
     <div class="nx-fcol">
       <p class="nx-fh">Explore</p>
@@ -1788,7 +1789,6 @@ document.addEventListener('click', function (e) {
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nx-fbot">&copy; Ninja 360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -1905,12 +1905,13 @@ document.addEventListener('click', function (e) {
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -1925,7 +1926,6 @@ document.addEventListener('click', function (e) {
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -2030,12 +2030,13 @@ document.addEventListener('click', function (e) {
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -2050,7 +2051,6 @@ document.addEventListener('click', function (e) {
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```
@@ -2172,12 +2172,13 @@ document.addEventListener('click', function (e) {
 .nf-h{color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .nf-col a{display:block;margin:6px 0}
 .nf-brand b{color:#fff;font-size:20px}.nf-brand b span{color:#FF6A00}
+.nf-brand .nf-bbb{margin:12px 0 0}.nf-bbb img{display:block;max-width:100%;height:auto}
 .nf-bottom{max-width:1080px;margin:20px auto 0;padding:14px 22px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#9aa0a8}
 @media(max-width:780px){.nf-in{grid-template-columns:1fr}}
 </style>
 <footer class="nf-foot">
   <div class="nf-in">
-    <div class="nf-brand"><b>NINJA<span>360</span></b><p style="font-size:14px;margin:10px 0 0;max-width:330px">Kansas City's local visibility system. We help local businesses get found and chosen on Google.</p></div>
+    <div class="nf-brand"><b>NINJA<span>360</span></b><div class="nf-bbb"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div></div>
     <div class="nf-col"><p class="nf-h">Explore</p><a href="/how-it-works">How It Works</a><a href="/work">Our Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
     <div class="nf-col">
       <p class="nf-h">Contact</p>
@@ -2192,7 +2193,6 @@ document.addEventListener('click', function (e) {
       <a href="https://www.linkedin.com/company/ninja360/">LinkedIn</a>
     </div>
   </div>
-  <div class="nf-bbb" style="max-width:1080px;margin:18px auto 0;padding:0 22px"><a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a></div>
   <div class="nf-bottom">&copy; Ninja-360 Digital Media. All rights reserved.</div>
 </footer>
 ```

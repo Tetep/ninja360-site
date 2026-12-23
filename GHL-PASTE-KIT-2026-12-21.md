@@ -66,6 +66,23 @@ These pages use a different nav (it has "Portfolio", which 301s to /work) and ha
 - Change the nav item "Portfolio" to "Work" (`/work`).
 
 ## 10. BBB Accredited seal in the footer (added 2026-12-21, official seal from BBB)
-Fastest: one paste covers every page. GHL → Sites → Websites → ninja360.net → Settings → Tracking Code → **Footer code** → paste the whole of `components/bbb-seal-sitewide.html` → Save → Publish. The seal appears above the © line on every page that has the footer.
-Long way (same result, no script): when you re-paste any page body, the repo copy already has the seal block (`<div class="nf-bbb">`) above the © line.
+**Placement changed 2026-12-23 (Tim): the seal sits right under the footer logo, and the tagline that was under the logo is gone.** **Live on ninja360.net 2026-12-23:** the browser session pasted the V02 code and Tim confirmed the footer is working. The Explore, Contact and Follow columns and the © line stay as they are.
+Fastest: one paste covers every page. GHL → Sites → Websites → ninja360.net → Settings → Tracking Code → **Footer code** → replace the earlier seal script (V01, seal above the © line) with the whole of `components/bbb-seal-sitewide.html` (V02) → Save → Publish. On every page that has a footer it hides the tagline and puts the seal under the logo. Leave any other code in that box alone.
+Long way (same result, no script): when you re-paste any page body, the repo copy already has the seal block (`<div class="nf-bbb">`) under the logo and no tagline.
 Seal HTML (exact, from BBB): profile 0714-1000088875, image seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png. Do not edit it.
+
+### Section 10 corrections from the live check (browser session, 2026-12-23)
+- The site lives under GHL → Sites → **Funnels**, not Websites (the Websites list is empty). The seal code sits in the **Body tracking code** box in the funnel's settings; saving it is live at once, there is no separate publish.
+- /contact, /free-audit and /pricing **do** have a footer on the live site, and the seal shows there too. Earlier notes said they had none.
+- /services uses the newer logo footer (`nx-foot`), like Home. Only /about still had the older footer (`nf-foot`) before section 11.
+- The settings code loads late: the tagline can show, with no seal, for 6 to 10 seconds before the swap. The cure is the long way above: a footer with the seal built in on each page. `dist/footer.html` is that footer; /about gets it in section 11. Other pages get it whenever their footer element is next re-pasted.
+
+## 11. New About page (V01, approved by Tim 2026-12-23)
+The live /about page is one Custom JS/HTML element. Replace all of its code with `dist/about.html`: shared header + new body (`#nab`) + shared footer with the seal built in, in one file. Back up the old code first.
+- SEO title: `About Tim Petet | Ninja 360 Digital Media`
+- SEO description: `Missouri born and proud KC native Tim Petet came up in tech and websites. Now he helps local businesses get found on Google. Call 844-360-NINJA.`
+- Photos are served from this repo (`assets/img/about/`, pinned links in the code) so the page could go live in one paste. Follow-up: upload them to the GHL media library and swap the 11 addresses.
+- The BBB seal is not repeated in the page body (Tim's call); it is in the footer.
+- Check after pasting: the Western Auto video plays muted behind the headline with no YouTube buttons (if not, delete the `<iframe class="hero-yt" ...>` line and the still photo shows); the VinSolutions, ScriptPro, Google Maps and /work links open; no sideways scroll on a phone.
+- Stand-ins Tim accepted for now: the trail link is a Google Maps search; the pin map is drawn (do not swap in the Vault map); clearance reads "DoD security clearance".
+- The old page is kept at `pages/_archive/about_three-philosophies_pre-2026-12-23.html`.

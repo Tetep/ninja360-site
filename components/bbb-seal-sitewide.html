@@ -1,16 +1,26 @@
 <!-- BBB Accredited seal, site-wide. Paste ONCE in GHL: Sites > Websites > ninja360.net > Settings > Tracking Code > Footer (body) code. -->
-<!-- It drops BBB's official dynamic seal above the copyright line on every page footer (.nf-bottom or .nx-fbot). Pages without a footer are skipped. -->
+<!-- V02 2026-12-23: the seal sits under the footer logo and the tagline under the logo is hidden, on every page footer (nx-foot and nf-foot). -->
+<!-- Replaces the V01 seal script in that box (the one that put the seal above the copyright line). Pages without a footer are skipped. -->
+<style>.nx-fbrand>p,.nf-brand>p{display:none!important}.nx-fbrand .nf-bbb img,.nf-brand .nf-bbb img,.nf-bbb img{display:block;width:auto;max-width:100%;height:auto;margin:0}</style>
 <script>
 (function(){
   var SEAL='<a href="https://www.bbb.org/us/mo/kansas-city/profile/drone-photographies/ninja-360-digital-media-0714-1000088875/#sealclick" target="_blank" rel="nofollow"><img src="https://seal-nebraska.bbb.org/seals/blue-seal-293-61-whitetxt-bbb-1000088875.png" style="border: 0;" alt="Ninja 360 Digital Media BBB Business Review" /></a>';
-  function add(){
-    if(document.querySelector('.nf-bbb')) return;
+  function place(){
+    var brand=document.querySelector('.nx-fbrand, .nf-brand');
+    var seals=document.querySelectorAll('.nf-bbb'), d=seals[0], i;
+    for(i=1;i<seals.length;i++) seals[i].parentNode.removeChild(seals[i]);
+    if(!d){ d=document.createElement('div'); d.className='nf-bbb'; d.innerHTML=SEAL; }
+    if(brand){
+      if(d.parentNode!==brand) brand.appendChild(d);
+      d.style.cssText='margin:'+(brand.className.indexOf('nx-fbrand')>-1?6:12)+'px 0 0;padding:0;max-width:none';
+      return;
+    }
+    if(d.parentNode) return;
     var b=document.querySelector('.nf-bottom, .nx-fbot'); if(!b) return;
-    var d=document.createElement('div'); d.className='nf-bbb';
     d.style.cssText='max-width:'+(b.className.indexOf('nx-fbot')>-1?1240:1080)+'px;margin:18px auto 0;padding:0 22px';
-    d.innerHTML=SEAL; var i=d.querySelector('img'); i.style.maxWidth='100%'; i.style.height='auto'; b.parentNode.insertBefore(d,b);
+    b.parentNode.insertBefore(d,b);
   }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
-  setTimeout(add,1500);
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',place); else place();
+  setTimeout(place,1500); setTimeout(place,4000);
 })();
 </script>
