@@ -4,10 +4,17 @@
 import Base from './Base.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
-const { bg = '#0b0d11', ...baseProps } = Astro.props;
+// bg/ink: the page ground and default text colour. Bodies without a font of their own get live's default, Inter.
+const { bg = '#0b0d11', ink, ...baseProps } = Astro.props;
 ---
 <Base {...baseProps}>
   <SiteHeader />
-  <main id="main" style={`background:${bg};overflow-x:clip`}><slot /></main>
+  <main id="main" style={`background:${bg};${ink ? `color:${ink};` : ''}overflow-x:clip`}><slot /></main>
   <SiteFooter />
 </Base>
+
+<style is:global>
+  main { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+  :where(main) :is(h1, h2, h3, h4) { font-weight: 500; } /* live's default; page styles override it */
+  button { font-family: inherit; font-size: inherit; line-height: inherit; }
+</style>

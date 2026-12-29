@@ -3,18 +3,153 @@
   {
    "@context": "https://schema.org",
    "@type": "VideoObject",
-   "contentUrl": "https://www.youtube.com/watch?v=hAZtFQ_5kOk",
+   "contentUrl": "https://ninja360.net/media/home/ninja-360-work-reel.mp4",
    "description": "An inside look at Ninja 360 Digital Media, the Kansas City studio that helps local businesses get found and chosen on Google with stronger visuals and a system that keeps them ahead.",
    "embedUrl": "https://www.youtube.com/embed/hAZtFQ_5kOk",
    "name": "Get Found on Google in Kansas City — Ninja 360 Visibility Reel",
    "publisher": {
-    "@id": "https://ninja360.net/#organization"
+    "@id": "https://ninja360.net/#org"
    },
    "thumbnailUrl": "https://i.ytimg.com/vi/hAZtFQ_5kOk/sddefault.jpg",
    "uploadDate": "2025-05-01"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Ninja 360 Digital Media",
+   "publisher": {
+    "@id": "https://ninja360.net/#org"
+   },
+   "url": "https://ninja360.net"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "description": "With our simple, proven system to get your business found, chosen, and consistently ahead of your competition.",
+   "headline": "We put you on the M.A.P.",
+   "image": [
+    {
+     "@type": "ImageObject",
+     "url": "https://ninja360.net/media/map/make-ninja.webp"
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://ninja360.net/media/map/amplify-ninja.webp"
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://ninja360.net/media/map/promote-ninja.webp"
+    }
+   ],
+   "mainEntity": {
+    "@id": "https://ninja360.net/#org"
+   },
+   "name": "We put you on the M.A.P.",
+   "publisher": {
+    "@id": "https://ninja360.net/#org"
+   },
+   "url": "https://ninja360.net"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": {
+      "@id": "https://ninja360.net",
+      "@type": "WebSite",
+      "name": "Ninja 360 Digital Media",
+      "url": "https://ninja360.net"
+     },
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": {
+      "@id": "https://ninja360.net",
+      "@type": "WebPage",
+      "name": "We put you on the M.A.P.",
+      "url": "https://ninja360.net"
+     },
+     "position": 2
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "description": "We capture high-quality photos, video, and 360° content that instantly builds trust and shows customers why they should choose you.",
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://ninja360.net/media/map/make-ninja.webp"
+   },
+   "name": "Photography",
+   "provider": {
+    "@id": "https://ninja360.net/#org"
+   },
+   "serviceType": "Photography"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "description": "We capture high-quality photos, video, and 360° content that instantly builds trust and shows customers why they should choose you.",
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://i.ytimg.com/vi/hAZtFQ_5kOk/sddefault.jpg"
+   },
+   "name": "Video production",
+   "provider": {
+    "@id": "https://ninja360.net/#org"
+   },
+   "serviceType": "Video production"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "description": "360° content and Matterport tours to give customers an immersive view of your business.",
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://ninja360.net/media/map/amplify-ninja.webp"
+   },
+   "name": "360° virtual tours (Matterport)",
+   "provider": {
+    "@id": "https://ninja360.net/#org"
+   },
+   "serviceType": "360° virtual tours"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "description": "We optimize and publish your content so your business appears where customers are already searching—on Google Maps, search, and beyond.",
+   "name": "Google Business Profile optimization",
+   "provider": {
+    "@id": "https://ninja360.net/#org"
+   },
+   "serviceType": "Google Business Profile optimization"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "description": "We keep your business active, updated, and consistently visible so you continue getting chosen over competitors.",
+   "name": "Local visibility marketing",
+   "provider": {
+    "@id": "https://ninja360.net/#org"
+   },
+   "serviceType": "Local visibility marketing"
   }
  ],
  "how-it-works": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "@id": "https://ninja360.net/how-it-works#page",
+   "url": "https://ninja360.net/how-it-works",
+   "name": "How It Works: The M.A.P. System",
+   "about": {
+    "@id": "https://ninja360.net/#org"
+   }
+  },
   {
    "@context": "https://schema.org",
    "@type": "FAQPage",
@@ -85,7 +220,7 @@
     "name": "Kansas City"
    },
    "provider": {
-    "@id": "https://ninja360.net/#organization"
+    "@id": "https://ninja360.net/#org"
    },
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -206,7 +341,7 @@
    "url": "https://ninja360.net/contact",
    "name": "Contact Ninja 360 Digital Media",
    "about": {
-    "@id": "https://ninja360.net/#organization"
+    "@id": "https://ninja360.net/#org"
    }
   },
   {
@@ -258,7 +393,97 @@
    "url": "https://ninja360.net/about",
    "name": "About Tim Petet | Ninja 360 Digital Media",
    "mainEntity": {
-    "@id": "https://ninja360.net/#organization"
+    "@type": "ProfessionalService",
+    "@id": "https://ninja360.net/#org",
+    "name": "Ninja 360 Digital Media",
+    "url": "https://ninja360.net",
+    "telephone": "+1-844-360-6465",
+    "logo": "https://ninja360.net/media/brand/ninja360-logo-main-transparent.webp",
+    "image": "https://ninja360.net/media/brand/ninja360-logo-main-transparent.webp",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Gladstone",
+     "addressRegion": "MO",
+     "addressCountry": "US"
+    },
+    "areaServed": [
+     {
+      "@type": "City",
+      "name": "Gladstone, MO"
+     },
+     {
+      "@type": "Place",
+      "name": "Kansas City metro (MO/KS)"
+     }
+    ],
+    "slogan": "We put you on the M.A.P.",
+    "description": "Missouri born and proud KC native Tim Petet came up in tech and websites. Now he helps local businesses get found on Google. Call 844-360-NINJA.",
+    "founder": {
+     "@type": "Person",
+     "name": "Tim Petet",
+     "jobTitle": "Owner / Operator",
+     "description": "Google Certified Photographer, web developer, and Kansas City native.",
+     "knowsAbout": [
+      "Google Business Profile optimization",
+      "Local SEO",
+      "360 virtual tours",
+      "Drone photography",
+      "Web development"
+     ]
+    },
+    "sameAs": [
+     "https://www.youtube.com/@ninja360net",
+     "https://www.facebook.com/ninja360net",
+     "https://www.instagram.com/ninja360net",
+     "https://www.linkedin.com/company/ninja360/",
+     "https://www.tiktok.com/@ninja360net"
+    ]
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "AboutPage",
+   "@id": "https://ninja360.net/about#aboutpage",
+   "url": "https://ninja360.net/about",
+   "name": "About Tim Petet | Ninja 360 Digital Media",
+   "description": "Missouri born and proud KC native Tim Petet came up in tech and websites. Now he helps local businesses get found on Google.",
+   "mainEntity": {
+    "@type": "ProfessionalService",
+    "@id": "https://ninja360.net/#business",
+    "name": "Ninja 360 Digital Media",
+    "url": "https://ninja360.net",
+    "telephone": "+18443606465",
+    "slogan": "We put you on the M.A.P.",
+    "description": "Local visibility system helping Kansas City businesses get found and chosen on Google with media, optimization, and ongoing publishing.",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Gladstone",
+     "addressRegion": "MO",
+     "addressCountry": "US"
+    },
+    "areaServed": [
+     {
+      "@type": "City",
+      "name": "Gladstone, MO"
+     },
+     {
+      "@type": "Place",
+      "name": "Kansas City metro (MO/KS)"
+     }
+    ],
+    "founder": {
+     "@type": "Person",
+     "name": "Tim Petet",
+     "jobTitle": "Owner and Founder",
+     "description": "Google Certified Photographer and web developer from Kansas City's Northland."
+    },
+    "sameAs": [
+     "https://www.facebook.com/ninja360net",
+     "https://www.instagram.com/ninja360net",
+     "https://www.youtube.com/@ninja360net",
+     "https://www.tiktok.com/@ninja360net",
+     "https://www.linkedin.com/company/ninja360/"
+    ]
    }
   }
  ],
@@ -310,8 +535,31 @@
    "@type": "Service",
    "serviceType": "Local visibility / Google Business Profile optimization",
    "provider": {
-    "@id": "https://ninja360.net/#organization"
+    "@type": "ProfessionalService",
+    "name": "Ninja 360 Digital Media",
+    "telephone": "+1-844-360-6465",
+    "areaServed": "Kansas City metro"
    }
+  }
+ ],
+ "free-audit": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Get Your Free Visibility Audit",
+   "description": "Takes 30 seconds. See exactly where you show up on Google — and where you don't.",
+   "mainEntity": {
+    "@id": "#service-1"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "#service-1",
+   "name": "Free Visibility Audit",
+   "description": "Takes 30 seconds. See exactly where you show up on Google — and where you don't.",
+   "serviceType": "Visibility audit"
   }
  ]
 }

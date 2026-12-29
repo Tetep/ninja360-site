@@ -19,7 +19,7 @@
 // send hits (www.ninja360.net would not either). Lead tracking (generate_lead) is Phase 2.
 import '../styles/tokens.css';
 import { BUSINESS } from '../consts.ts';
-import { organization, localBusiness, breadcrumbList, type Crumb } from '../schema.ts';
+import { business, breadcrumbList, type Crumb } from '../schema.ts';
 
 interface Props {
   title: string;
@@ -28,9 +28,10 @@ interface Props {
   noindex?: boolean;
   breadcrumb?: Crumb[];
   schema?: Record<string, unknown>[];
+  ownBusiness?: boolean; // the page's own schema already carries the full business node (About)
 }
 
-const { title, description, path = '', noindex = false, breadcrumb, schema = [] } = Astro.props;
+const { title, description, path = '', noindex = false, breadcrumb, schema = [], ownBusiness = false } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 
 // Social card: the preview image the live pages share, 1200x630.
@@ -47,8 +48,7 @@ const ogImage = {
 // illustration). Kept in this frontmatter comment so none of it reaches the page source.
 
 const jsonLd = [
-  organization(),
-  localBusiness(),
+  ...(ownBusiness ? [] : [business()]),
   ...(breadcrumb && breadcrumb.length ? [breadcrumbList(breadcrumb, Astro.site)] : []),
   ...schema,
 ];
@@ -84,7 +84,7 @@ const jsonLd = [
   <meta name="twitter:image:alt" content={ogImage.alt} />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Poppins:wght@400;500;600;700&family=Alfa+Slab+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Poppins:wght@400;500;600;700&family=Alfa+Slab+One&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   {jsonLd.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
 
   <script is:inline>

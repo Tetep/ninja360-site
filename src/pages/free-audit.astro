@@ -4,6 +4,7 @@
 // email and alert all run in GHL. form_embed.js passes the page's utm_ tags into the form's hidden fields.
 import Live from '../layouts/Live.astro';
 import LeadEvent from '../components/LeadEvent.astro';
+import data from '../data/live-schema.json';
 import body from '../fragments/live/free-audit.html?raw';
 const FORM = 'Z6ymm9FJ6EWWmBxZwU6T';
 ---
@@ -12,12 +13,13 @@ const FORM = 'Z6ymm9FJ6EWWmBxZwU6T';
   description="Get a free visibility audit. See how your Kansas City business shows up on Google and what it takes to get found and chosen. Takes 30 seconds."
   path="/free-audit"
   breadcrumb={[{ name: 'Free Visibility Audit', path: '/free-audit' }]}
+  schema={data["free-audit"]}
   bg="#fff"
 >
   <div class="fa">
     <Fragment set:html={body} />
     <h1>Mind if we take a look at your place?</h1>
-    <p class="sub">A simple visibility audit to see where you stand today.<br />We give you our free suggestions for improvements, based on our experience and M.A.P. strategy.</p>
+    <h2 class="sub">A simple visibility audit to see where you stand today.<br />We give you our free suggestions for improvements, based on our experience and M.A.P. strategy.</h2>
     <iframe src={`https://links.ninja360.net/widget/form/${FORM}`} id={`inline-${FORM}`} title="Free Visibility Audit form"
       scrolling="no" data-layout="{'id':'INLINE'}" data-form-id={FORM} data-height="720"></iframe>
   </div>
@@ -26,9 +28,9 @@ const FORM = 'Z6ymm9FJ6EWWmBxZwU6T';
 </Live>
 
 <style>
-  .fa { max-width: 760px; margin: 0 auto; padding: 10px 18px 48px; color: var(--charcoal); }
-  h1 { max-width: 15ch; margin: 34px auto 14px; text-align: center; font-size: 48px; line-height: 1.12; }
-  .sub { max-width: 600px; margin: 0 auto 20px; text-align: center; font-size: 18px; font-weight: 600; line-height: 1.5; }
+  .fa { font-family: var(--font-body); max-width: 760px; margin: 0 auto; padding: 10px 18px 48px; color: var(--charcoal); }
+  h1 { font-family: var(--font-head); max-width: 15ch; margin: 34px auto 14px; text-align: center; font-size: 48px; font-weight: 700; line-height: 1.3; }
+  .sub { max-width: 600px; margin: 0 auto 20px; text-align: center; font-size: 18px; font-weight: 400; line-height: 1.3; }
   iframe { display: block; width: 100%; max-width: 600px; min-height: 720px; margin: 0 auto; border: 0; }
   @media (max-width: 1024px) { h1 { font-size: 40px; } }
   @media (max-width: 480px) { h1 { font-size: 28px; } .sub { font-size: 16px; } }

@@ -1,6 +1,5 @@
 export const BUSINESS = {
   name: 'Ninja 360 Digital Media',          // public name, NO hyphen
-  legalName: 'NINJA-360 DIGITAL MEDIA LLC',  // legal/schema only
   phoneDial: '+18443606465',                 // tel: link + schema (bare digits)
   phoneDisplay: 'Call 844-360-NINJA',        // what humans SEE — the vanity cornerstone
   email: 'info@ninja360.net',
@@ -8,10 +7,6 @@ export const BUSINESS = {
   cityState: 'Gladstone, MO',                // Option B: city/state only, NO street
   tagline: 'We put you on the M.A.P.',
   handle: '@ninja360net',
-  areaServed: [
-    'Gladstone MO','Kansas City MO','Liberty MO','Parkville MO','Riverside MO',
-    'Smithville MO','Lee’s Summit MO','Overland Park KS','Mission KS'
-  ],
   sameAs: [
     'https://www.facebook.com/ninja360net',
     'https://www.instagram.com/ninja360net',
