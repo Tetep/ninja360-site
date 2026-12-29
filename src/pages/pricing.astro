@@ -1,76 +1,16 @@
 ---
-// Pricing. The h1, lead and button are the live https://ninja360.net/pricing copy (12/16): prices
-// were pulled on 11/18 and the page is a "Get a quote" call to action. No dollar amounts, no build
-// fees, no terms and no priceRange (locked rule 5).
-// Belt cards (Tim, 12/21: "Pricing, update the images for the belts"): the V03 badges from main's
-// assets/img/belts (PR #30), with each belt's name, line and what it includes from main's
-// pages/pricing.html. Black Belt is by invitation (Tim, 12/21), so its button asks for a call.
-// ™: no "Ninja 360" in the visible copy, so the footer's name keeps it.
-import { Image } from 'astro:assets';
-import Page from '../layouts/Page.astro';
-import { AUDIT_CTA, BOOK_CALL } from '../consts.ts';
-import white from '../assets/belts/ninja-360-white-belt-badge-v03.webp';
-import brown from '../assets/belts/ninja-360-brown-belt-badge-v03.webp';
-import black from '../assets/belts/ninja-360-black-belt-map-master-badge-v03.webp';
-
-const BELTS = [
-  {
-    name: 'White Belt', line: 'Get on the map', img: white,
-    includes: ['Core media capture (Make)', 'Google Business Profile optimization (Amplify)', 'Published to Google Search & Maps', 'Monthly visibility upkeep (Promote)'],
-    cta: { href: AUDIT_CTA.href, label: 'Start with a Free Audit' },
-  },
-  {
-    name: 'Brown Belt', line: 'Grow & get chosen', img: brown,
-    includes: ['Everything in White, expanded', 'Premium media: drone + 360 tours', 'Local listings & citations', 'Monthly content & updates that keep you ahead'],
-    cta: { href: AUDIT_CTA.href, label: 'Start with a Free Audit' },
-  },
-  {
-    name: 'Black Belt', line: 'Own your market', img: black, invite: true,
-    includes: ['Everything in Brown, premium tier', 'Priority media & ongoing optimization', 'Annual refresh included', 'Full M.A.P. system, managed for you'],
-    cta: { href: BOOK_CALL.href, label: 'Ask about Black Belt' },
-  },
-];
+// /pricing: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/pricing.html?raw';
+import data from '../data/live-schema.json';
 ---
-<Page
-  title="Pricing | Ninja 360 Kansas City"
-  description="Get a quote for local visibility in Kansas City. Every plan starts with a free visibility audit."
+<Live
+  title={"Pricing: Belts Built for Your Business | Ninja 360 Kansas City"}
+  description={"No one-size package. Get your free visibility audit, then we quote the belt that fits: White for new businesses, Brown for established ones, Black for chains and multi-location."}
   path="/pricing"
-  breadcrumb={[{ name: 'Pricing', path: '/pricing' }]}
+  breadcrumb={[{ name: "Pricing", path: '/pricing' }]}
+  schema={data["pricing"]}
 >
-  <section class="section">
-    <div class="wrap narrow center">
-      <h1 class="page-h1">Get a quote</h1>
-      <p class="lead">Take the free visibility audit and we'll quote your plan.</p>
-      <div class="actions"><a class="cta" href={AUDIT_CTA.href}>Get My Free Audit + Quote</a></div>
-    </div>
-  </section>
-
-  <section class="section white" aria-labelledby="belts-h">
-    <div class="wrap">
-      <h2 id="belts-h" class="center">Pick your belt</h2>
-      <ul class="belts">
-        {BELTS.map((b) => (
-          <li class="card belt">
-            <Image src={b.img} alt={`Ninja 360 ${b.name} badge`} width={112} height={112} densities={[1, 2]} loading="lazy" class="belt-badge" />
-            {b.invite && <p class="tag">By invitation</p>}
-            <h3>{b.name}</h3>
-            <p class="belt-line">{b.line}</p>
-            <ul class="belt-list">{b.includes.map((i) => <li>{i}</li>)}</ul>
-            <a class="cta" href={b.cta.href}>{b.cta.label}</a>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
-</Page>
-
-<style>
-  .belts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 26px 0 0; padding: 0; list-style: none; }
-  .belt { display: flex; flex-direction: column; align-items: center; text-align: center; }
-  .belt-badge { width: 112px; height: 112px; margin-bottom: 10px; }
-  .belt h3 { margin: 0 0 4px; }
-  .belt-line { margin: 0 0 14px; font-weight: 600; color: #5a5e66; }
-  .belt-list { flex: 1; margin: 0 0 20px; padding: 0; list-style: none; text-align: left; }
-  .belt-list li { position: relative; padding: 6px 0 6px 22px; border-top: 1px solid #eceef1; }
-  .belt-list li::before { content: '✓'; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
-</style>
+  <Fragment set:html={body} />
+</Live>

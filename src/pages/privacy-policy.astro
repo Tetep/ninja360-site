@@ -1,0 +1,14 @@
+---
+// /privacy-policy: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/privacy-policy.html?raw';
+---
+<Live
+  title={"Privacy Policy | Ninja 360 Digital Media"}
+  description={"How Ninja 360 Digital Media collects, uses and protects your personal information when you use our website and services."}
+  path="/privacy-policy"
+  breadcrumb={[{ name: "Privacy Policy", path: '/privacy-policy' }]}
+>
+  <Fragment set:html={body} />
+</Live>

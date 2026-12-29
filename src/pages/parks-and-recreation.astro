@@ -1,0 +1,14 @@
+---
+// /parks-and-recreation: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/parks-and-recreation.html?raw';
+---
+<Live
+  title={"Park, Rec & Event Virtual Tours | Kansas City"}
+  description={"Park, rec, and event 360 tours and drone reels in Kansas City. Experience the space before you arrive."}
+  path="/parks-and-recreation"
+  breadcrumb={[{ name: "Parks and Recreation", path: '/parks-and-recreation' }]}
+>
+  <Fragment set:html={body} />
+</Live>

@@ -1,0 +1,13 @@
+---
+// Layout for pages carried over from the live site (Phase 2). Same shell as Page.astro, without sections.css:
+// each live body brings its own styles, and the shared class names (.wrap, .eyebrow) would clash with it.
+import Base from './Base.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+const { bg = '#0b0d11', ...baseProps } = Astro.props;
+---
+<Base {...baseProps}>
+  <SiteHeader />
+  <main id="main" style={`background:${bg};overflow-x:clip`}><slot /></main>
+  <SiteFooter />
+</Base>

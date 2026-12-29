@@ -1,0 +1,317 @@
+{
+ "home": [
+  {
+   "@context": "https://schema.org",
+   "@type": "VideoObject",
+   "contentUrl": "https://www.youtube.com/watch?v=hAZtFQ_5kOk",
+   "description": "An inside look at Ninja 360 Digital Media, the Kansas City studio that helps local businesses get found and chosen on Google with stronger visuals and a system that keeps them ahead.",
+   "embedUrl": "https://www.youtube.com/embed/hAZtFQ_5kOk",
+   "name": "Get Found on Google in Kansas City — Ninja 360 Visibility Reel",
+   "publisher": {
+    "@id": "https://ninja360.net/#organization"
+   },
+   "thumbnailUrl": "https://i.ytimg.com/vi/hAZtFQ_5kOk/sddefault.jpg",
+   "uploadDate": "2025-05-01"
+  }
+ ],
+ "how-it-works": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the M.A.P. System?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "M.A.P. stands for Make, Amplify, Promote. Make: we capture photo, video, drone, 360° and 3D content. Amplify: we optimize it and publish it to Google Maps, Search, your website and listings. Promote: we keep you active and visible, so you keep getting chosen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long until I see results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your new media and Google Business Profile updates go live quickly. Local visibility builds over the following weeks as Google picks up the updates and you stay active."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a website to work with Ninja 360?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Much of local visibility lives on your Google Business Profile, Maps and listings. If you do have a website, we can embed your tours and video there too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What areas do you serve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We are based in Gladstone, MO, in the Kansas City metro, and work across Missouri and Kansas. Multi-location projects go further: the 54th Street rollout covered 32 locations across four states."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pricing is by quote. Every project starts with a free visibility audit."
+     }
+    }
+   ]
+  }
+ ],
+ "services": [
+  {
+   "@context": "https://schema.org",
+   "@type": "VideoObject",
+   "name": "Kansas City's Historic Western Auto Sign & Ferris Wheel — Drone, 360 & Video by Ninja 360",
+   "description": "Aerial drone, 360° and video footage of Kansas City's iconic Western Auto sign and downtown Ferris wheel, captured by Ninja 360 — a sample of the local-visibility media we produce for businesses.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/VmOPhGmy2uk/maxresdefault.jpg",
+   "uploadDate": "2025-05-01",
+   "contentUrl": "https://www.youtube.com/watch?v=VmOPhGmy2uk",
+   "embedUrl": "https://www.youtube.com/embed/VmOPhGmy2uk"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://ninja360.net/services#service",
+   "name": "Local visibility services",
+   "url": "https://ninja360.net/services",
+   "serviceType": "Local visibility: drone, 360° tours, Matterport, photo, video and Google Business Profile",
+   "areaServed": {
+    "@type": "City",
+    "name": "Kansas City"
+   },
+   "provider": {
+    "@id": "https://ninja360.net/#organization"
+   },
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Ninja 360 services",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Drone photography and FPV video",
+       "url": "https://ninja360.net/drone-photography-kansas-city"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "360° virtual tours for Google and your website",
+       "url": "https://ninja360.net/services#tours"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Matterport 3D walkthroughs",
+       "url": "https://ninja360.net/services#make"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Professional and product photography",
+       "url": "https://ninja360.net/services#make"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Video and social content",
+       "url": "https://ninja360.net/fpv-drone-video-kansas-city"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Google Business Profile optimization",
+       "url": "https://ninja360.net/services#amplify"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Local listings and citations",
+       "url": "https://ninja360.net/services#amplify"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "@id": "https://ninja360.net/services#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does Ninja 360 Digital Media do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We help local businesses get found and chosen. We capture your place in drone, 360°, Matterport 3D, photo and video, publish it where people search (Google Maps, Search, your website and social) and keep it current."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much do your services cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every project is quoted after a free visibility audit, because a single storefront and a 32-location brand need different things. Start with the free visibility audit and we will send a quote."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you put a 360° tour on Google Maps?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We shoot the tour and publish it to Google, so people can step inside your place from Maps and Search. Our photos and tours on Google Maps have been viewed more than 54 million times."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you work outside Kansas City?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We are based in Gladstone, MO and serve the whole Kansas City metro on both sides of the state line. The 54th Street rollout covered 32 locations across four states."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which service should I start with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start with the free visibility audit. We will show you what customers see today and which media will make the biggest difference first."
+     }
+    }
+   ]
+  }
+ ],
+ "contact": [
+  {
+   "@context": "https://schema.org",
+   "@type": "ContactPage",
+   "@id": "https://ninja360.net/contact#page",
+   "url": "https://ninja360.net/contact",
+   "name": "Contact Ninja 360 Digital Media",
+   "about": {
+    "@id": "https://ninja360.net/#organization"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the visibility audit free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The visibility audit is free. It shows how your business appears on Google today and what to capture first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you work outside Kansas City?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We are based in Gladstone, MO and work across the Kansas City metro. Multi-location projects go further: the 54th Street rollout covered 32 locations across four states."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I put in my message?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your business name, where it is and what you would like help with. If you are not sure yet, the free visibility audit is a good place to start."
+     }
+    }
+   ]
+  }
+ ],
+ "about": [
+  {
+   "@context": "https://schema.org",
+   "@type": "VideoObject",
+   "name": "Kansas City Skyline & Landmarks — Captured by Ninja 360",
+   "description": "A look at Kansas City's skyline and landmarks captured by Ninja 360, the local-visibility studio that helps KC businesses get found and chosen on Google.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/SxluMw0OGfo/maxresdefault.jpg",
+   "uploadDate": "2025-05-01",
+   "contentUrl": "https://www.youtube.com/watch?v=SxluMw0OGfo",
+   "embedUrl": "https://www.youtube.com/embed/SxluMw0OGfo"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "AboutPage",
+   "@id": "https://ninja360.net/about#aboutpage",
+   "url": "https://ninja360.net/about",
+   "name": "About Tim Petet | Ninja 360 Digital Media",
+   "mainEntity": {
+    "@id": "https://ninja360.net/#organization"
+   }
+  }
+ ],
+ "restaurants": [
+  {
+   "@context": "https://schema.org",
+   "@type": "VideoObject",
+   "name": "54th Street Grill & Bar Pflugerville, TX - FPV Drone Tour by Ninja 360",
+   "description": "An FPV drone tour through 54th Street Grill & Bar in Pflugerville, Texas - from the entrance to the bar and dining room, a go-to spot near Austin for game nights and family dinners.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/v87kC9x-F04/maxres2.jpg",
+   "uploadDate": "2026-02-13",
+   "contentUrl": "https://www.youtube.com/watch?v=v87kC9x-F04",
+   "embedUrl": "https://www.youtube.com/embed/v87kC9x-F04"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "VideoObject",
+   "name": "Five Four Draft House Zona Rosa - FPV Drone Tour by Ninja 360",
+   "description": "An FPV drone tour of Five Four Draft House in Zona Rosa, Kansas City - immersive virtual-tour video marketing for Kansas City businesses by Ninja 360.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/aZW2q3-NLwc/maxresdefault.jpg",
+   "uploadDate": "2026-02-13",
+   "contentUrl": "https://www.youtube.com/watch?v=aZW2q3-NLwc",
+   "embedUrl": "https://www.youtube.com/embed/aZW2q3-NLwc"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "VideoObject",
+   "name": "Five Four Draft House Independence, MO - FPV Drone Tour by Ninja 360",
+   "description": "A one-take FPV drone tour through Five Four Draft House's reimagined lounge in Independence, MO - sports screens, tap walls and a laid-back vibe, by Ninja 360.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/QVYWWu5k4Ss/maxresdefault.jpg",
+   "uploadDate": "2026-02-06",
+   "contentUrl": "https://www.youtube.com/watch?v=QVYWWu5k4Ss",
+   "embedUrl": "https://www.youtube.com/embed/QVYWWu5k4Ss"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "VideoObject",
+   "name": "54th Street Restaurant & Drafthouse Cedar Park, TX - FPV Drone Tour by Ninja 360",
+   "description": "A single continuous FPV drone flight through 54th Street Restaurant & Drafthouse in Cedar Park, Texas - front doors, dining room, kitchen, bar, cinema, GolfBay, fire pits and pickleball court.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/EHRUOzmVtyA/maxresdefault.jpg",
+   "uploadDate": "2026-03-10",
+   "contentUrl": "https://www.youtube.com/watch?v=EHRUOzmVtyA",
+   "embedUrl": "https://www.youtube.com/embed/EHRUOzmVtyA"
+  }
+ ],
+ "pricing": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "serviceType": "Local visibility / Google Business Profile optimization",
+   "provider": {
+    "@id": "https://ninja360.net/#organization"
+   }
+  }
+ ]
+}

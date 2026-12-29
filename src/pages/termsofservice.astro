@@ -1,0 +1,14 @@
+---
+// /termsofservice: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/termsofservice.html?raw';
+---
+<Live
+  title={"Terms of Service | Ninja 360 Digital Media"}
+  description={"The agreement between you and Ninja 360 Digital Media for using our website, services and client dashboards."}
+  path="/termsofservice"
+  breadcrumb={[{ name: "Terms of Service", path: '/termsofservice' }]}
+>
+  <Fragment set:html={body} />
+</Live>

@@ -1,0 +1,14 @@
+---
+// /real-estate: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/real-estate.html?raw';
+---
+<Live
+  title={"Real Estate & Commercial Virtual Tours | Kansas City | Ninja 360"}
+  description={"360° virtual tours, Matterport 3D and drone for Kansas City offices, clinics, storefronts, restaurants and schools. Walk in before you drive over."}
+  path="/real-estate"
+  breadcrumb={[{ name: "Real Estate", path: '/real-estate' }]}
+>
+  <Fragment set:html={body} />
+</Live>

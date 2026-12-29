@@ -1,0 +1,19 @@
+---
+// Sends one Google Analytics "generate_lead" when a GoHighLevel form on the page is submitted.
+// The forms sit in iframes from links.ninja360.net, so the page cannot read their thank-you text the way the old
+// live page did. GHL's form posts "set-sticky-contacts" to the page when it saves the visitor's details; we use that.
+// NOT YET PROVEN with a real test submission. Test each form before launch (once per send, none on page load).
+const { form } = Astro.props;
+---
+<script is:inline define:vars={{ form }}>
+  (function () {
+    var sent = false;
+    window.addEventListener('message', function (e) {
+      if (sent || e.origin !== 'https://links.ninja360.net') return;
+      var d = e.data, a = Array.isArray(d) ? d[0] : d && (d.action || d.type);
+      if (a !== 'set-sticky-contacts') return;
+      sent = true;
+      if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_name: form });
+    });
+  })();
+</script>

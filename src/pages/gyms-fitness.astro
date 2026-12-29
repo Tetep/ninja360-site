@@ -1,0 +1,14 @@
+---
+// /gyms-fitness: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/gyms-fitness.html?raw';
+---
+<Live
+  title={"Gym & Fitness Virtual Tours | Kansas City | Ninja 360"}
+  description={"Gym and fitness 360 virtual tours in Kansas City — show prospects your equipment, classes, and vibe before they walk in. Book a demo."}
+  path="/gyms-fitness"
+  breadcrumb={[{ name: "Gyms and Fitness", path: '/gyms-fitness' }]}
+>
+  <Fragment set:html={body} />
+</Live>

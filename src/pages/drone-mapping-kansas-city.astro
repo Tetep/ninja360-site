@@ -4,7 +4,7 @@
 // out/astro-drone-mapping-kansas-city-body-V04.html, copied here as src/fragments/drone-mapping-body.html. Posters are in
 // public/media/drone/. Header and footer come from Page, as on every page.
 // Copy rules kept: no prices, no street address, and the body has no trademark symbol (the footer carries it).
-import Page from '../layouts/Page.astro';
+import Page from '../layouts/Live.astro';
 import { ORG_ID } from '../schema.ts';
 import body from '../fragments/drone-mapping-body.html?raw';
 
@@ -15,7 +15,7 @@ const schema = [
     provider: { '@id': ORG_ID },
     "name": "Drone Mapping Kansas City",
     "serviceType": "Drone mapping",
-    "description": "Drone mapping in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. Current aerial site maps and 3D models to measure and share.",
+    "description": "Drone mapping in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. Current aerial site maps you can zoom and share.",
     "url": "https://ninja360.net/drone-mapping-kansas-city",
     "areaServed": [
       {
@@ -77,7 +77,7 @@ const schema = [
         "name": "What is drone mapping?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A drone flies a planned grid over a site and takes hundreds of overlapping photos. Software stitches them into one measurable, top-down image called an orthomosaic, and can also build a 3D model of the site."
+          "text": "A drone flies a planned grid over a site and takes hundreds of overlapping photos. Software stitches them into one top-down image called an orthomosaic."
         }
       },
       {
@@ -93,7 +93,7 @@ const schema = [
         "name": "How accurate is a drone map?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Accurate enough to plan, measure and compare over time. It is not a boundary or legal survey. If your project needs survey-grade numbers, a licensed surveyor sets ground control and certifies the result, and we can fly for them."
+          "text": "Clear enough to plan and compare over time. It is a visual record, not a survey. If your project needs survey-grade numbers, a licensed surveyor sets ground control and certifies the result, and we can fly for them."
         }
       },
       {
@@ -133,8 +133,8 @@ const schema = [
 ];
 ---
 <Page
-  title={"Drone Mapping Kansas City | Aerial Site Maps & 3D | Ninja 360"}
-  description={"Drone mapping in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. Current aerial site maps and 3D models to measure and share."}
+  title={"Drone Mapping Kansas City | Current Aerial Site Maps | Ninja 360"}
+  description={"Drone mapping in Kansas City, Overland Park, Olathe, Lenexa, Lee's Summit and Independence. Current aerial site maps you can zoom and share."}
   path="/drone-mapping-kansas-city"
   breadcrumb={[{ name: 'Services', path: '/services' }, { name: "Drone Mapping", path: '/drone-mapping-kansas-city' }]}
   schema={schema}

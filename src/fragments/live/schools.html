@@ -1,0 +1,204 @@
+<style>html,body{overflow-x:hidden}
+#nsc{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+#nsc,#nsc *{box-sizing:border-box;margin:0;padding:0}
+#nsc{--orange:#FF6A00;--ink:#0A0C10;--paper:#0f1218;--line:rgba(255,255,255,.10);--muted:#aab0bd;font-family:'Poppins',system-ui,Arial,sans-serif;color:#e9ebf0;background:var(--ink);line-height:1.55;overflow-x:hidden}
+#nsc .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+#nsc h1,#nsc h2,#nsc h3{font-family:'Playfair Display',Georgia,serif;color:#fff}
+#nsc h2{font-size:clamp(28px,4vw,44px);font-weight:900;margin-top:10px;line-height:1.1}
+#nsc .eyebrow{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;color:var(--orange)}
+#nsc .lead{color:var(--muted);max-width:760px;margin:12px 0 0;font-size:16px}
+#nsc .btn{display:inline-block;margin-top:26px;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:15px 30px;border-radius:9px;border:0;cursor:pointer;font-family:inherit}
+#nsc .btn:hover{background:#ff7d22}
+#nsc .ghost{display:inline-block;margin:26px 0 0 14px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 22px;border-radius:9px;border:1px solid rgba(255,255,255,.28)}
+#nsc .ghost:hover{border-color:var(--orange);color:#ffb072}
+/* hero: tour stack */
+#nsc .hc{position:relative;overflow:hidden;background:#0A0C10;border-bottom:1px solid var(--line)}
+#nsc .hc-glow{position:absolute;inset:0;background:radial-gradient(720px 440px at 76% 46%,rgba(255,106,0,.22),transparent 65%),radial-gradient(900px 500px at 10% 110%,rgba(255,106,0,.08),transparent 60%)}
+#nsc .hc-in{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:76px 22px 80px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:44px}
+#nsc .hc h1{font-size:clamp(34px,4.6vw,60px);line-height:1.04;font-weight:900;letter-spacing:-.5px;margin-top:12px}
+#nsc .hc h1 .o{color:var(--orange)}
+#nsc .hc .sub{font-size:clamp(15px,1.8vw,18px);color:#d6dae2;max-width:590px;margin-top:16px}
+#nsc .hc-stack{position:relative;aspect-ratio:16/10.5;width:100%}
+#nsc .hc-cd{position:absolute;left:4%;right:4%;top:6%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#111;box-shadow:0 30px 60px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.14);transition:transform 1.6s cubic-bezier(.2,.7,.2,1),opacity 1.6s,filter 1.6s;cursor:pointer}
+#nsc .hc-cd .kb{position:absolute;inset:-4%;background:#111 center/cover no-repeat;filter:brightness(1.08) saturate(1.05);animation:nscKB 16s ease-in-out infinite alternate}
+#nsc .chip{position:absolute;left:12px;top:12px;z-index:2;font-family:'Alfa Slab One',Georgia,serif;font-size:12px;color:#fff;background:rgba(255,106,0,.95);padding:3px 9px;border-radius:6px}
+#nsc .hc-nm{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:28px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:20px;line-height:1.2;color:#fff}
+#nsc .hc-nm small{display:block;font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;color:#ffb072}
+#nsc .hc-cd.p0{transform:translate(0,0) rotate(-2deg);z-index:4;opacity:1}
+#nsc .hc-cd.p1{transform:translate(7%,-9%) rotate(4deg) scale(.92);z-index:3;opacity:1;filter:brightness(.9)}
+#nsc .hc-cd.p2{transform:translate(13%,-17%) rotate(9deg) scale(.84);z-index:2;opacity:.9;filter:brightness(.75)}
+#nsc .hc-cd.p3{transform:translate(18%,-24%) rotate(13deg) scale(.78);z-index:1;opacity:0}
+#nsc .hc-cd.out{transform:translate(-60%,18%) rotate(-16deg);z-index:5;opacity:0}
+#nsc .hc-count{margin-top:16px;font-size:13px;color:#cfd3db}
+#nsc .hc-count b{font-family:'Alfa Slab One',Georgia,serif;color:var(--orange);font-weight:400}
+@keyframes nscKB{from{transform:scale(1) translate(0,0)}to{transform:scale(1.08) translate(-2%,-1%)}}
+/* stats band (as /restaurants) */
+#nsc .stats{display:grid;grid-template-columns:repeat(4,1fr);background:#0c0f15;border-bottom:1px solid var(--line)}
+#nsc .stats .s{padding:26px 14px;text-align:center;border-right:1px solid var(--line)}
+#nsc .stats .s:last-child{border-right:0}
+#nsc .stats .num{font-family:'Alfa Slab One',Georgia,serif;font-size:clamp(28px,4.2vw,46px);color:#fff;line-height:1}
+#nsc .stats .num .o{color:var(--orange)}
+#nsc .stats .lbl{margin-top:8px;font-size:12px;color:var(--muted);font-weight:500}
+/* square footage */
+#nsc .sqft{padding:80px 0;background:var(--paper)}
+#nsc .sq-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;margin-top:34px}
+#nsc .doll{position:relative;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line);aspect-ratio:16/10;cursor:pointer}
+#nsc .doll img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.18);transition:transform 6s ease-out}
+#nsc .doll:hover img{transform:scale(1.26)}
+#nsc .doll .go{position:absolute;right:14px;bottom:14px;font-size:13px;font-weight:700;color:#fff;background:var(--orange);padding:8px 14px;border-radius:999px}
+#nsc .doll .tag{position:absolute;left:14px;top:14px;font-family:'Alfa Slab One',Georgia,serif;font-size:12px;color:#fff;background:rgba(255,106,0,.95);padding:3px 9px;border-radius:6px}
+#nsc .big{font-family:'Alfa Slab One',Georgia,serif;font-size:clamp(52px,7.5vw,92px);line-height:1;color:var(--ink);-webkit-text-stroke:2px var(--orange);text-shadow:0 0 26px rgba(255,106,0,.35);letter-spacing:1px}
+#nsc .big-l{margin-top:8px;font-weight:600;color:#fff;font-size:16px}
+#nsc .big-s{margin-top:4px;font-size:13px;color:var(--muted)}
+#nsc .fl{margin-top:26px;display:grid;gap:12px}
+#nsc .fl .r{display:grid;grid-template-columns:70px 1fr 92px;align-items:center;gap:12px;font-size:13.5px}
+#nsc .fl .r b{font-weight:600;color:#fff}
+#nsc .fl .bar{height:12px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+#nsc .fl .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#ff8a33,var(--orange));width:0;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+#nsc .fl.on .bar i{width:var(--w)}
+#nsc .fl .v{text-align:right;color:#ffb072;font-weight:600}
+#nsc .sq-note{margin-top:22px;padding:16px 18px;border-radius:12px;background:#141821;border:1px solid var(--line);font-size:14px;color:#cfd3db}
+#nsc .sq-note b{color:#fff}
+/* activities */
+#nsc .acts{padding:80px 0 74px;background:var(--ink);border-top:1px solid var(--line)}
+#nsc .agrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+#nsc .card{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#141821;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .35s,border-color .35s,box-shadow .35s}
+#nsc .card:hover,#nsc .card:focus-visible{transform:translateY(-4px);border-color:rgba(255,106,0,.6);box-shadow:0 18px 40px rgba(0,0,0,.45);outline:none}
+#nsc .card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:#111}
+#nsc .card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.06) saturate(1.05);transition:transform 6s ease-out}
+#nsc .card:hover .ph img{transform:scale(1.08)}
+#nsc .card .go{position:absolute;right:10px;bottom:10px;z-index:2;font-size:12px;font-weight:700;color:#fff;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.25);padding:5px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+#nsc .card:hover .go{background:var(--orange);border-color:var(--orange)}
+#nsc .card .tx{padding:13px 15px 15px}
+#nsc .card h3{font-size:18px;line-height:1.2}
+#nsc .card p{margin-top:4px;font-size:12.5px;color:var(--muted)}
+/* campus wall */
+#nsc .wall{padding:80px 0 74px;background:var(--paper);border-top:1px solid var(--line)}
+#nsc .wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+#nsc .wall .card .ph{aspect-ratio:16/10}
+#nsc .geo{position:absolute;right:10px;bottom:10px;z-index:3;display:block;max-width:none;overflow:visible;pointer-events:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.7))}
+#nsc .geo-st{fill:rgba(255,255,255,.16);stroke:#fff;stroke-width:3;stroke-linejoin:round}
+#nsc .geo-pin{fill:#FF6A00;stroke:#fff;stroke-width:1.4}
+#nsc .mloc{display:none}
+#nsc .loc{position:absolute;left:10px;bottom:10px;z-index:2;font-size:12px;font-weight:600;color:#fff;background:rgba(0,0,0,.62);padding:4px 9px;border-radius:6px}
+/* why */
+#nsc .why{padding:74px 0;background:var(--ink);border-top:1px solid var(--line)}
+#nsc .why .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+#nsc .why .c{background:#12161e;border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+#nsc .why .c b{display:block;font-family:'Alfa Slab One',Georgia,serif;font-weight:400;color:var(--orange);font-size:20px;line-height:1}
+#nsc .why .c h3{font-size:18px;margin-top:12px}
+#nsc .why .c p{margin-top:8px;color:var(--muted);font-size:14px}
+/* cta */
+#nsc .cta{padding:76px 0;text-align:center;background:radial-gradient(820px 340px at 50% 120%,rgba(255,106,0,.22),transparent 60%),var(--paper);border-top:1px solid var(--line)}
+#nsc .cta h2{font-size:clamp(26px,4.2vw,44px)}
+#nsc .cta p{color:var(--muted);max-width:640px;margin:14px auto 0;font-size:17px}
+#nsc .cta small{display:block;margin-top:14px;color:#7d8391;font-size:12.5px}
+/* viewer */
+#nsc-modal{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;background:rgba(5,6,9,.88);padding:28px}
+#nsc-modal.on{display:flex}
+#nsc-modal .box{position:relative;width:min(1180px,100%);aspect-ratio:16/9;max-height:100%;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#nsc-modal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#nsc-modal .x{position:absolute;top:-2px;right:-2px;z-index:2;width:44px;height:44px;border:0;border-radius:0 14px 0 12px;background:#FF6A00;color:#fff;font:700 22px/44px Poppins,system-ui,sans-serif;cursor:pointer}
+#nsc-modal .cap{position:absolute;left:0;bottom:-34px;color:#cfd3db;font:600 13px Poppins,system-ui,sans-serif}
+@media(max-width:1020px){#nsc .agrid,#nsc .wgrid{grid-template-columns:repeat(3,1fr)}#nsc .why .cols{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){#nsc .hc-in{grid-template-columns:1fr;padding:44px 18px 56px;gap:24px}#nsc .hc-stack{margin-top:28px}#nsc .hc-nm{font-size:17px}#nsc .stats{grid-template-columns:repeat(2,1fr)}#nsc .stats .s:nth-child(2){border-right:0}#nsc .stats .s:nth-child(-n+2){border-bottom:1px solid var(--line)}#nsc .sq-grid{grid-template-columns:1fr;gap:30px}#nsc .agrid,#nsc .wgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){#nsc .loc{display:none}#nsc .mloc{display:inline}#nsc .geo{transform:scale(.8);transform-origin:100% 100%}#nsc .agrid,#nsc .wgrid{gap:12px}#nsc .card h3{font-size:15.5px}#nsc .card .tx{padding:10px 11px 12px}#nsc .card .go{display:none}#nsc .why .cols{grid-template-columns:1fr}#nsc .ghost{margin-left:0}#nsc .fl .r{grid-template-columns:58px 1fr 84px}#nsc-modal{padding:0}#nsc-modal .box{width:100%;height:100%;aspect-ratio:auto;border-radius:0}#nsc-modal .x{top:0;right:0;border-radius:0 0 0 12px}#nsc-modal .cap{display:none}}
+@media(prefers-reduced-motion:reduce){#nsc .hc-cd .kb{animation:none}#nsc .fl .bar i{transition:none}}
+</style>
+<div id="nsc">
+  <section class="hc" aria-labelledby="nsc-h">
+    <div class="hc-glow" aria-hidden="true"></div>
+    <div class="hc-in">
+      <div>
+        <p class="eyebrow">Schools &amp; campuses</p>
+        <h1 id="nsc-h">Every square foot.<br><span class="o">Every activity.</span></h1>
+        <p class="sub">360&deg; tours, Matterport 3D walkthroughs and drone film of gyms, stages, labs, libraries, playgrounds and stadiums, so families and recruits can walk your whole campus before they ever visit.</p>
+        <a class="btn" href="/free-audit">Get My Free Visibility Audit</a><a class="ghost" href="#nsc-acts">Walk a campus &darr;</a>
+      </div>
+      <div>
+        <div class="hc-stack"></div>
+        <div class="hc-count">Now showing &middot; <b class="hc-ci">Gymnasium</b> <span class="hc-cn">&middot; Bishop Miege High School &middot; Roeland Park, KS</span></div>
+      </div>
+      </div>
+  </section>
+  <div class="stats">
+    <div class="s"><div class="num">45,000<span class="o">+</span></div><div class="lbl">Sq ft scanned in 3D, one campus</div></div>
+    <div class="s"><div class="num"><span class="o">115</span></div><div class="lbl">360&deg; panoramas, one school</div></div>
+    <div class="s"><div class="num"><span class="o">7</span></div><div class="lbl">Schools &amp; campuses on the M.A.P.</div></div>
+    <div class="s"><div class="num">54M<span class="o">+</span></div><div class="lbl">Views of our work on Google Maps</div></div>
+      </div>
+  <section class="sqft" id="nsc-sqft">
+    <div class="wrap">
+      <p class="eyebrow">Square footage</p>
+      <h2>Measured, not guessed.</h2>
+      <p class="lead">A Matterport scan measures every room as it captures it. At Bishop Miege High School that came to more than 45,000 square feet across three levels, and every one of them can be walked from a phone.</p>
+      <div class="sq-grid">
+        <button class="doll" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1" data-n="Bishop Miege High School" data-c="Roeland Park, KS" aria-label="Open the Bishop Miege 3D walkthrough"><img src="/media/schools/schools-6b26238c0fa10ffa2cbb0ec2.webp" alt="3D dollhouse view of Bishop Miege High School from the Matterport scan" loading="lazy"><span class="tag">3D</span><span class="go">Explore the 3D model &rarr;</span></button>
+      <div>
+          <div class="big">45,000+</div>
+          <div class="big-l">square feet scanned at Bishop Miege</div>
+          <div class="big-s">From 262 scan points &middot; Roeland Park, KS</div>
+          <div class="fl" role="list"><div class="r" role="listitem"><b>Level 1</b><span class="bar"><i style="--w:20.0%"></i></span><span class="v">7,232 sq ft</span></div><div class="r" role="listitem"><b>Level 2</b><span class="bar"><i style="--w:100.0%"></i></span><span class="v">36,194 sq ft</span></div><div class="r" role="listitem"><b>Level 3</b><span class="bar"><i style="--w:5.1%"></i></span><span class="v">1,855 sq ft</span></div></div>
+          <p class="sq-note"><b>NKC Early Education Center:</b> 115 360&deg; panoramas across seven color-coded classroom neighborhoods, the multipurpose room, three playgrounds and the arrival loop. It is also live on Google Maps.</p>
+      </div>
+      </div>
+      </div>
+  </section>
+  <section class="acts" id="nsc-acts">
+    <div class="wrap">
+      <p class="eyebrow">Activities we can showcase</p>
+      <h2>If it happens on campus, we can put it on the M.A.P.</h2>
+      <p class="lead">Game day, the spring concert, science lab, the first walk to class. Tap any space to step inside it. The 3D tiles open the walkthrough right in that room.</p>
+      <div class="agrid"><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1&amp;ss=86" data-n="Gymnasium, Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238bb5461a1d58a248a1.webp" alt="Gymnasium at Bishop Miege High School, Roeland Park, KS: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Gymnasium</h3><p>Bishop Miege High School &middot; Roeland Park, KS</p></div></button><button class="card" type="button" data-u="https://www.youtube-nocookie.com/embed/0AWe6tF-lkg?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-n="Stadium &amp; game day, Nixa High School" data-c="Nixa, MO"><div class="ph"><img src="https://i.ytimg.com/vi/0AWe6tF-lkg/maxresdefault.jpg" alt="Stadium &amp; game day at Nixa High School, Nixa, MO: Drone tour" loading="lazy"><span class="chip">Drone</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Stadium &amp; game day</h3><p>Nixa High School &middot; Nixa, MO</p></div></button><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1&amp;ss=135" data-n="Auditorium &amp; stage, Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238bb5461a1d58a248a0.webp" alt="Auditorium &amp; stage at Bishop Miege High School, Roeland Park, KS: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Auditorium &amp; stage</h3><p>Bishop Miege High School &middot; Roeland Park, KS</p></div></button><button class="card" type="button" data-u="https://kuula.co/share/NkhYw/collection/7qhgl?logo=1&amp;info=0&amp;fs=1&amp;vr=0&amp;sd=1&amp;thumbs=3" data-n="Playground, NKC Early Education Center" data-c="Gladstone, MO"><div class="ph"><img src="https://files.kuula.io/6164-9264-84b8-6367/01-cover.jpg" alt="Playground at NKC Early Education Center, Gladstone, MO: 360° tour" loading="lazy"><span class="chip">360°</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Playground</h3><p>NKC Early Education Center &middot; Gladstone, MO</p></div></button><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1&amp;ss=165" data-n="Chapel, Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238b2bf66533593428aa.webp" alt="Chapel at Bishop Miege High School, Roeland Park, KS: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Chapel</h3><p>Bishop Miege High School &middot; Roeland Park, KS</p></div></button><button class="card" type="button" data-u="https://kuula.co/share/NlP1q/collection/7qhgl?logo=1&amp;info=0&amp;fs=1&amp;vr=0&amp;sd=1&amp;thumbs=3" data-n="Multipurpose room, NKC Early Education Center" data-c="Gladstone, MO"><div class="ph"><img src="https://files.kuula.io/617e-107e-865c-7790/01-cover.jpg" alt="Multipurpose room at NKC Early Education Center, Gladstone, MO: 360° tour" loading="lazy"><span class="chip">360°</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Multipurpose room</h3><p>NKC Early Education Center &middot; Gladstone, MO</p></div></button><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1&amp;ss=1" data-n="Library &amp; media center, Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238b4654d87179ce881a.webp" alt="Library &amp; media center at Bishop Miege High School, Roeland Park, KS: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Library &amp; media center</h3><p>Bishop Miege High School &middot; Roeland Park, KS</p></div></button><button class="card" type="button" data-u="https://kuula.co/share/NlPbJ/collection/7qhgl?logo=1&amp;info=0&amp;fs=1&amp;vr=0&amp;sd=1&amp;thumbs=3" data-n="Classroom neighborhoods, NKC Early Education Center" data-c="Gladstone, MO"><div class="ph"><img src="https://files.kuula.io/617d-72d4-9312-f128/01-cover.jpg" alt="Classroom neighborhoods at NKC Early Education Center, Gladstone, MO: 360° tour" loading="lazy"><span class="chip">360°</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Classroom neighborhoods</h3><p>NKC Early Education Center &middot; Gladstone, MO</p></div></button><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1&amp;ss=196" data-n="Science lab, Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238b0fa10ffa2cbb0e9f.webp" alt="Science lab at Bishop Miege High School, Roeland Park, KS: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Science lab</h3><p>Bishop Miege High School &middot; Roeland Park, KS</p></div></button><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1&amp;ss=235" data-n="Computer lab, Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238b4654d87179ce8824.webp" alt="Computer lab at Bishop Miege High School, Roeland Park, KS: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Computer lab</h3><p>Bishop Miege High School &middot; Roeland Park, KS</p></div></button><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1&amp;ss=178" data-n="Music room, Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238c9e14be218ed3eec6.webp" alt="Music room at Bishop Miege High School, Roeland Park, KS: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Music room</h3><p>Bishop Miege High School &middot; Roeland Park, KS</p></div></button><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1&amp;ss=102" data-n="Commons &amp; lunch, Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238cb5461a1d58a248ca.webp" alt="Commons &amp; lunch at Bishop Miege High School, Roeland Park, KS: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Commons &amp; lunch</h3><p>Bishop Miege High School &middot; Roeland Park, KS</p></div></button><button class="card" type="button" data-u="https://kuula.co/share/collection/7cz0w?logo=1&amp;info=0&amp;fs=1&amp;vr=0&amp;sd=1&amp;thumbs=3" data-n="Dorm life, ADA-accessible room, MU Wolpers Hall" data-c="Columbia, MO"><div class="ph"><img src="https://files.kuula.io/6642-7148-2ed0-8143/01-cover.jpg" alt="Dorm life, ADA-accessible room at MU Wolpers Hall, Columbia, MO: 360° tour" loading="lazy"><span class="chip">360°</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Dorm life, ADA-accessible room</h3><p>MU Wolpers Hall &middot; Columbia, MO</p></div></button><button class="card" type="button" data-u="https://www.youtube-nocookie.com/embed/8DvMYjNC21U?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-n="Campus from above, William Jewell College" data-c="Liberty, MO"><div class="ph"><img src="https://i.ytimg.com/vi/8DvMYjNC21U/maxresdefault.jpg" alt="Campus from above at William Jewell College, Liberty, MO: Drone tour" loading="lazy"><span class="chip">Drone</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Campus from above</h3><p>William Jewell College &middot; Liberty, MO</p></div></button><button class="card" type="button" data-u="https://www.youtube-nocookie.com/embed/Y_jqPnfiQuo?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-n="Grand opening, Marshall Intermediate School" data-c="Marshall, MO"><div class="ph"><img src="https://i.ytimg.com/vi/Y_jqPnfiQuo/maxresdefault.jpg" alt="Grand opening at Marshall Intermediate School, Marshall, MO: Video tour" loading="lazy"><span class="chip">Video</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Grand opening</h3><p>Marshall Intermediate School &middot; Marshall, MO</p></div></button><button class="card" type="button" data-u="https://kuula.co/share/Nkhkv/collection/7qhgl?logo=1&amp;info=0&amp;fs=1&amp;vr=0&amp;sd=1&amp;thumbs=3" data-n="Arrival &amp; front desk, NKC Early Education Center" data-c="Gladstone, MO"><div class="ph"><img src="https://files.kuula.io/6171-af35-a3a0-0197/01-cover.jpg" alt="Arrival &amp; front desk at NKC Early Education Center, Gladstone, MO: 360° tour" loading="lazy"><span class="chip">360°</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Arrival &amp; front desk</h3><p>NKC Early Education Center &middot; Gladstone, MO</p></div></button></div>
+      </div>
+  </section>
+  <section class="wall" id="nsc-wall">
+    <div class="wrap">
+      <p class="eyebrow">Selected work</p>
+      <h2>Campuses we&rsquo;ve walked.</h2>
+      <p class="lead">Early education to college, across Missouri and Kansas.</p>
+      <div class="wgrid"><button class="card" type="button" data-u="https://kuula.co/share/collection/7qhgl?logo=1&amp;info=0&amp;fs=1&amp;vr=0&amp;sd=1&amp;thumbs=3" data-n="NKC Early Education Center" data-c="Gladstone, MO"><div class="ph"><img src="https://files.kuula.io/617e-05b1-8ce6-9124/01-cover.jpg" alt="NKC Early Education Center, Gladstone, MO: 115 panoramas · also live on Google Maps" loading="lazy"><span class="chip">360°</span><span class="loc">Gladstone, MO</span><svg class="geo" viewBox="-6.0 -22.0 112.0 117.0" width="54" height="56" aria-hidden="true" focusable="false"><path class="geo-st" d="M0.0 0.6L61.2 0.0L65.9 4.4L65.5 11.8L70.8 19.5L76.8 26.3L80.9 31.7L85.6 34.6L84.7 38.2L84.7 45.6L89.7 52.3L94.7 56.2L95.8 62.9L100.0 69.7L99.8 73.6L96.5 79.4L95.0 84.2L92.0 89.0L81.8 89.0L85.2 79.4L17.4 79.4L17.6 29.0L14.8 27.2L12.1 23.0L13.5 20.5L12.7 17.0L10.5 14.3L7.0 11.8L2.6 6.0Z"/><g transform="translate(18.5 27.2) scale(1.3) translate(-12 -22)"><path class="geo-pin" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g></svg></div><div class="tx"><h3>NKC Early Education Center</h3><p>115 panoramas · also live on Google Maps<span class="mloc"> &middot; Gladstone, MO</span></p></div></button><button class="card" type="button" data-u="https://my.matterport.com/show/?m=S2h5AJc2P2n&amp;play=1&amp;qs=1" data-n="Bishop Miege High School" data-c="Roeland Park, KS"><div class="ph"><img src="/media/schools/schools-6b26238c0fa10ffa2cbb0eb7.webp" alt="Bishop Miege High School, Roeland Park, KS: 3D walkthrough · 45,000+ sq ft scanned" loading="lazy"><span class="chip">3D</span><span class="loc">Roeland Park, KS</span><svg class="geo" viewBox="-6.0 -22.0 112.0 79.5" width="56" height="40" aria-hidden="true" focusable="false"><path class="geo-st" d="M0.0 0.0L90.6 0.0L93.7 2.2L95.7 4.6L96.4 7.7L95.2 10.0L97.6 13.7L100.0 15.3L99.9 51.5L0.1 51.5Z"/><g transform="translate(99.6 16.5) scale(1.3) translate(-12 -22)"><path class="geo-pin" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g></svg></div><div class="tx"><h3>Bishop Miege High School</h3><p>3D walkthrough · 45,000+ sq ft scanned<span class="mloc"> &middot; Roeland Park, KS</span></p></div></button><button class="card" type="button" data-u="https://kuula.co/share/collection/7cz0w?logo=1&amp;info=0&amp;fs=1&amp;vr=0&amp;sd=1&amp;thumbs=3" data-n="MU Wolpers Hall" data-c="Columbia, MO"><div class="ph"><img src="https://files.kuula.io/6642-7148-2ed0-8143/01-cover.jpg" alt="MU Wolpers Hall, Columbia, MO: ADA-accessible dorm room tour" loading="lazy"><span class="chip">360°</span><span class="loc">Columbia, MO</span><svg class="geo" viewBox="-6.0 -22.0 112.0 117.0" width="54" height="56" aria-hidden="true" focusable="false"><path class="geo-st" d="M0.0 0.6L61.2 0.0L65.9 4.4L65.5 11.8L70.8 19.5L76.8 26.3L80.9 31.7L85.6 34.6L84.7 38.2L84.7 45.6L89.7 52.3L94.7 56.2L95.8 62.9L100.0 69.7L99.8 73.6L96.5 79.4L95.0 84.2L92.0 89.0L81.8 89.0L85.2 79.4L17.4 79.4L17.6 29.0L14.8 27.2L12.1 23.0L13.5 20.5L12.7 17.0L10.5 14.3L7.0 11.8L2.6 6.0Z"/><g transform="translate(52.1 32.1) scale(1.3) translate(-12 -22)"><path class="geo-pin" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g></svg></div><div class="tx"><h3>MU Wolpers Hall</h3><p>ADA-accessible dorm room tour<span class="mloc"> &middot; Columbia, MO</span></p></div></button><button class="card" type="button" data-u="https://www.youtube-nocookie.com/embed/0AWe6tF-lkg?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-n="Nixa High School" data-c="Nixa, MO"><div class="ph"><img src="https://i.ytimg.com/vi/0AWe6tF-lkg/maxresdefault.jpg" alt="Nixa High School, Nixa, MO: Stadium drone film" loading="lazy"><span class="chip">Drone</span><span class="loc">Nixa, MO</span><svg class="geo" viewBox="-6.0 -22.0 112.0 117.0" width="54" height="56" aria-hidden="true" focusable="false"><path class="geo-st" d="M0.0 0.6L61.2 0.0L65.9 4.4L65.5 11.8L70.8 19.5L76.8 26.3L80.9 31.7L85.6 34.6L84.7 38.2L84.7 45.6L89.7 52.3L94.7 56.2L95.8 62.9L100.0 69.7L99.8 73.6L96.5 79.4L95.0 84.2L92.0 89.0L81.8 89.0L85.2 79.4L17.4 79.4L17.6 29.0L14.8 27.2L12.1 23.0L13.5 20.5L12.7 17.0L10.5 14.3L7.0 11.8L2.6 6.0Z"/><g transform="translate(37.6 68.9) scale(1.3) translate(-12 -22)"><path class="geo-pin" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g></svg></div><div class="tx"><h3>Nixa High School</h3><p>Stadium drone film<span class="mloc"> &middot; Nixa, MO</span></p></div></button><button class="card" type="button" data-u="https://www.youtube-nocookie.com/embed/8DvMYjNC21U?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-n="William Jewell College" data-c="Liberty, MO"><div class="ph"><img src="https://i.ytimg.com/vi/8DvMYjNC21U/maxresdefault.jpg" alt="William Jewell College, Liberty, MO: Campus drone film" loading="lazy"><span class="chip">Drone</span><span class="loc">Liberty, MO</span><svg class="geo" viewBox="-6.0 -22.0 112.0 117.0" width="54" height="56" aria-hidden="true" focusable="false"><path class="geo-st" d="M0.0 0.6L61.2 0.0L65.9 4.4L65.5 11.8L70.8 19.5L76.8 26.3L80.9 31.7L85.6 34.6L84.7 38.2L84.7 45.6L89.7 52.3L94.7 56.2L95.8 62.9L100.0 69.7L99.8 73.6L96.5 79.4L95.0 84.2L92.0 89.0L81.8 89.0L85.2 79.4L17.4 79.4L17.6 29.0L14.8 27.2L12.1 23.0L13.5 20.5L12.7 17.0L10.5 14.3L7.0 11.8L2.6 6.0Z"/><g transform="translate(20.5 26.3) scale(1.3) translate(-12 -22)"><path class="geo-pin" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g></svg></div><div class="tx"><h3>William Jewell College</h3><p>Campus drone film<span class="mloc"> &middot; Liberty, MO</span></p></div></button><button class="card" type="button" data-u="https://www.youtube-nocookie.com/embed/Y_jqPnfiQuo?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-n="Marshall Intermediate School" data-c="Marshall, MO"><div class="ph"><img src="https://i.ytimg.com/vi/Y_jqPnfiQuo/maxresdefault.jpg" alt="Marshall Intermediate School, Marshall, MO: New school grand opening" loading="lazy"><span class="chip">Video</span><span class="loc">Marshall, MO</span><svg class="geo" viewBox="-6.0 -22.0 112.0 117.0" width="54" height="56" aria-hidden="true" focusable="false"><path class="geo-st" d="M0.0 0.6L61.2 0.0L65.9 4.4L65.5 11.8L70.8 19.5L76.8 26.3L80.9 31.7L85.6 34.6L84.7 38.2L84.7 45.6L89.7 52.3L94.7 56.2L95.8 62.9L100.0 69.7L99.8 73.6L96.5 79.4L95.0 84.2L92.0 89.0L81.8 89.0L85.2 79.4L17.4 79.4L17.6 29.0L14.8 27.2L12.1 23.0L13.5 20.5L12.7 17.0L10.5 14.3L7.0 11.8L2.6 6.0Z"/><g transform="translate(38.9 28.8) scale(1.3) translate(-12 -22)"><path class="geo-pin" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g></svg></div><div class="tx"><h3>Marshall Intermediate School</h3><p>New school grand opening<span class="mloc"> &middot; Marshall, MO</span></p></div></button><button class="card" type="button" data-u="https://www.youtube-nocookie.com/embed/WIPvwiAatEM?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-n="Marshall Intermediate School" data-c="Marshall, MO"><div class="ph"><img src="https://i.ytimg.com/vi/WIPvwiAatEM/maxresdefault.jpg" alt="Marshall Intermediate School, Marshall, MO: Drop-off procedure video" loading="lazy"><span class="chip">Video</span><span class="loc">Marshall, MO</span><svg class="geo" viewBox="-6.0 -22.0 112.0 117.0" width="54" height="56" aria-hidden="true" focusable="false"><path class="geo-st" d="M0.0 0.6L61.2 0.0L65.9 4.4L65.5 11.8L70.8 19.5L76.8 26.3L80.9 31.7L85.6 34.6L84.7 38.2L84.7 45.6L89.7 52.3L94.7 56.2L95.8 62.9L100.0 69.7L99.8 73.6L96.5 79.4L95.0 84.2L92.0 89.0L81.8 89.0L85.2 79.4L17.4 79.4L17.6 29.0L14.8 27.2L12.1 23.0L13.5 20.5L12.7 17.0L10.5 14.3L7.0 11.8L2.6 6.0Z"/><g transform="translate(38.9 28.8) scale(1.3) translate(-12 -22)"><path class="geo-pin" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g></svg></div><div class="tx"><h3>Marshall Intermediate School</h3><p>Drop-off procedure video<span class="mloc"> &middot; Marshall, MO</span></p></div></button><button class="card" type="button" data-u="https://www.youtube-nocookie.com/embed/ttDP1DDXzC0?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-n="Spainhower Primary School" data-c="Marshall, MO"><div class="ph"><img src="https://i.ytimg.com/vi/ttDP1DDXzC0/maxresdefault.jpg" alt="Spainhower Primary School, Marshall, MO: Drop-off procedure video" loading="lazy"><span class="chip">Video</span><span class="loc">Marshall, MO</span><svg class="geo" viewBox="-6.0 -22.0 112.0 117.0" width="54" height="56" aria-hidden="true" focusable="false"><path class="geo-st" d="M0.0 0.6L61.2 0.0L65.9 4.4L65.5 11.8L70.8 19.5L76.8 26.3L80.9 31.7L85.6 34.6L84.7 38.2L84.7 45.6L89.7 52.3L94.7 56.2L95.8 62.9L100.0 69.7L99.8 73.6L96.5 79.4L95.0 84.2L92.0 89.0L81.8 89.0L85.2 79.4L17.4 79.4L17.6 29.0L14.8 27.2L12.1 23.0L13.5 20.5L12.7 17.0L10.5 14.3L7.0 11.8L2.6 6.0Z"/><g transform="translate(38.9 28.8) scale(1.3) translate(-12 -22)"><path class="geo-pin" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g></svg></div><div class="tx"><h3>Spainhower Primary School</h3><p>Drop-off procedure video<span class="mloc"> &middot; Marshall, MO</span></p></div></button></div>
+      </div>
+  </section>
+  <section class="why">
+    <div class="wrap">
+      <p class="eyebrow">Why schools use it</p>
+      <h2>Open house, every day.</h2>
+      <div class="cols">
+        <div class="c"><b>Enroll</b><h3>Families tour first</h3><p>Parents walk the classrooms, the playground and the front door before they ever schedule a visit.</p></div>
+        <div class="c"><b>Recruit</b><h3>Show the facilities</h3><p>The gym, the stadium, the stage and the labs, ready to send to recruits and their families.</p></div>
+        <div class="c"><b>Welcome</b><h3>Make day one easy</h3><p>Drop-off videos and accessible-room tours show new families exactly where to go.</p></div>
+        <div class="c"><b>Google</b><h3>Found where they look</h3><p>Our 360s and photos on Google Maps have passed 54 million views. Your tour goes there too, plus your website, social and a QR code at the front office.</p></div>
+      </div>
+      </div>
+  </section>
+  <section class="cta">
+    <div class="wrap">
+      <h2>Show families every square foot.</h2>
+      <p>Start with a free visibility audit. We&rsquo;ll show you what families see before they ever walk in.</p>
+      <a class="btn" href="/free-audit">Get My Free Visibility Audit &rarr;</a>
+      <small>Free visibility audit &middot; No obligation &middot; Kansas City based</small>
+      </div>
+  </section>
+      </div>
+<div id="nsc-modal" role="dialog" aria-modal="true" aria-label="Virtual tour"><div class="box"><button class="x" type="button" aria-label="Close tour">&times;</button><p class="cap"></p></div></div>
+<script>
+(function(){var root=document.getElementById('nsc');if(!root||root.getAttribute('data-on'))return;root.setAttribute('data-on','1');
+var H=[["Gymnasium","Bishop Miege High School","Roeland Park, KS","3D","https://my.matterport.com/show/?m=S2h5AJc2P2n&play=1&qs=1&ss=86","/media/schools/schools-6b26238bb5461a1d58a248a1.webp"],["Classroom neighborhoods","NKC Early Education Center","Gladstone, MO","360°","https://kuula.co/share/NlPbJ/collection/7qhgl?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3","https://files.kuula.io/617d-72d4-9312-f128/01-cover.jpg"],["Chapel","Bishop Miege High School","Roeland Park, KS","3D","https://my.matterport.com/show/?m=S2h5AJc2P2n&play=1&qs=1&ss=165","/media/schools/schools-6b26238b2bf66533593428aa.webp"],["Stadium & game day","Nixa High School","Nixa, MO","Drone","https://www.youtube-nocookie.com/embed/0AWe6tF-lkg?autoplay=1&rel=0&modestbranding=1&playsinline=1","https://i.ytimg.com/vi/0AWe6tF-lkg/maxresdefault.jpg"],["Multipurpose room","NKC Early Education Center","Gladstone, MO","360°","https://kuula.co/share/NlP1q/collection/7qhgl?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3","https://files.kuula.io/617e-107e-865c-7790/01-cover.jpg"],["Auditorium & stage","Bishop Miege High School","Roeland Park, KS","3D","https://my.matterport.com/show/?m=S2h5AJc2P2n&play=1&qs=1&ss=135","/media/schools/schools-6b26238bb5461a1d58a248a0.webp"],["Playground","NKC Early Education Center","Gladstone, MO","360°","https://kuula.co/share/NkhYw/collection/7qhgl?logo=1&info=0&fs=1&vr=0&sd=1&thumbs=3","https://files.kuula.io/6164-9264-84b8-6367/01-cover.jpg"],["Campus from above","William Jewell College","Liberty, MO","Drone","https://www.youtube-nocookie.com/embed/8DvMYjNC21U?autoplay=1&rel=0&modestbranding=1&playsinline=1","https://i.ytimg.com/vi/8DvMYjNC21U/maxresdefault.jpg"]],md=document.getElementById('nsc-modal'),box=md.querySelector('.box'),cap=md.querySelector('.cap'),last=null;
+if(md.parentNode!==document.body)document.body.appendChild(md);
+function open(u,n,c){last=document.activeElement;var f=document.createElement('iframe');f.src=u;f.title=n+' virtual tour';f.allow='autoplay; xr-spatial-tracking; fullscreen; gyroscope; accelerometer';f.setAttribute('allowfullscreen','');box.appendChild(f);cap.textContent=n+' \u00b7 '+c;md.classList.add('on');md.querySelector('.x').focus()}
+function close(){var f=box.querySelector('iframe');if(f)f.remove();md.classList.remove('on');if(last&&last.focus)last.focus()}
+md.addEventListener('click',function(e){if(e.target===md||e.target.className==='x')close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&md.classList.contains('on'))close()});
+root.querySelectorAll('[data-u]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-u'),b.getAttribute('data-n'),b.getAttribute('data-c'))})});
+var fl=root.querySelector('.fl');if(fl){if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){fl.classList.add('on');io.disconnect()}})},{threshold:.3});io.observe(fl)}else fl.classList.add('on')}
+var st=root.querySelector('.hc-stack'),ci=root.querySelector('.hc-ci'),cn=root.querySelector('.hc-cn'),cards=[],k=0;
+function make(i){var t=H[i],d=document.createElement('div');d.className='hc-cd p3';d.setAttribute('role','button');d.setAttribute('tabindex','0');d.setAttribute('aria-label','Open '+t[0]+', '+t[1]);
+  var kb=document.createElement('div');kb.className='kb';kb.style.backgroundImage='url('+t[5]+')';d.appendChild(kb);
+  d.insertAdjacentHTML('beforeend','<span class="chip"></span><div class="hc-nm"><small></small></div>');d.querySelector('.chip').textContent=t[3];d.querySelector('small').textContent=t[1];d.querySelector('.hc-nm').appendChild(document.createTextNode(t[0]));
+  d._i=i;d.addEventListener('click',function(){open(t[4],t[0]+', '+t[1],t[2])});d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(t[4],t[0]+', '+t[1],t[2])}});st.appendChild(d);return d}
+function lay(){for(var i=0;i<cards.length;i++)cards[i].className='hc-cd p'+Math.min(i,3);var t=H[cards[0]._i];ci.textContent=t[0];cn.textContent='\u00b7 '+t[1]+' \u00b7 '+t[2]}
+for(;k<4;k++)cards.push(make(k%H.length));lay();
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+setInterval(function(){if(!st.isConnected||document.hidden)return;var o=cards.shift();o.className='hc-cd out';setTimeout(function(){o.remove()},1700);cards.push(make(k++%H.length));lay()},7000);})();
+</script>

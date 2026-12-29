@@ -13,25 +13,27 @@ export const BUSINESS = {
     'Smithville MO','Lee’s Summit MO','Overland Park KS','Mission KS'
   ],
   sameAs: [
-    'https://www.tiktok.com/@ninja360net',
-    'https://www.linkedin.com/company/ninja360net',
+    'https://www.facebook.com/ninja360net',
     'https://www.instagram.com/ninja360net',
     'https://www.youtube.com/@ninja360net',
-    'https://www.facebook.com/ninja360net'
+    'https://www.tiktok.com/@ninja360net',
+    'https://www.linkedin.com/company/ninja360/'
   ]
 };
 
-// Site navigation, in order, shared by the header and the footer.
-// /work is a Phase 3 page, so it stays out until it exists.
+// Site navigation, in the live site's order, shared by the header and the footer.
 export const NAV = [
   { href: '/', label: 'Home' },
-  { href: '/services', label: 'Services' },
   { href: '/how-it-works', label: 'How It Works' },
+  { href: '/work', label: 'Work' },
+  { href: '/services', label: 'Services' },
   { href: '/pricing', label: 'Pricing' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ];
-// The one call-to-action: the header shows it as the orange button, the footer as its last link.
+const SOCIAL_NAMES = ['Facebook', 'Instagram', 'YouTube', 'TikTok', 'LinkedIn'];
+export const SOCIAL = BUSINESS.sameAs.map((href, i) => ({ href, label: SOCIAL_NAMES[i] }));
+// The one call-to-action: the header shows it as the orange "Free Audit" button, the footer as a link.
 export const AUDIT_CTA = { href: '/free-audit', label: 'Free Visibility Audit' };
 
 // Book-a-call: the strategy-session calendar the live /schools page uses since 12/18 (GHL widget).

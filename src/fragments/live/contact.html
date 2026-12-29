@@ -1,0 +1,140 @@
+<style>
+html,body{overflow-x:hidden}
+@supports (overflow-x:clip){html,body{overflow-x:clip}}
+#ncp,#ncp *{box-sizing:border-box;margin:0;padding:0}
+#ncp#ncp{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);width:calc(100vw - var(--x-sb,0px));margin-left:calc(50% - 50vw + var(--x-sb,0px) / 2);margin-right:calc(50% - 50vw + var(--x-sb,0px) / 2)}
+#ncp{--orange:#FF6A00;--ink:#0A0C10;--paper:#0f1218;--card:#141821;--line:rgba(255,255,255,.10);--muted:#aab0bd;font-family:'Poppins',system-ui,Arial,sans-serif;font-size:16px;color:#e9ebf0;background:var(--ink);line-height:1.55;text-align:left;overflow-x:hidden}
+#ncp .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+#ncp h1,#ncp h2,#ncp h3{font-family:'Playfair Display',Georgia,serif;color:#fff;font-weight:900}
+#ncp p,#ncp li{font-family:'Poppins',system-ui,Arial,sans-serif}
+#ncp a{color:#ffb072}
+#ncp a:hover{color:var(--orange)}
+#ncp a:focus-visible,#ncp button:focus-visible,#ncp summary:focus-visible{outline:2px solid #FF6A00;outline-offset:3px}
+#ncp .eyebrow{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;color:var(--orange)}
+#ncp .lead{color:var(--muted);max-width:760px;margin:12px 0 0;font-size:16px}
+#ncp .btn{display:inline-block;margin-top:26px;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:15px 30px;border-radius:9px}
+#ncp .btn:hover{background:#ff7d22;color:#fff}
+#ncp .ghost{display:inline-block;margin:26px 0 0 14px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 22px;border-radius:9px;border:1px solid rgba(255,255,255,.28)}
+#ncp .ghost:hover{border-color:var(--orange);color:#ffb072}
+#ncp .sec{padding:76px 0;border-top:1px solid var(--line)}
+#ncp .sec.pp{background:var(--paper)}
+#ncp section[id]{scroll-margin-top:92px}
+@media(max-width:1020px){#ncp section[id]{scroll-margin-top:76px}}
+#ncp .sec h2{font-size:clamp(27px,3.8vw,42px);line-height:1.12;margin-top:10px}
+#ncp .tm{font-size:.62em;vertical-align:.55em;line-height:0;margin-left:1px}
+#ncp .o{color:var(--orange)}
+#ncp .glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(720px 440px at 76% 46%,rgba(255,106,0,.22),transparent 65%),radial-gradient(900px 500px at 10% 110%,rgba(255,106,0,.08),transparent 60%)}
+/* big outlined numbers (orange outline, as on the 32 tile) */
+#ncp .num{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;color:#fff;-webkit-text-stroke:2px var(--orange);paint-order:stroke fill;line-height:1}
+/* photo frames and cards */
+#ncp .ph-box{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#111}
+#ncp .ph-box img,#ncp .ph-box video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.08) saturate(1.05);transition:transform 7s ease-out}
+#ncp .chip{position:absolute;left:12px;top:12px;z-index:2;font-family:'Alfa Slab One',Georgia,serif;font-size:12px;color:#fff;background:rgba(255,106,0,.95);padding:3px 9px;border-radius:6px}
+#ncp .card{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .35s,border-color .35s,box-shadow .35s}
+#ncp a.card,#ncp a.card:hover{color:inherit}
+#ncp .card:hover,#ncp .card:focus-visible{transform:translateY(-4px);border-color:rgba(255,106,0,.6);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+#ncp .card:hover .ph-box img{transform:scale(1.08)}
+#ncp .card .go{position:absolute;right:12px;bottom:12px;z-index:2;font-size:12.5px;font-weight:700;color:#fff;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.25);padding:6px 11px;border-radius:999px}
+#ncp .card:hover .go{background:var(--orange);border-color:var(--orange)}
+#ncp .card .tx{display:block;padding:16px 18px 18px}
+#ncp .card .t{display:block;font-family:'Playfair Display',Georgia,serif;font-size:19px;line-height:1.2;font-weight:700;color:#fff}
+#ncp .card .d{display:block;margin-top:4px;font-size:13px;color:var(--muted)}
+#ncp .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+#ncp .more{margin-top:24px;font-size:15px}
+#ncp .more a{text-decoration:none;font-weight:600;margin-right:22px;display:inline-block;padding:11px 0}
+/* numbered steps */
+#ncp .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px;list-style:none}
+#ncp .steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:32px;list-style:none}
+#ncp .stp{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 22px}
+#ncp .stp .num{font-size:34px}
+#ncp .stp h3{font-size:19px;margin-top:14px;font-weight:700}
+#ncp .stp p{margin-top:8px;color:var(--muted);font-size:14.5px}
+/* place chips */
+#ncp .cities{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+#ncp .cities span{display:inline-flex;align-items:center;gap:8px;min-height:40px;border:1px solid rgba(255,106,0,.55);border-radius:999px;padding:8px 15px;font-size:14.5px;font-weight:600;color:#fff;background:rgba(255,106,0,.08)}
+#ncp .cities svg{width:12px;height:16px;flex:none}
+/* stats */
+#ncp .stats{display:grid;grid-template-columns:repeat(4,1fr);background:#0c0f15;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#ncp .stats .s{padding:26px 14px;text-align:center;border-right:1px solid var(--line)}
+#ncp .stats .s:last-child{border-right:0}
+#ncp .stats .n{font-family:'Alfa Slab One',Georgia,serif;font-size:clamp(26px,3.6vw,42px);color:#fff;line-height:1}
+#ncp .stats .lbl{margin-top:8px;font-size:12px;color:var(--muted);font-weight:500}
+/* faq */
+#ncp .faq{max-width:900px;margin-top:26px}
+#ncp .faq details{border-bottom:1px solid var(--line)}
+#ncp .faq summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;position:relative;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:19px;color:#fff}
+#ncp .faq summary::-webkit-details-marker{display:none}
+#ncp .faq summary::after{content:'+';content:'+' / '';position:absolute;right:4px;top:14px;font-family:'Poppins',sans-serif;font-weight:500;font-size:24px;color:var(--orange)}
+#ncp .faq details[open] summary::after{content:'\2212';content:'\2212' / ''}
+#ncp .faq details p{padding:0 0 20px;color:#cfd3db;font-size:15.5px;max-width:800px}
+#ncp .faq details p a{color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
+/* closing band */
+#ncp .cta{padding:78px 0;text-align:center;background:radial-gradient(820px 340px at 50% 120%,rgba(255,106,0,.22),transparent 60%),var(--paper);border-top:1px solid var(--line)}
+#ncp .cta h2{font-size:clamp(27px,4.2vw,44px)}
+#ncp .cta p{color:var(--muted);max-width:640px;margin:14px auto 0;font-size:17px}
+#ncp .cta p.eyebrow{color:var(--orange);font-size:12.5px;margin:0 0 10px;max-width:none}
+#ncp .cta small{display:block;margin-top:16px;color:#7d8391;font-size:12.5px}
+@media(max-width:980px){#ncp .grid,#ncp .steps3{grid-template-columns:repeat(2,1fr)}#ncp .steps4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){#ncp .stats{grid-template-columns:repeat(2,1fr)}#ncp .stats .s:nth-child(2){border-right:0}#ncp .stats .s:nth-child(-n+2){border-bottom:1px solid var(--line)}#ncp .sec{padding:56px 0}}
+@media(max-width:600px){#ncp .grid,#ncp .steps3,#ncp .steps4{grid-template-columns:1fr}#ncp .btn,#ncp .ghost{display:block;text-align:center;margin-left:0}#ncp .ghost{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){#ncp .card,#ncp .ph-box img{transition:none}#ncp .card:hover,#ncp .card:focus-visible,#ncp .card:hover .ph-box img{transform:none}}
+#ncp .ct{position:relative;overflow:hidden;background:#0A0C10}
+#ncp .ct-in{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:64px 22px 78px;display:grid;grid-template-columns:1fr 1.08fr;align-items:start;gap:52px}
+#ncp .ct h1{font-size:clamp(34px,4.4vw,58px);line-height:1.04;letter-spacing:-.5px;margin-top:12px}
+#ncp .ct .sub{font-size:clamp(15px,1.75vw,18px);color:#d6dae2;max-width:560px;margin-top:16px}
+#ncp .ways{list-style:none;margin-top:28px;display:grid;gap:12px;max-width:520px}
+#ncp .ways li{list-style:none}
+#ncp .ways a{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:16px;padding:14px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:#fff;text-decoration:none;transition:border-color .3s,transform .3s,background .3s}
+#ncp .ways a:hover{border-color:rgba(255,106,0,.7);transform:translateX(4px);background:#171c27;color:#fff}
+#ncp .ways .ic{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:rgba(255,106,0,.14);border:1px solid rgba(255,106,0,.55);color:var(--orange)}
+#ncp .ways .ic svg{width:24px;height:24px}
+#ncp .ways .k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#ncp .ways .v{display:block;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:21px;line-height:1.2;color:#fff;overflow-wrap:anywhere}
+#ncp .ways .v small{display:block;font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:var(--muted)}
+#ncp .ways .ar{color:var(--orange);font-size:20px}
+#ncp .ways a.hot{background:radial-gradient(420px 200px at 90% 0%,rgba(255,106,0,.25),transparent 70%),var(--card);border-color:rgba(255,106,0,.55)}
+#ncp .base{display:flex;align-items:center;gap:10px;margin-top:22px;color:var(--muted);font-size:14px}
+#ncp .base svg{width:14px;height:19px;flex:none}
+#ncp .form{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,106,0,.45);box-shadow:0 30px 70px rgba(0,0,0,.55);background:#fff;scroll-margin-top:92px}
+#ncp .form .fh{padding:22px 26px 20px;background:radial-gradient(520px 200px at 100% 0%,rgba(255,106,0,.3),transparent 70%),#141821;border-bottom:3px solid var(--orange)}
+#ncp .form .fh h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15}
+#ncp .form .fh p{margin-top:6px;color:#cfd3db;font-size:14.5px}
+#ncp .form .fb{padding:8px;background:#fff}
+#ncp .form iframe{display:block;width:100%;min-height:640px;border:0;border-radius:10px;background:#fff}
+#ncp .work .card .ph-box{aspect-ratio:16/10}
+@media(max-width:980px){#ncp .ct-in{grid-template-columns:1fr;padding:44px 18px 58px;gap:36px}#ncp .ways{max-width:none}}
+@media(max-width:1020px){#ncp .form{scroll-margin-top:76px}}
+@media(max-width:600px){#ncp .ways a{grid-template-columns:44px 1fr auto;gap:12px;padding:12px 14px}#ncp .ways .ic{width:44px;height:44px}#ncp .ways .v{font-size:18px}#ncp .form .fh{padding:18px 18px 16px}#ncp .form .fb{padding:4px}}
+@media(prefers-reduced-motion:reduce){#ncp .ways a{transition:none}#ncp .ways a:hover{transform:none}}
+</style>
+<div id="ncp">
+<section class="ct" aria-labelledby="ncp-h1"><div class="glow" aria-hidden="true"></div><div class="ct-in"><div><p class="eyebrow">Contact</p><h1 id="ncp-h1">Let&rsquo;s get you <span class="o">found and chosen.</span></h1><p class="sub">Tell us about your place and what you need. Ninja 360<span class="tm">&trade;</span> Digital Media will look at how you show up today and get back to you with next steps.</p><ul class="ways"><li><a href="tel:+18443606465"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span><span class="k">Call</span><span class="v">844-360-NINJA<small>(844) 360-6465</small></span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a href="mailto:info@ninja360.net"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM5.3 7l6.7 4.1L18.7 7H5.3z"/></svg></span><span><span class="k">Email</span><span class="v">info@ninja360.net</span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a href="/free-audit" class="hot"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12zm-1 2h2v3h3v2h-3v3H9v-3H6V9h3V6z"/></svg></span><span><span class="k">Free visibility audit</span><span class="v">See where you stand<small>How customers find you today</small></span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li></ul><p class="base"><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg> Based in Gladstone, MO &middot; serving Kansas City and beyond</p></div><div class="form" id="message"><div class="fh"><h2 id="ncp-form-h">Send us a message</h2><p>Tell us about your business and what you need.</p></div><div class="fb"><iframe src="https://links.ninja360.net/widget/form/7Kl1g45stWEe43rLkBz3" id="inline-7Kl1g45stWEe43rLkBz3" title="Contact form: Ninja 360 Digital Media" scrolling="no" data-layout='{"id":"INLINE"}' data-form-id="7Kl1g45stWEe43rLkBz3" data-height="640"></iframe></div></div></div></section>
+<section class="sec pp" aria-labelledby="ncp-next-h"><div class="wrap"><p class="eyebrow">What happens next</p><h2 id="ncp-next-h">Three simple steps.</h2><ol class="steps3"><li class="stp"><span class="num" aria-hidden="true">01</span><h3>You reach out</h3><p>Send the form, call or email. Tell us what you have in mind, or just your business name.</p></li><li class="stp"><span class="num" aria-hidden="true">02</span><h3>We take a look</h3><p>We check how your business shows up on Google today: photos, tours and listings.</p></li><li class="stp"><span class="num" aria-hidden="true">03</span><h3>You get a plan</h3><p>We send next steps and a quote for your project.</p></li></ol></div></section>
+<section class="sec work" aria-labelledby="ncp-work-h"><div class="wrap"><p class="eyebrow">Recent work</p><h2 id="ncp-work-h">See what we make before you call.</h2><div class="grid"><a class="card" href="/restaurants"><span class="ph-box"><img src="/media/54th-street/liberty-mo.jpg" alt="" loading="lazy"><span class="chip" aria-hidden="true">360&deg;</span><span class="go" aria-hidden="true">See it &rarr;</span></span><span class="tx"><span class="t">54th Street &middot; 32 locations</span><span class="d">Restaurant tours, photo &amp; FPV &middot; MO, KS, IL, TX</span></span></a><a class="card" href="/schools"><span class="ph-box"><img src="/media/contact/contact-6b26238cb5461a1d58a248ca.webp" alt="" loading="lazy"><span class="chip" aria-hidden="true">3D</span><span class="go" aria-hidden="true">See it &rarr;</span></span><span class="tx"><span class="t">Bishop Miege High School</span><span class="d">Matterport 3D walkthrough &middot; Roeland Park, KS</span></span></a><a class="card" href="/fpv-drone-video-kansas-city"><span class="ph-box"><img src="https://i.ytimg.com/vi/aZW2q3-NLwc/maxres2.jpg" alt="" loading="lazy"><span class="chip" aria-hidden="true">FPV</span><span class="go" aria-hidden="true">See it &rarr;</span></span><span class="tx"><span class="t">Five Four Zona Rosa</span><span class="d">FPV fly-through film &middot; Kansas City, MO</span></span></a></div><p class="eyebrow" style="margin-top:34px">Recent shoots in</p><div class="cities" style="margin-top:12px"><span><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg>Kansas City</span><span><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg>Liberty</span><span><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg>Independence</span><span><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg>Lee&rsquo;s Summit</span><span><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg>Blue Springs</span><span><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg>Olathe</span><span><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg>Roeland Park</span><span><svg viewBox="0 0 12 16" aria-hidden="true"><path fill="#FF6A00" d="M6 0C2.7 0 0 2.6 0 5.8 0 10 6 16 6 16s6-6 6-10.2C12 2.6 9.3 0 6 0z"/><circle cx="6" cy="5.8" r="2.1" fill="#fff"/></svg>St. Joseph</span></div><p class="more"><a href="/work">See all our work <span aria-hidden="true">&rarr;</span></a><a href="/how-it-works">How it works <span aria-hidden="true">&rarr;</span></a></p></div></section>
+<section class="sec pp" id="faq" aria-labelledby="ncp-faq-h"><div class="wrap"><p class="eyebrow">Questions</p><h2 id="ncp-faq-h">Good to know.</h2><div class="faq"><details><summary>Is the visibility audit free?</summary><p>Yes. The <a href="/free-audit">visibility audit</a> is free. It shows how your business appears on Google today and what to capture first.</p></details><details><summary>Do you work outside Kansas City?</summary><p>Yes. We are based in Gladstone, MO and work across the Kansas City metro. Multi-location projects go further: the 54th Street rollout covered 32 locations across four states.</p></details><details><summary>What should I put in my message?</summary><p>Your business name, where it is and what you would like help with. If you are not sure yet, the free visibility audit is a good place to start.</p></details></div></div></section>
+</div>
+<script>
+(function(){var root=document.getElementById('ncp');if(!root||root.getAttribute('data-on'))return;root.setAttribute('data-on','1');
+/* a classic scrollbar is inside 100vw: measure it so the full-bleed body lines up with the shared header */
+function sb(){root.style.setProperty('--x-sb',Math.max(0,window.innerWidth-document.documentElement.clientWidth)+'px')}sb();window.addEventListener('resize',sb);
+/* #anchors: fonts and the shared header load after the browser's jump; land again, unless the visitor has scrolled,
+   and never on Back/Forward or reload (the browser restores the scroll then) */
+try{var nv=window.performance&&performance.getEntriesByType&&performance.getEntriesByType('navigation')[0],ret=nv&&(nv.type==='back_forward'||nv.type==='reload');
+if(location.hash.length>1&&!ret){var hs=location.hash.slice(1),hid;try{hid=decodeURIComponent(hs)}catch(x){hid=hs}var tg=document.getElementById(hid);if(tg&&root.contains(tg)){var moved=false,mv=function(){moved=true};['wheel','touchstart','keydown','mousedown'].forEach(function(n){window.addEventListener(n,mv,{once:true,passive:true})});var land=function(){if(!moved)tg.scrollIntoView()};if(window.ResizeObserver){var ro=new ResizeObserver(function(){land()});ro.observe(document.body);ro.observe(root);setTimeout(function(){ro.disconnect()},8000)}else[500,1500,3000].forEach(function(ms){setTimeout(land,ms)});window.addEventListener('load',function(){setTimeout(land,120)})}}}catch(x){}
+/* looping 360 clips: play only while on screen, never with reduced motion (the poster stays) */
+var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,vids=root.querySelectorAll('video[data-loop]');
+if(!calm&&vids.length&&window.IntersectionObserver){var io=new IntersectionObserver(function(es){es.forEach(function(en){var v=en.target;if(en.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.2});Array.prototype.forEach.call(vids,function(v){io.observe(v)})}
+var md=document.getElementById('ncp-modal');if(!md)return;var box=md.querySelector('.box'),cap=md.querySelector('.cap'),xb=md.querySelector('.x'),last=null,held=[],ov='';
+if(md.parentNode!==document.body)document.body.appendChild(md);
+/* the player is modal: the rest of the page is inert, the page cannot scroll, and Tab cycles between Close and the iframe */
+md.querySelector('.s0').addEventListener('focus',function(){var f=box.querySelector('iframe');(f||xb).focus()});
+md.querySelector('.s1').addEventListener('focus',function(){xb.focus()});
+function open(u,n,c,el){if(md.classList.contains('on'))return;last=el||document.activeElement;var f=document.createElement('iframe');f.src=u;f.title=n+' film';f.allow='autoplay; fullscreen; encrypted-media; picture-in-picture';box.appendChild(f);cap.textContent=n+' \u00b7 '+c;
+  held=[];Array.prototype.forEach.call(document.body.children,function(el){if(el!==md&&el.tagName!=='SCRIPT'&&el.tagName!=='STYLE'&&!el.inert){el.inert=true;held.push(el)}});
+  ov=document.documentElement.style.overflow;document.documentElement.style.overflow='hidden';sb();md.classList.add('on');xb.focus()}
+function close(){if(!md.classList.contains('on'))return;var f=box.querySelector('iframe');if(f)f.remove();held.forEach(function(el){el.inert=false});held=[];document.documentElement.style.overflow=ov;sb();md.classList.remove('on');if(last&&last.focus)last.focus()}
+md.addEventListener('click',function(e){if(e.target===md||(e.target.closest&&e.target.closest('.x')))close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&md.classList.contains('on'))close()});
+root.querySelectorAll('button[data-u]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-u'),b.getAttribute('data-n'),b.getAttribute('data-c'),b)})});})();
+</script>
+<script src="https://links.ninja360.net/js/form_embed.js"></script>

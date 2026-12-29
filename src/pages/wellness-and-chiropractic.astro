@@ -1,0 +1,14 @@
+---
+// /wellness-and-chiropractic: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/wellness.html?raw';
+---
+<Live
+  title={"Spa & Wellness Films and 3D Tours | Kansas City | Ninja 360"}
+  description={"Films, Matterport 3D and drone shots for spas, massage therapists, chiropractors and wellness studios. Let new clients feel the calm before they book."}
+  path="/wellness-and-chiropractic"
+  breadcrumb={[{ name: "Wellness and Chiropractic", path: '/wellness-and-chiropractic' }]}
+>
+  <Fragment set:html={body} />
+</Live>

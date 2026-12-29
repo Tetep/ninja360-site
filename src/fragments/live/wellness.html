@@ -1,0 +1,222 @@
+<style>html,body{overflow-x:hidden}
+#nwl{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+#nwl,#nwl *{box-sizing:border-box;margin:0;padding:0}
+#nwl{--orange:#FF6A00;--ink:#0A0C10;--paper:#0f1218;--line:rgba(255,255,255,.10);--muted:#aab0bd;font-family:'Poppins',system-ui,Arial,sans-serif;color:#e9ebf0;background:var(--ink);line-height:1.55;overflow-x:hidden}
+#nwl .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+#nwl h1,#nwl h2,#nwl h3{font-family:'Playfair Display',Georgia,serif;color:#fff}
+#nwl h2{font-size:clamp(28px,4vw,44px);font-weight:900;margin-top:10px;line-height:1.1}
+#nwl .eyebrow{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;color:var(--orange)}
+#nwl .lead{color:var(--muted);max-width:760px;margin:12px 0 0;font-size:16px}
+#nwl .btn{display:inline-block;margin-top:26px;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:15px 30px;border-radius:9px;border:0;cursor:pointer;font-family:inherit}
+#nwl .btn:hover{background:#ff7d22}
+#nwl .ctas{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;margin-top:26px}
+#nwl .ctas .btn,#nwl .ctas .ghost{margin:0}
+#nwl .ghost{display:inline-block;margin:26px 0 0 14px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 22px;border-radius:9px;border:1px solid rgba(255,255,255,.28)}
+#nwl .ghost:hover{border-color:var(--orange);color:#ffb072}
+/* hero: film + tour stack */
+#nwl .hc{position:relative;overflow:hidden;background:#0A0C10;border-bottom:1px solid var(--line)}
+#nwl .hc-glow{position:absolute;inset:0;background:radial-gradient(720px 440px at 76% 46%,rgba(255,106,0,.22),transparent 65%),radial-gradient(900px 500px at 10% 110%,rgba(255,106,0,.08),transparent 60%)}
+#nwl .hc-in{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:76px 22px 80px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:44px}
+#nwl .hc h1{font-size:clamp(36px,3.9vw,52px);line-height:1.04;font-weight:900;letter-spacing:-.5px;margin-top:12px}
+#nwl .hc h1 .o{color:var(--orange)}
+#nwl .hc h1 .l1{white-space:nowrap}
+#nwl .hc .sub{font-size:clamp(15px,1.8vw,18px);color:#d6dae2;max-width:590px;margin-top:16px}
+#nwl .hc-stack{position:relative;aspect-ratio:16/10.5;width:100%}
+#nwl .hc-cd{position:absolute;left:4%;right:4%;top:6%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#111;box-shadow:0 30px 60px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.14);transition:transform 1.6s cubic-bezier(.2,.7,.2,1),opacity 1.6s,filter 1.6s;cursor:pointer}
+#nwl .hc-cd .kb{position:absolute;inset:-4%;background:#111 center/cover no-repeat;filter:brightness(1.08) saturate(1.05);animation:nwlKB 16s ease-in-out infinite alternate}
+#nwl .hc-cd video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.06) saturate(1.05)}
+#nwl .chip{position:absolute;left:12px;top:12px;z-index:2;font-family:'Alfa Slab One',Georgia,serif;font-size:12px;color:#fff;background:rgba(255,106,0,.95);padding:3px 9px;border-radius:6px}
+#nwl .hc-nm{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:28px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:20px;line-height:1.2;color:#fff}
+#nwl .hc-nm small{display:block;font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;color:#ffb072}
+#nwl .hc-cd.p0{transform:translate(0,0) rotate(-2deg);z-index:4;opacity:1}
+#nwl .hc-cd.p1{transform:translate(7%,-9%) rotate(4deg) scale(.92);z-index:3;opacity:1;filter:brightness(.9)}
+#nwl .hc-cd.p2{transform:translate(13%,-17%) rotate(9deg) scale(.84);z-index:2;opacity:.9;filter:brightness(.75)}
+#nwl .hc-cd.p3{transform:translate(18%,-24%) rotate(13deg) scale(.78);z-index:1;opacity:0}
+#nwl .hc-cd.out{transform:translate(-60%,18%) rotate(-16deg);z-index:5;opacity:0}
+#nwl .hc-count{margin-top:16px;font-size:13px;color:#cfd3db}
+#nwl .hc-count b{font-family:'Alfa Slab One',Georgia,serif;color:var(--orange);font-weight:400}
+@keyframes nwlKB{from{transform:scale(1) translate(0,0)}to{transform:scale(1.08) translate(-2%,-1%)}}
+/* stats band */
+#nwl .stats{display:grid;grid-template-columns:repeat(4,1fr);background:#0c0f15;border-bottom:1px solid var(--line)}
+#nwl .stats .s{padding:26px 14px;text-align:center;border-right:1px solid var(--line)}
+#nwl .stats .s:last-child{border-right:0}
+#nwl .stats .num{font-family:'Alfa Slab One',Georgia,serif;font-size:clamp(28px,4.2vw,46px);color:#fff;line-height:1}
+#nwl .stats .num .o{color:var(--orange)}
+#nwl .stats .lbl{margin-top:8px;font-size:12px;color:var(--muted);font-weight:500}
+/* films */
+#nwl .films{padding:80px 0 74px;background:var(--paper)}
+#nwl .feat{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:center;margin-top:34px}
+#nwl .feat .card .ph{aspect-ratio:16/9}
+#nwl .feat .t h3{font-size:clamp(24px,2.6vw,32px);line-height:1.15}
+#nwl .feat .t p{margin-top:10px;color:#cfd3db;font-size:15.5px}
+#nwl .feat ol{margin:16px 0 0 0;list-style:none;display:grid;gap:9px;counter-reset:s}
+#nwl .feat li{position:relative;padding-left:34px;color:#d6dae2;font-size:14.5px}
+#nwl .feat li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;font:700 12px/22px Poppins,sans-serif;text-align:center}
+#nwl .sub-h{margin-top:46px;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:22px;color:#fff}
+#nwl .fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:16px}
+#nwl .fgrid.three{grid-template-columns:repeat(3,1fr)}
+#nwl .tgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:16px}
+#nwl .tgrid .card .ph{aspect-ratio:4/5}
+#nwl .card{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#141821;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .35s,border-color .35s,box-shadow .35s}
+#nwl .card:hover,#nwl .card:focus-visible{transform:translateY(-4px);border-color:rgba(255,106,0,.6);box-shadow:0 18px 40px rgba(0,0,0,.45);outline:none}
+#nwl .card .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:#111}
+#nwl .card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.06) saturate(1.05);transition:transform 6s ease-out}
+#nwl .card:hover .ph img{transform:scale(1.08)}
+#nwl .play{position:absolute;left:50%;top:50%;z-index:2;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(255,106,0,.92);box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .3s}
+#nwl .play:after{content:'';position:absolute;left:23px;top:18px;border-left:17px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
+#nwl .card:hover .play{transform:scale(1.1)}
+#nwl .feat .play{width:76px;height:76px;margin:-38px 0 0 -38px}
+#nwl .feat .play:after{left:30px;top:23px;border-left-width:22px;border-top-width:15px;border-bottom-width:15px}
+#nwl .dur{position:absolute;right:10px;bottom:10px;z-index:2;font-size:12px;font-weight:700;color:#fff;background:rgba(0,0,0,.66);padding:3px 8px;border-radius:6px}
+#nwl .go{position:absolute;right:10px;bottom:10px;z-index:2;font-size:12px;font-weight:700;color:#fff;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.25);padding:5px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+#nwl .card:hover .go{background:var(--orange);border-color:var(--orange)}
+#nwl .card .tx{padding:13px 15px 15px}
+#nwl .card h3{font-size:18px;line-height:1.2}
+#nwl .card p{margin-top:4px;font-size:12.5px;color:var(--muted)}
+/* 3D */
+#nwl .sqft{padding:80px 0;background:var(--ink);border-top:1px solid var(--line)}
+#nwl .sq-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;margin-top:34px}
+#nwl .doll{position:relative;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line);aspect-ratio:16/10;cursor:pointer;width:100%;font:inherit}
+#nwl .doll img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 6s ease-out}
+#nwl .doll:hover img{transform:scale(1.2)}
+#nwl .doll .go{right:14px;bottom:14px;font-size:13px;background:var(--orange);border-color:var(--orange);padding:8px 14px}
+#nwl .doll .tag{position:absolute;left:14px;top:14px;font-family:'Alfa Slab One',Georgia,serif;font-size:12px;color:#fff;background:rgba(255,106,0,.95);padding:3px 9px;border-radius:6px}
+#nwl .big{font-family:'Alfa Slab One',Georgia,serif;font-size:clamp(52px,7.5vw,92px);line-height:1;color:var(--ink);-webkit-text-stroke:2px var(--orange);text-shadow:0 0 26px rgba(255,106,0,.35);letter-spacing:1px}
+#nwl .big-l{margin-top:8px;font-weight:600;color:#fff;font-size:16px}
+#nwl .big-s{margin-top:4px;font-size:13px;color:var(--muted)}
+#nwl .sq-note{margin-top:22px;padding:16px 18px;border-radius:12px;background:#141821;border:1px solid var(--line);font-size:14px;color:#cfd3db}
+#nwl .sq-note b{color:#fff}
+#nwl .rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+#nwl .rgrid .card .ph{aspect-ratio:4/3}
+/* why */
+#nwl .why{padding:74px 0;background:var(--paper);border-top:1px solid var(--line)}
+#nwl .why .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+#nwl .why .c{background:#12161e;border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+#nwl .why .c b{display:block;font-family:'Alfa Slab One',Georgia,serif;font-weight:400;color:var(--orange);font-size:20px;line-height:1}
+#nwl .why .c h3{font-size:18px;margin-top:12px}
+#nwl .why .c p{margin-top:8px;color:var(--muted);font-size:14px}
+/* cta */
+#nwl .cta{padding:76px 0;text-align:center;background:radial-gradient(820px 340px at 50% 120%,rgba(255,106,0,.22),transparent 60%),var(--ink);border-top:1px solid var(--line)}
+#nwl .cta h2{font-size:clamp(26px,4.2vw,44px)}
+#nwl .cta p{color:var(--muted);max-width:640px;margin:14px auto 0;font-size:17px}
+#nwl .cta small{display:block;margin-top:14px;color:#7d8391;font-size:12.5px}
+/* viewer */
+#nwl-modal{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;background:rgba(5,6,9,.9);padding:28px}
+#nwl-modal.on{display:flex}
+#nwl-modal .box{position:relative;width:min(1180px,100%);aspect-ratio:16/9;max-height:100%;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#nwl-modal iframe,#nwl-modal video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+#nwl-modal .x{position:absolute;top:-2px;right:-2px;z-index:2;width:44px;height:44px;border:0;border-radius:0 14px 0 12px;background:#FF6A00;color:#fff;font:700 22px/44px Poppins,system-ui,sans-serif;cursor:pointer}
+#nwl-modal .cap{position:absolute;left:0;bottom:-34px;color:#cfd3db;font:600 13px Poppins,system-ui,sans-serif}
+@media(max-width:1020px){#nwl .fgrid,#nwl .rgrid{grid-template-columns:repeat(3,1fr)}#nwl .tgrid{grid-template-columns:repeat(3,1fr)}#nwl .why .cols{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){#nwl .hc h1{font-size:clamp(32px,8.6vw,46px)}#nwl .hc h1 .l1{white-space:normal}#nwl .hc-in{grid-template-columns:1fr;padding:44px 18px 56px;gap:24px}#nwl .hc-stack{margin-top:28px}#nwl .hc-nm{font-size:17px}#nwl .stats{grid-template-columns:repeat(2,1fr)}#nwl .stats .s:nth-child(2){border-right:0}#nwl .stats .s:nth-child(-n+2){border-bottom:1px solid var(--line)}#nwl .feat,#nwl .sq-grid{grid-template-columns:1fr;gap:26px}#nwl .fgrid,#nwl .fgrid.three,#nwl .rgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){#nwl .fgrid,#nwl .fgrid.three,#nwl .rgrid,#nwl .tgrid{gap:12px}#nwl .tgrid,#nwl .fgrid.three{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:8px;scrollbar-width:thin}#nwl .tgrid .card{flex:0 0 43%;scroll-snap-align:start}#nwl .fgrid.three .card{flex:0 0 72%;scroll-snap-align:start}#nwl .tgrid .card:hover,#nwl .fgrid.three .card:hover{transform:none}#nwl .card h3{font-size:15.5px}#nwl .card .tx{padding:10px 11px 12px}#nwl .card .go{display:none}#nwl .play{width:46px;height:46px;margin:-23px 0 0 -23px}#nwl .play:after{left:18px;top:14px;border-left-width:14px;border-top-width:9px;border-bottom-width:9px}#nwl .why .cols{grid-template-columns:1fr}#nwl .ghost{margin-left:0}#nwl-modal{padding:0}#nwl-modal .box{width:100%;height:100%;aspect-ratio:auto;border-radius:0}#nwl-modal .x{top:0;right:0;border-radius:0 0 0 12px}#nwl-modal .cap{display:none}}
+@media(prefers-reduced-motion:reduce){#nwl .hc-cd .kb{animation:none}}
+</style>
+<div id="nwl">
+  <section class="hc" aria-labelledby="nwl-h">
+    <div class="hc-glow" aria-hidden="true"></div>
+    <div class="hc-in">
+      <div>
+        <p class="eyebrow">Wellness, spa &amp; chiropractic</p>
+        <h1 id="nwl-h"><span class="l1">Let them feel the calm</span><br><span class="o">before they book.</span></h1>
+        <p class="sub">Films, Matterport 3D walkthroughs and drone shots for spas, massage therapists, chiropractors and wellness studios. New clients meet your team, walk your rooms and know the way in before they ever call.</p>
+        <div class="ctas"><a class="btn" href="/free-audit">Get My Free Visibility Audit</a><a class="ghost" href="#nwl-films">Watch the films &darr;</a></div>
+      </div>
+      <div>
+        <div class="hc-stack"></div>
+        <div class="hc-count">Now showing &middot; <b class="hc-ci">Couples suite</b> <span class="hc-cn">&middot; The SpeakEasy Spa &middot; Kansas City, MO</span></div>
+      </div>
+      </div>
+  </section>
+  <div class="stats">
+    <div class="s"><div class="num">12,300<span class="o">+</span></div><div class="lbl">Sq ft scanned in 3D, one spa</div></div>
+    <div class="s"><div class="num"><span class="o">18</span></div><div class="lbl">Short films from one shoot</div></div>
+    <div class="s"><div class="num"><span class="o">55</span></div><div class="lbl">3D scan points, every room</div></div>
+    <div class="s"><div class="num">54M<span class="o">+</span></div><div class="lbl">Views of our work on Google Maps</div></div>
+      </div>
+  <section class="films" id="nwl-films">
+    <div class="wrap">
+      <p class="eyebrow">Case study &middot; The SpeakEasy Spa &middot; Kansas City, MO</p>
+      <h2>Feel it before you book.</h2>
+      <p class="lead">One shoot gave this Kansas City spa a full library: signature treatments, the story behind them and a short intro for every therapist, cut tight and ready for the website, Google and social.</p>
+      <div class="feat"><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2818880fa10ffa2cfc8660.mp4" data-p="/media/wellness/wellness-6b2690cd9e14be218ee2051c.webp" data-n="A first visit, start to finish, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690cd9e14be218ee2051c.webp" alt="A first visit, start to finish: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Film</span><span class="play" aria-hidden="true"></span><span class="dur">1:03</span></div></button>
+        <div class="t">
+          <h3>A first visit, start to finish</h3>
+          <p>The film new clients watch before they book.</p>
+          <ol><li>Drone arrival, so they know the area and the way in.</li><li>Through the door and into the treatment rooms.</li><li>The Google reviews that brought them there.</li></ol>
+      </div>
+      </div>
+      <p class="sub-h">Signature treatments</p>
+      <div class="fgrid"><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690e5b5461a1d58b06b7a.mp4" data-p="/media/wellness/wellness-6b2690cd4654d87179dc8fae.webp" data-n="The Premiere Massage, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690cd4654d87179dc8fae.webp" alt="The Premiere Massage: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Treatment</span><span class="play" aria-hidden="true"></span><span class="dur">0:59</span></div><div class="tx"><h3>The Premiere Massage</h3><p>Fire cupping, assisted stretch and deep work: the signature session.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690e69e14be218ee2089e.mp4" data-p="/media/wellness/wellness-6b2690cd2bf6653359424728.webp" data-n="The Seven-Layer Deep Massage, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690cd2bf6653359424728.webp" alt="The Seven-Layer Deep Massage: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Treatment</span><span class="play" aria-hidden="true"></span><span class="dur">0:54</span></div><div class="tx"><h3>The Seven-Layer Deep Massage</h3><p>Layer by layer, explained by the therapist at the table.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690f72bf6653359424c96.mp4" data-p="/media/wellness/wellness-6b2690cdb5461a1d58b066c3.webp" data-n="Chronic Pain Therapy, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690cdb5461a1d58b066c3.webp" alt="Chronic Pain Therapy: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Treatment</span><span class="play" aria-hidden="true"></span><span class="dur">1:00</span></div><div class="tx"><h3>Chronic Pain Therapy</h3><p>What a session looks like when pain is the reason you came.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690f80fa10ffa2cc92937.mp4" data-p="/media/wellness/wellness-6b2690cd4654d87179dc8fb4.webp" data-n="Custom Pain Management, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690cd4654d87179dc8fb4.webp" alt="Custom Pain Management: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Treatment</span><span class="play" aria-hidden="true"></span><span class="dur">0:29</span></div><div class="tx"><h3>Custom Pain Management</h3><p>A plan built around one client, start to finish.</p></div></button></div>
+      <p class="sub-h">The story and the visitors</p>
+      <div class="fgrid three"><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b28186e9e14be218e1549d6.mp4" data-p="/media/wellness/wellness-6b2818672bf66533597570e1.webp" data-n="The story behind the spa, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2818672bf66533597570e1.webp" alt="The story behind the spa: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Story</span><span class="play" aria-hidden="true"></span><span class="dur">0:36</span></div><div class="tx"><h3>The story behind the spa</h3><p>Told on camera, with Kansas City from above and the walk up to the door.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2818754654d871790fea6a.mp4" data-p="/media/wellness/wellness-6b281867b5461a1d58e39db7.webp" data-n="The feel of the place, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b281867b5461a1d58e39db7.webp" alt="The feel of the place: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Story</span><span class="play" aria-hidden="true"></span><span class="dur">0:50</span></div><div class="tx"><h3>The feel of the place</h3><p>Through the door and into the rooms, with the team on camera.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690fa0fa10ffa2cc92967.mp4" data-p="/media/wellness/wellness-6b2690cd2bf6653359424729.webp" data-n="Why they do this work, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690cd2bf6653359424729.webp" alt="Why they do this work: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Story</span><span class="play" aria-hidden="true"></span><span class="dur">0:38</span></div><div class="tx"><h3>Why they do this work</h3><p>The team, in their own words.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b28187b9e14be218e154b8b.mp4" data-p="/media/wellness/wellness-6b281867b5461a1d58e39db8.webp" data-n="The team at work, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b281867b5461a1d58e39db8.webp" alt="The team at work: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Story</span><span class="play" aria-hidden="true"></span><span class="dur">0:40</span></div><div class="tx"><h3>The team at work</h3><p>Short takes from the therapists, and the hands-on work between them.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690fb2bf6653359424d32.mp4" data-p="/media/wellness/wellness-6b2690ce0fa10ffa2cc922dc.webp" data-n="In town for the big games, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690ce0fa10ffa2cc922dc.webp" alt="In town for the big games: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Visitors</span><span class="play" aria-hidden="true"></span><span class="dur">0:34</span></div><div class="tx"><h3>In town for the big games</h3><p>For out-of-town visitors: from the skyline to the table.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690fd9e14be218ee20b36.mp4" data-p="/media/wellness/wellness-6b2690ceb5461a1d58b066e7.webp" data-n="Unwind after the game, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690ceb5461a1d58b066e7.webp" alt="Unwind after the game: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Visitors</span><span class="play" aria-hidden="true"></span><span class="dur">0:59</span></div><div class="tx"><h3>Unwind after the game</h3><p>Recovery for travelers who were on their feet all day.</p></div></button></div>
+      <p class="sub-h">Meet the team</p>
+      <div class="tgrid"><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2691062bf6653359424f55.mp4" data-p="/media/wellness/wellness-6b2690ce0fa10ffa2cc922e8.webp" data-n="Meet the team, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690ce0fa10ffa2cc922e8.webp" alt="Meet your therapist: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Intro</span><span class="play" aria-hidden="true"></span><span class="dur">0:42</span></div><div class="tx"><h3>Meet your therapist</h3><p>A short intro, in their own words.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b269108b5461a1d58b07072.mp4" data-p="/media/wellness/wellness-6b2690ce2bf665335942476a.webp" data-n="Meet the team, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690ce2bf665335942476a.webp" alt="Meet your therapist: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Intro</span><span class="play" aria-hidden="true"></span><span class="dur">0:56</span></div><div class="tx"><h3>Meet your therapist</h3><p>A short intro, in their own words.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2818822bf6653359757490.mp4" data-p="/media/wellness/wellness-6b2818672bf66533597570eb.webp" data-n="Meet the team, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2818672bf66533597570eb.webp" alt="Meet your therapist: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Intro</span><span class="play" aria-hidden="true"></span><span class="dur">0:29</span></div><div class="tx"><h3>Meet your therapist</h3><p>A short intro, in their own words.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b269109b5461a1d58b070be.mp4" data-p="/media/wellness/wellness-6b2690ce9e14be218ee20530.webp" data-n="Meet the team, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690ce9e14be218ee20530.webp" alt="Meet your therapist: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Intro</span><span class="play" aria-hidden="true"></span><span class="dur">0:52</span></div><div class="tx"><h3>Meet your therapist</h3><p>A short intro, in their own words.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b26910b9e14be218ee20d1a.mp4" data-p="/media/wellness/wellness-6b2690ceb5461a1d58b066f3.webp" data-n="Meet the team, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690ceb5461a1d58b066f3.webp" alt="Meet your therapist: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Intro</span><span class="play" aria-hidden="true"></span><span class="dur">0:50</span></div><div class="tx"><h3>Meet your therapist</h3><p>A short intro, in their own words.</p></div></button><button class="card" type="button" data-k="film" data-u="https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b26910db5461a1d58b0714a.mp4" data-p="/media/wellness/wellness-6b2690cf9e14be218ee20544.webp" data-n="Meet the team, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690cf9e14be218ee20544.webp" alt="Meet your therapist: film for The SpeakEasy Spa, Kansas City, MO" loading="lazy"><span class="chip">Intro</span><span class="play" aria-hidden="true"></span><span class="dur">0:54</span></div><div class="tx"><h3>Meet your therapist</h3><p>A short intro, in their own words.</p></div></button></div>
+      </div>
+  </section>
+  <section class="sqft" id="nwl-3d">
+    <div class="wrap">
+      <p class="eyebrow">Matterport 3D</p>
+      <h2>Walk the spa before you walk in.</h2>
+      <p class="lead">A Matterport scan measures every room as it captures it. Here that came to more than 12,300 square feet, from the lounge to the couples suites, and all of it can be walked from a phone.</p>
+      <div class="sq-grid">
+        <button class="doll" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=17&amp;sr=-.08,3.14" data-n="The SpeakEasy Spa, 3D walkthrough" data-c="Kansas City, MO" aria-label="Open the 3D walkthrough of The SpeakEasy Spa"><img src="/media/wellness/wellness-6b2690d19e14be218ee205c8.webp" alt="3D dollhouse view of The SpeakEasy Spa from the Matterport scan" loading="lazy"><span class="tag">3D</span><span class="go">Explore the 3D model &rarr;</span></button>
+      <div>
+          <div class="big">12,300+</div>
+          <div class="big-l">square feet scanned in 3D</div>
+          <div class="big-s">From 55 scan points &middot; Kansas City, MO</div>
+          <p class="sq-note"><b>Every room, one tap.</b> The tiles below open the walkthrough right in that room: reception, lounges, consultation, treatment rooms and both couples suites.</p>
+      </div>
+      </div>
+      <div class="rgrid"><button class="card" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=17&amp;sr=-.08,3.14" data-n="Reception, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690d09e14be218ee20594.webp" alt="Reception at The SpeakEasy Spa, Kansas City, MO: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Reception</h3><p>The SpeakEasy Spa &middot; Kansas City, MO</p></div></button><button class="card" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=44&amp;sr=-.08,-.76" data-n="Lounge, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690d02bf665335942481f.webp" alt="Lounge at The SpeakEasy Spa, Kansas City, MO: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Lounge</h3><p>The SpeakEasy Spa &middot; Kansas City, MO</p></div></button><button class="card" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=42&amp;sr=-.08,3.14" data-n="Lounge bar, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690d00fa10ffa2cc92341.webp" alt="Lounge bar at The SpeakEasy Spa, Kansas City, MO: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Lounge bar</h3><p>The SpeakEasy Spa &middot; Kansas City, MO</p></div></button><button class="card" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=21&amp;sr=-.1,-1.57" data-n="Consultation room, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690d04654d87179dc90bd.webp" alt="Consultation room at The SpeakEasy Spa, Kansas City, MO: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Consultation room</h3><p>The SpeakEasy Spa &middot; Kansas City, MO</p></div></button><button class="card" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=51" data-n="Massage room, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690d14654d87179dc90cd.webp" alt="Massage room at The SpeakEasy Spa, Kansas City, MO: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Massage room</h3><p>The SpeakEasy Spa &middot; Kansas City, MO</p></div></button><button class="card" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=46&amp;sr=-.1,-1.4" data-n="Couples suite, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690d14654d87179dc90d9.webp" alt="Couples suite at The SpeakEasy Spa, Kansas City, MO: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Couples suite</h3><p>The SpeakEasy Spa &middot; Kansas City, MO</p></div></button><button class="card" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=45&amp;sr=-.1,-1.4" data-n="Couples suite II, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690d1b5461a1d58b067b3.webp" alt="Couples suite II at The SpeakEasy Spa, Kansas City, MO: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Couples suite II</h3><p>The SpeakEasy Spa &middot; Kansas City, MO</p></div></button><button class="card" type="button" data-k="mp" data-u="https://my.matterport.com/show/?m=vtMau8AQebz&amp;play=1&amp;qs=1&amp;title=0&amp;brand=0&amp;help=0&amp;ss=9&amp;sr=-.1,1.6" data-n="Boutique, The SpeakEasy Spa" data-c="Kansas City, MO"><div class="ph"><img src="/media/wellness/wellness-6b2690d10fa10ffa2cc9236d.webp" alt="Boutique at The SpeakEasy Spa, Kansas City, MO: 3D tour" loading="lazy"><span class="chip">3D</span><span class="go">Step inside &rarr;</span></div><div class="tx"><h3>Boutique</h3><p>The SpeakEasy Spa &middot; Kansas City, MO</p></div></button></div>
+      </div>
+  </section>
+  <section class="why">
+    <div class="wrap">
+      <p class="eyebrow">Why wellness businesses use it</p>
+      <h2>Calm, trust and the right door.</h2>
+      <div class="cols">
+        <div class="c"><b>Feel</b><h3>Show the experience</h3><p>Film the room, the light and the hands at work. New clients book the feeling, not a list of services.</p></div>
+        <div class="c"><b>Trust</b><h3>Meet the team first</h3><p>A short intro puts a face and a voice to every therapist or provider before the first appointment.</p></div>
+        <div class="c"><b>Arrive</b><h3>Know the way in</h3><p>A drone arrival and a 3D walkthrough answer &ldquo;where do I park, which door?&rdquo; before anyone has to ask.</p></div>
+        <div class="c"><b>Google</b><h3>Found where they look</h3><p>Our 360s and photos on Google Maps have passed 54 million views. Your films and tour go there too, plus your website, social and booking page.</p></div>
+      </div>
+      </div>
+  </section>
+  <section class="cta">
+    <div class="wrap">
+      <h2>Show them the calm before they call.</h2>
+      <p>Start with a free visibility audit. We&rsquo;ll show you what new clients see before they book.</p>
+      <a class="btn" href="/free-audit">Get My Free Visibility Audit &rarr;</a>
+      <small>Free visibility audit &middot; No obligation &middot; Kansas City based</small>
+      </div>
+  </section>
+      </div>
+<div id="nwl-modal" role="dialog" aria-modal="true" aria-label="Film or 3D tour"><div class="box"><button class="x" type="button" aria-label="Close">&times;</button><p class="cap"></p></div></div>
+<script>
+(function(){var root=document.getElementById('nwl');if(!root||root.getAttribute('data-on'))return;root.setAttribute('data-on','1');
+var H=[["Couples suite","Film","clip","/media/wellness/wellness-6b2690cf0fa10ffa2cc92309.mp4","/media/wellness/wellness-6b2690d04654d87179dc9067.webp","film","https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b26910b9e14be218ee20d1a.mp4","Meet the team, The SpeakEasy Spa","Kansas City, MO","The SpeakEasy Spa · Kansas City, MO","/media/wellness/wellness-6b2690ceb5461a1d58b066f3.webp"],["Massage room","3D","still","","/media/wellness/wellness-6b2690d14654d87179dc90cd.webp","mp","https://my.matterport.com/show/?m=vtMau8AQebz&play=1&qs=1&title=0&brand=0&help=0&ss=51","Massage room, The SpeakEasy Spa","Kansas City, MO","The SpeakEasy Spa · Kansas City, MO",""],["The seven-layer foot ritual","Film","clip","/media/wellness/wellness-6b2690cf4654d87179dc901d.mp4","/media/wellness/wellness-6b2690d0b5461a1d58b0678b.webp","film","https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690e69e14be218ee2089e.mp4","The Seven-Layer Deep Massage, The SpeakEasy Spa","Kansas City, MO","The SpeakEasy Spa · Kansas City, MO","/media/wellness/wellness-6b2690cd2bf6653359424728.webp"],["Arrival from above","Drone","clip","/media/wellness/wellness-6b2690cf2bf665335942479f.mp4","/media/wellness/wellness-6b2690d04654d87179dc9035.webp","film","https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2818880fa10ffa2cfc8660.mp4","A first visit, start to finish, The SpeakEasy Spa","Kansas City, MO","The SpeakEasy Spa · Kansas City, MO","/media/wellness/wellness-6b2690cd9e14be218ee2051c.webp"],["Side by side","Film","clip","/media/wellness/wellness-6b2690cfb5461a1d58b06707.mp4","/media/wellness/wellness-6b2690d04654d87179dc9049.webp","film","https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690fb2bf6653359424d32.mp4","In town for the big games, The SpeakEasy Spa","Kansas City, MO","The SpeakEasy Spa · Kansas City, MO","/media/wellness/wellness-6b2690ce0fa10ffa2cc922dc.webp"],["Lounge bar","3D","still","","/media/wellness/wellness-6b2690d00fa10ffa2cc92341.webp","mp","https://my.matterport.com/show/?m=vtMau8AQebz&play=1&qs=1&title=0&brand=0&help=0&ss=42&sr=-.08,3.14","Lounge bar, The SpeakEasy Spa","Kansas City, MO","The SpeakEasy Spa · Kansas City, MO",""],["Assisted stretch","Film","clip","/media/wellness/wellness-6b2690cf2bf66533594247ab.mp4","/media/wellness/wellness-6b2690d04654d87179dc9055.webp","film","https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690e5b5461a1d58b06b7a.mp4","The Premiere Massage, The SpeakEasy Spa","Kansas City, MO","The SpeakEasy Spa · Kansas City, MO","/media/wellness/wellness-6b2690cd4654d87179dc8fae.webp"],["Fire cupping","Film","clip","/media/wellness/wellness-6b2690cf9e14be218ee2054f.mp4","/media/wellness/wellness-6b2690d0b5461a1d58b06746.webp","film","https://assets.cdn.filesafe.space/cCPr3A6gnc4ihe1G44w5/media/6b2690e5b5461a1d58b06b7a.mp4","The Premiere Massage, The SpeakEasy Spa","Kansas City, MO","The SpeakEasy Spa · Kansas City, MO","/media/wellness/wellness-6b2690cd4654d87179dc8fae.webp"]],md=document.getElementById('nwl-modal'),box=md.querySelector('.box'),cap=md.querySelector('.cap'),last=null,RM=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(md.parentNode!==document.body)document.body.appendChild(md);
+function open(k,u,n,c,p){last=document.activeElement;var el;
+  if(k==='film'){el=document.createElement('video');el.src=u;el.controls=true;el.autoplay=true;el.playsInline=true;el.setAttribute('playsinline','');el.preload='auto';if(p)el.poster=p;el.title=n}
+  else{el=document.createElement('iframe');el.src=u;el.title=n;el.allow='autoplay; xr-spatial-tracking; fullscreen; gyroscope; accelerometer';el.setAttribute('allowfullscreen','')}
+  box.appendChild(el);cap.textContent=n+' \u00b7 '+c;md.classList.add('on');stackPause(true);md.querySelector('.x').focus();if(k==='film'){var pr=el.play();if(pr&&pr.catch)pr.catch(function(){})}}
+function close(){var f=box.querySelector('iframe,video');if(f){if(f.pause)f.pause();f.remove()}md.classList.remove('on');stackPause(false);if(last&&last.focus)last.focus()}
+md.addEventListener('click',function(e){if(e.target===md||e.target.className==='x')close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&md.classList.contains('on'))close()});
+root.querySelectorAll('[data-u]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-k'),b.getAttribute('data-u'),b.getAttribute('data-n'),b.getAttribute('data-c'),b.getAttribute('data-p'))})});
+var st=root.querySelector('.hc-stack'),ci=root.querySelector('.hc-ci'),cards=[],k=0,paused=false;
+function make(i){var t=H[i],d=document.createElement('div');d.className='hc-cd p3';d.setAttribute('role','button');d.setAttribute('tabindex','0');d.setAttribute('aria-label','Open '+t[0]);
+  if(t[2]==='clip'){var v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('muted','');v.setAttribute('aria-hidden','true');v.preload='metadata';v.poster=t[4];v.src=t[3];d.appendChild(v);d._v=v}
+  else{var kb=document.createElement('div');kb.className='kb';kb.style.backgroundImage='url('+t[4]+')';d.appendChild(kb)}
+  d.insertAdjacentHTML('beforeend','<span class="chip"></span><div class="hc-nm"><small></small></div>');d.querySelector('.chip').textContent=t[1];d.querySelector('small').textContent=t[9];d.querySelector('.hc-nm').appendChild(document.createTextNode(t[0]));
+  function go(){open(t[5],t[6],t[7],t[8],t[10])}
+  d.addEventListener('click',go);d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});st.appendChild(d);return d}
+function play(){cards.forEach(function(c,i){if(!c._v)return;if(i===0&&!paused&&!RM&&!document.hidden){c._v.preload='auto';var p=c._v.play();if(p&&p.catch)p.catch(function(){})}else c._v.pause()})}
+function stackPause(b){paused=b;play()}
+function lay(){for(var i=0;i<cards.length;i++)cards[i].className='hc-cd p'+Math.min(i,3);ci.textContent=H[cards[0]._i][0];play()}
+for(;k<4;k++){var c=make(k%H.length);c._i=k%H.length;cards.push(c)}lay();
+document.addEventListener('visibilitychange',play);
+if(RM)return;
+setInterval(function(){if(!st.isConnected||document.hidden||paused)return;var o=cards.shift();o.className='hc-cd out';if(o._v)o._v.pause();setTimeout(function(){o.remove()},1700);var c=make(k%H.length);c._i=k%H.length;k++;cards.push(c);lay()},7000);})();
+</script>

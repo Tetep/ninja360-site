@@ -1,0 +1,203 @@
+<style>
+  .nh{--n-accent:#FF6A00;position:relative;min-height:88vh;display:flex;align-items:center;
+    background:#0a0c10;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    padding:120px 22px 80px;box-sizing:border-box;overflow:hidden;}
+  .nh *{box-sizing:border-box;}
+  .nh-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;}
+  .nh::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,9,13,.92) 0%,rgba(7,9,13,.72) 42%,rgba(7,9,13,.25) 100%);}
+  .nh::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(7,9,13,.65) 0%,rgba(7,9,13,0) 45%);}
+  .nh-inner{position:relative;z-index:2;max-width:1080px;margin:0 auto;width:100%;}
+  .nh-box{max-width:640px;}
+  .nh-eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--n-accent);font-weight:700;margin:0 0 18px;}
+  .nh-eyebrow::before{content:"";width:28px;height:2px;background:var(--n-accent);display:inline-block;}
+  .nh-h1{font-family:'Playfair Display',Georgia,serif;color:#fff;font-size:clamp(34px,5.4vw,60px);line-height:1.04;font-weight:800;letter-spacing:-.015em;margin:0 0 20px;}
+  .nh-h1 .o{color:var(--n-accent);}
+  .nh-sub{color:#d4d8df;font-size:clamp(16px,1.7vw,20px);line-height:1.6;margin:0 0 32px;max-width:560px;}
+  .nh-cta{display:inline-block;background:var(--n-accent);color:#fff;font-weight:700;font-size:17px;padding:17px 34px;border-radius:9px;text-decoration:none;transition:transform .15s,background .15s;box-shadow:0 18px 40px -18px rgba(255,106,0,.8);}
+  .nh-cta:hover{background:#E65F00;transform:translateY(-2px);}
+  .nh-note{display:block;color:#9aa3ad;font-size:13px;margin-top:14px;letter-spacing:.02em;}
+  @media(max-width:760px){.nh{min-height:82vh;padding:110px 18px 64px;}
+    .nh::before{background:linear-gradient(90deg,rgba(7,9,13,.9) 0%,rgba(7,9,13,.8) 60%,rgba(7,9,13,.55) 100%);}}
+</style>
+
+<section class="nh" aria-label="Ninja 360 hero">
+  <video class="nh-vid" autoplay muted loop playsinline preload="auto"
+         poster="https://i.ytimg.com/vi/hAZtFQ_5kOk/sddefault.jpg"
+         disablepictureinpicture disableremoteplayback
+         aria-label="Ninja 360 visibility reel — Kansas City">
+    <source src="/media/home/ninja-360-work-reel.mp4" type="video/mp4">
+  </video>
+  <div class="nh-inner">
+    <div class="nh-box">
+      <span class="nh-eyebrow">Kansas City · Local Visibility System</span>
+      <h1 class="nh-h1">Be found. Stand out. <span class="o">Get chosen.</span></h1>
+      <p class="nh-sub">Ninja 360 Digital Media puts your business on the map with optimized local listings, powerful Local SEO, and professional visual media — helping customers discover, trust, and choose you wherever they search.</p>
+      <a class="nh-cta" href="/free-audit">Get Your Free Local Visibility Audit</a>
+      <span class="nh-note">Takes 30 seconds.</span>
+    </div>
+    </div>
+</section>
+
+<script>
+(function(){
+  var v = document.querySelector('.nh-vid');
+  if (!v) return;
+  var tryPlay = function(){
+    var p = v.play();
+    if (p && p.catch) p.catch(function(){
+      v.muted = true;
+      v.play().catch(function(){});
+    });
+  };
+  if (v.readyState >= 2) tryPlay();
+  else v.addEventListener('loadeddata', tryPlay, { once: true });
+  document.addEventListener('scroll', tryPlay, { once: true, passive: true });
+  document.addEventListener('touchstart', tryPlay, { once: true, passive: true });
+})();
+</script>
+<style>
+  .tb{width:100vw;margin-left:calc(50% - 50vw);background:#13161c;padding:38px 0 30px;overflow:hidden;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);}
+  .tb *{box-sizing:border-box;}
+  .tb-h{font-family:'Playfair Display',Georgia,serif;color:#fff;text-align:center;font-size:clamp(20px,2.6vw,28px);font-weight:700;margin:0 0 6px;}
+  .tb-h .o{color:#FF6A00;}
+  .tb-sub{text-align:center;color:#9aa3ad;font-size:13px;letter-spacing:.04em;margin:0 0 26px;}
+  .tb-mask{position:relative;width:100%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);}
+  .tb-track{display:flex;align-items:center;gap:64px;width:max-content;animation:tbscroll 120s linear infinite;}
+  .tb:hover .tb-track{animation-play-state:paused;}
+  .tb-track b{flex:0 0 auto;color:#fff;opacity:.8;font-size:19px;font-weight:600;letter-spacing:.02em;white-space:nowrap;transition:opacity .2s;}
+  .tb-track b:hover{opacity:1;}
+  @keyframes tbscroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @media(max-width:600px){.tb-track{gap:42px;}.tb-track b{font-size:16px;}}
+  @media(prefers-reduced-motion:reduce){
+    .tb-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;max-width:1080px;margin:0 auto;padding:0 22px;gap:18px 34px;}
+    .tb-mask{-webkit-mask-image:none;mask-image:none;}
+  }
+</style>
+<section class="tb" aria-label="Brands Ninja 360 has shot for">
+  <h2 class="tb-h">Brands We've <span class="o">Shot For</span></h2>
+  <p class="tb-sub">Kansas City businesses we work with.</p>  <div class="tb-mask">
+    <div class="tb-track">
+      <b>Gap</b>
+      <b>Kobler Chiropractic</b>
+      <b>Verizon</b>
+      <b>54th Street</b>
+      <b>Target</b>
+      <b>ACA Business Club</b>
+      <b>Old Navy</b>
+      <b>Marshall School District</b>
+      <b>Tractor Supply</b>
+      <b>Speak Easy Spa KC</b>
+      <b>Banana Republic</b>
+      <b>Bishop Miege</b>
+      <b>Home Depot</b>
+      <b>Atchison Family Dentistry</b>
+      <b>Athleta</b>
+      <b>Armour Oaks</b>
+      <b>Valvoline</b>
+      <b>ACA Liberty</b>
+      <b>ScriptPro</b>
+      <b>KC Complete</b>
+
+      <b aria-hidden="true">Gap</b>
+      <b aria-hidden="true">Kobler Chiropractic</b>
+      <b aria-hidden="true">Verizon</b>
+      <b aria-hidden="true">54th Street</b>
+      <b aria-hidden="true">Target</b>
+      <b aria-hidden="true">ACA Business Club</b>
+      <b aria-hidden="true">Old Navy</b>
+      <b aria-hidden="true">Marshall School District</b>
+      <b aria-hidden="true">Tractor Supply</b>
+      <b aria-hidden="true">Speak Easy Spa KC</b>
+      <b aria-hidden="true">Banana Republic</b>
+      <b aria-hidden="true">Bishop Miege</b>
+      <b aria-hidden="true">Home Depot</b>
+      <b aria-hidden="true">Atchison Family Dentistry</b>
+      <b aria-hidden="true">Athleta</b>
+      <b aria-hidden="true">Armour Oaks</b>
+      <b aria-hidden="true">Valvoline</b>
+      <b aria-hidden="true">ACA Liberty</b>
+      <b aria-hidden="true">ScriptPro</b>
+      <b aria-hidden="true">KC Complete</b>
+    </div>
+  </div>
+</section>
+<section class="n360-showcase" aria-label="Ninja 360 work showcase">   <style>     .n360-showcase .n360-head{font-family:'Playfair Display',Georgia,serif;}     .n360-showcase{--n360-accent:#FF6A00;--n360-bg:#0a0c10;--n360-panel:#13161c;--n360-line:rgba(255,255,255,.10);--n360-text:#f4f6f8;--n360-muted:#9aa3ad;background:var(--n360-bg);color:var(--n360-text);font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:64px 20px 72px;margin:0;box-sizing:border-box;}     .n360-showcase *{box-sizing:border-box;}     .n360-wrap{max-width:1080px;margin:0 auto;}     .n360-kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--n360-accent);font-weight:600;margin:0 0 14px;}     .n360-kicker::before{content:"";width:26px;height:1px;background:var(--n360-accent);display:inline-block;}     .n360-head{font-size:clamp(28px,4.4vw,46px);line-height:1.05;margin:0 0 10px;font-weight:700;letter-spacing:-.02em;}     .n360-sub{font-size:clamp(15px,1.6vw,18px);color:var(--n360-muted);margin:0 0 34px;max-width:620px;}     .n360-stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--n360-line);border-radius:16px;overflow:hidden;cursor:pointer;box-shadow:0 30px 80px -30px rgba(0,0,0,.9);}     .n360-stage-bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(26px) brightness(.45);transform:scale(1.15);}     .n360-stage-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;}     .n360-stage-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75) 0%,rgba(0,0,0,0) 42%);pointer-events:none;}     .n360-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--n360-accent);display:flex;align-items:center;justify-content:center;transition:transform .25s ease,box-shadow .25s ease;box-shadow:0 0 0 0 rgba(255,106,0,.45);}     .n360-stage:hover .n360-play{transform:translate(-50%,-50%) scale(1.08);box-shadow:0 0 0 14px rgba(255,106,0,.12);}     .n360-play svg{width:30px;height:30px;margin-left:4px;fill:#fff;}     .n360-caption{position:absolute;left:24px;bottom:20px;right:24px;pointer-events:none;}     .n360-caption .t{font-size:clamp(17px,2.2vw,24px);font-weight:600;margin:0;text-shadow:0 2px 12px rgba(0,0,0,.6);}     .n360-caption .x{font-size:13px;color:var(--n360-accent);font-weight:600;letter-spacing:.04em;text-transform:uppercase;}     .n360-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}     .n360-sound{position:absolute;top:16px;right:16px;z-index:4;display:inline-flex;align-items:center;gap:7px;background:rgba(10,12,16,.72);border:1px solid var(--n360-line);color:#fff;font-size:13px;font-weight:600;padding:8px 13px;border-radius:30px;cursor:pointer;backdrop-filter:blur(6px);transition:background .2s;}     .n360-sound:hover{background:var(--n360-accent);color:#fff;border-color:var(--n360-accent);}     .n360-sound svg{width:16px;height:16px;fill:currentColor;}     .n360-railwrap{position:relative;margin-top:22px;}     .n360-rail{display:flex;gap:14px;overflow-x:auto;scroll-behavior:smooth;padding:4px 2px 10px;scroll-snap-type:x mandatory;}     .n360-card{flex:0 0 232px;scroll-snap-align:start;cursor:pointer;border-radius:12px;overflow:hidden;border:1px solid var(--n360-line);background:var(--n360-panel);transition:transform .2s ease,border-color .2s ease;}     .n360-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.28);}     .n360-card.active{border-color:var(--n360-accent);}     .n360-thumb{position:relative;width:100%;aspect-ratio:16/9;background:#000;}     .n360-thumb img{width:100%;height:100%;object-fit:cover;display:block;}     .n360-thumb .dot{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:6px;}     .n360-card.active .dot{background:var(--n360-accent);color:#fff;}     .n360-meta{padding:11px 13px 13px;}     .n360-meta p{margin:0;font-size:13.5px;line-height:1.35;font-weight:500;color:var(--n360-text);}     .n360-arrow{position:absolute;top:calc(50% - 18px);transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid var(--n360-line);background:rgba(12,14,18,.9);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:3;transition:background .2s;}     .n360-arrow:hover{background:var(--n360-accent);color:#fff;}     .n360-arrow.prev{left:-8px;}.n360-arrow.next{right:-8px;}     .n360-arrow svg{width:18px;height:18px;fill:currentColor;}     @media(max-width:600px){.n360-showcase{padding:46px 14px 54px;}.n360-play{width:64px;height:64px;}.n360-play svg{width:24px;height:24px;}.n360-card{flex-basis:188px;}.n360-arrow{display:none;}}   </style>   <div class="n360-wrap">     <p class="n360-kicker">Our work</p>     <h2 class="n360-head">See what we capture.</h2>     <p class="n360-sub">Drone fly-throughs, 360° virtual tours, and scroll-stopping short video — the same visibility engine we build for every client. Hit play.</p>     <div class="n360-stage" id="n360Stage" role="button" tabindex="0" aria-label="Play featured video">       <div class="n360-stage-bg" id="n360Bg"></div>       <img class="n360-stage-poster" id="n360Poster" alt="" />       <div class="n360-stage-grad"></div>       <div class="n360-play" id="n360PlayBtn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>       <div class="n360-sound" id="n360Sound"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z"/></svg><span id="n360SoundTxt">Tap for sound</span></div>       <div class="n360-caption"><span class="x" id="n360Tag"></span><p class="t" id="n360Title"></p></div>     </div>     <div class="n360-railwrap">       <div class="n360-arrow prev" id="n360Prev" aria-label="Scroll left"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6V6z"/></svg></div>       <div class="n360-rail" id="n360Rail"></div>       <div class="n360-arrow next" id="n360Next" aria-label="Scroll right"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6V6z"/></svg></div>     </div>   </div>   <script>   (function(){     var FIXED = [       {id:"Yy9qet-t5nQ", title:"Five Four Drafthouse — Now Open in Lenexa, KS", tag:"Grand Opening", vertical:true},       {id:"v87kC9x-F04", title:"54th Street Grill, Pflugerville — FPV Drone Fly-Through", tag:"Drone · FPV", vertical:false},       {id:"-reD-oYserY", title:"Jawbone Canyon — Four Wheeling, SoCal", tag:"Adventure", vertical:false},       {id:"EHRUOzmVtyA", title:"54th Street Cedar Park — FPV Fly-Through", tag:"Drone · FPV", vertical:false}     ];     var REST = [       {id:"60xCoFbbfuU", title:"ACA Business Club, Liberty MO", tag:"360° Tour", vertical:false},       {id:"KZrPMd45Yww", title:"Kobler Chiropractic — Mobile Unit", tag:"Feature", vertical:false},       {id:"YA91_cMYZM4", title:"Jefferson City — Aerial Intro", tag:"Drone", vertical:false},       {id:"7zd2rWysaGE", title:"Jesse Hall, Mizzou — 4K Cinematic Drone", tag:"Drone · 4K", vertical:false},       {id:"MR_mdAaFws8", title:"Hodge Park — Aerial", tag:"Aerial", vertical:false},       {id:"af6cbnx1tOk", title:"Peru 2024", tag:"Short", vertical:true}     ];     for(var _k=REST.length-1;_k>0;_k--){var _j=Math.floor(Math.random()*(_k+1));var _t=REST[_k];REST[_k]=REST[_j];REST[_j]=_t;}     var REELS = FIXED.concat(REST);     var S=document.getElementById("n360Stage"),BG=document.getElementById("n360Bg"),POSTER=document.getElementById("n360Poster"),PLAY=document.getElementById("n360PlayBtn"),SOUND=document.getElementById("n360Sound"),TAG=document.getElementById("n360Tag"),TITLE=document.getElementById("n360Title"),RAIL=document.getElementById("n360Rail"),active=0,muted=true;     function thumb(id){return "https://i.ytimg.com/vi/"+id+"/hqdefault.jpg";}     function embed(r,isMuted){var f=document.createElement("iframe");var p="autoplay=1&rel=0&modestbranding=1&playsinline=1&controls=1&mute="+(isMuted?1:0);if(isMuted){p+="&loop=1&playlist="+r.id;}f.src="https://www.youtube-nocookie.com/embed/"+r.id+"?"+p;f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";f.setAttribute("allowfullscreen","");return f;}     function loadStage(i,isMuted){var r=REELS[i];active=i;muted=isMuted;BG.style.backgroundImage="url('"+thumb(r.id)+"')";TAG.textContent=r.tag;TITLE.textContent=r.title;PLAY.style.display="none";POSTER.style.display="none";var olds=S.querySelector("iframe");if(olds)olds.remove();S.appendChild(embed(r,isMuted));SOUND.style.display=isMuted?"inline-flex":"none";Array.prototype.forEach.call(RAIL.children,function(c,n){c.classList.toggle("active",n===i);});}     SOUND.addEventListener("click",function(e){e.stopPropagation();loadStage(active,false);});     REELS.forEach(function(r,i){var c=document.createElement("div");c.className="n360-card";c.innerHTML='<div class="n360-thumb"><span class="dot">'+r.tag+'</span><img loading="lazy" alt="'+r.title.replace(/"/g,"&quot;")+'" src="'+thumb(r.id)+'"></div><div class="n360-meta"><p>'+r.title+'</p></div>';c.addEventListener("click",function(){loadStage(i,false);S.scrollIntoView({behavior:"smooth",block:"center"});});RAIL.appendChild(c);});     document.getElementById("n360Prev").addEventListener("click",function(){RAIL.scrollBy({left:-260,behavior:"smooth"});});     document.getElementById("n360Next").addEventListener("click",function(){RAIL.scrollBy({left:260,behavior:"smooth"});});     loadStage(0,true);   })();   </script> </section>
+
+<!-- REVIEWS: moved here from the hero section 2026-12-18 (Tim) so it follows Our Work. -->
+<style>
+  .n360-rev{--n-red:#FF8D2D;--n-black:#31343B;background:var(--n-black);padding:56px 0}
+  .n360-rev .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .n360-rev .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--n-red);font-weight:800;margin:0}
+  .n360-rev h2{font-size:clamp(22px,3vw,34px);font-weight:800;margin:10px 0 0;color:#fff}
+  .n360-rev .embed{margin-top:26px;min-height:420px}
+</style>
+<section class="n360-rev">
+  <div class="wrap">
+    <h2>Reviews</h2>
+    <div class="embed">
+      <script type="text/javascript" src="https://links.ninja360.net/reputation/assets/review-widget.js"></script>
+      <iframe class="lc_reviews_widget" src="https://links.ninja360.net/reputation/widgets/review_widget/cCPr3A6gnc4ihe1G44w5" frameborder="0" scrolling="no" style="min-width: 100%; width: 100%;"></iframe>
+    </div>
+  </div>
+</section>
+<style>
+  /* Mobile: the reviews sit in a fixed-height box that scrolls, so the page does not run long (Tim, 2026-12-18). */
+  @media(max-width:760px){.n360-rev .embed{max-height:70vh;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;border-radius:12px}}
+</style>
+<style>
+  .nhx{width:100vw;margin-left:calc(50% - 50vw);font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;}
+  .nhx *{box-sizing:border-box;}
+  .nhx-a{background:#0a0c10;padding:72px 22px;}
+  .nhx-b{background:#13161c;padding:72px 22px;border-top:1px solid rgba(255,255,255,.05);}
+  .nhx-eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#FF6A00;font-weight:700;margin:0 0 14px;}
+  .nhx-h2{font-family:'Playfair Display',Georgia,serif;color:#fff;font-size:clamp(26px,3.6vw,40px);line-height:1.08;font-weight:800;letter-spacing:-.01em;margin:0 0 16px;}
+  .nhx-p{color:#aab1ba;font-size:clamp(15px,1.6vw,17.5px);line-height:1.7;margin:0 0 24px;}
+  .nhx-cta{display:inline-block;background:#FF6A00;color:#fff;font-weight:700;font-size:16px;padding:15px 30px;border-radius:10px;text-decoration:none;transition:transform .15s,background .15s;box-shadow:0 16px 36px -18px rgba(255,106,0,.7);}
+  .nhx-cta:hover{background:#E65F00;transform:translateY(-2px);}
+  .nhx-note{display:block;color:#9aa3ad;font-size:13px;margin-top:13px;}
+  .nhx-prob{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+  .nhx-img{width:100%;height:100%;min-height:300px;object-fit:cover;border-radius:18px;border:1px solid rgba(255,255,255,.08);box-shadow:0 30px 70px -30px rgba(0,0,0,.9);}
+  .nhx-sol{max-width:720px;margin:0 auto;text-align:center;}
+  @media(max-width:760px){.nhx-prob{grid-template-columns:1fr;gap:26px;}.nhx-img{min-height:220px;}}
+</style>
+<section class="nhx">
+  <div class="nhx-a">
+    <div class="nhx-prob">
+      <img class="nhx-img" src="/media/home/owner-reviewing-online-presence.webp" alt="Local business owner reviewing their online presence">
+      <div>
+        <p class="nhx-eyebrow">The real problem</p>
+        <h2 class="nhx-h2">Most local businesses aren't failing because they're bad.</h2>
+        <p class="nhx-p">They're invisible — weak or outdated photos, incomplete or poorly optimized Google Business Profiles, no consistent content, and competitors showing up first. If you don't look good online, you don't get chosen.</p>
+        <a class="nhx-cta" href="/pricing">See how we fix it</a>
+    </div>
+    </div>
+    </div>
+  <div class="nhx-b">
+    <div class="nhx-sol">
+      <p class="nhx-eyebrow">What we do</p>
+      <h2 class="nhx-h2">Comprehensive digital solutions, built to get you chosen.</h2>
+      <p class="nhx-p">Tailored services that elevate your brand, engage your audience, and drive your goals — pro media, local SEO, and a system that keeps you ahead with cutting-edge technology and creative expertise.</p>
+      <a class="nhx-cta" href="/free-audit">Get Your Free Local Visibility Audit</a>
+      <span class="nhx-note">Takes 30 seconds.</span>
+    </div>
+    </div>
+</section>
+<style>
+.nmap{position:relative;background:#0b0d11 url(/media/map/section-photo.webp) center/cover;padding:46px 20px 60px;font-family:Poppins,system-ui,sans-serif;color:#333}
+.nmap::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.nmap *{box-sizing:border-box}.nmap-in{position:relative;max-width:1184px;margin:0 auto}
+.nmap-top{max-width:722px;margin:0 auto 20px;padding:20px;border-radius:18px;background:#5b6470 url(/media/map/card-photo.webp) center/cover;text-align:center}.nmap-top>*{border-radius:18px;background:#cbd5e0;padding:14px 16px}
+.nmap-top h2{margin:0 0 12px;font:500 clamp(34px,5.2vw,60px)/1.1 'Playfair Display',Georgia,serif}
+.nmap-top p{margin:0;font-size:clamp(17px,2vw,22px);line-height:1.35}
+.nmap-c{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:0 0 40px;padding:32px;border-radius:20px;background:#cbd5e0;text-align:center}
+.nmap-c:last-child{margin-bottom:0}.nmap-c img{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}
+.nmap-c h3{margin:0;font:500 28px/1.3 'Playfair Display',Georgia,serif;color:#000}.nmap-c h3 b{display:block;font:400 28px/1.3 'Alfa Slab One',Georgia,serif;color:#333}
+.nmap-c .k{margin:24px 0;font:500 28px/1.3 'Playfair Display',Georgia,serif;color:#000}.nmap-c .d{margin:0;font-size:20px;line-height:1.7}
+@media(max-width:760px){.nmap-c{grid-template-columns:1fr;padding:26px 18px;margin-bottom:22px}.nmap-c img{order:-1;max-width:280px}.nmap-c h3,.nmap-c h3 b,.nmap-c .k{font-size:23px}.nmap-c .d{font-size:17px}}
+</style>
+<section class="nmap" aria-labelledby="nmap-h"><div class="nmap-in">
+<div class="nmap-top"><h2 id="nmap-h">We put you on the M.A.P.&trade;</h2><p>With our simple, proven system to get your business found, chosen, and consistently ahead of your competition.</p></div>
+<div class="nmap-c"><div><h3><b>01 - Make</b>Make = create the right visuals</h3><p class="k">We Make Your Business Look Its Best!</p><p class="d">We capture high-quality photos, video, and 360&deg; content that instantly builds trust and shows customers why they should choose you.</p></div><img src="/media/map/make-ninja.webp" alt="White belt ninja with a laptop map and a storefront" width="800" height="800" loading="lazy"></div>
+<div class="nmap-c"><img src="/media/map/amplify-ninja.webp" alt="Brown belt ninja holding a phone with a 360 tour" width="800" height="800" loading="lazy"><div><h3><b>02 - Amplify</b>Amplify = publish where customers are searching</h3><p class="k">Get You Showing Up on Google</p><p class="d">We optimize and publish your content so your business appears where customers are already searching&mdash;on Google Maps, search, and beyond.</p></div></div>
+<div class="nmap-c"><div><h3><b>03 - Promote</b>Promote = We are your Marketing Partner/Agency</h3><p class="k">Get You Visible &amp; Top of Search</p><p class="d">We keep your business active, updated, and consistently visible so you continue getting chosen over competitors.</p></div><img src="/media/map/promote-ninja.webp" alt="Black belt ninja, the M.A.P. master" width="800" height="800" loading="lazy"></div>
+</div></section>

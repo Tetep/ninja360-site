@@ -33,9 +33,9 @@ interface Props {
 const { title, description, path = '', noindex = false, breadcrumb, schema = [] } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 
-// Social card: Tim's Call / M.A.P. logo on the header's #111, 1200x630 (public/ninja-360-digital-media-og.png).
+// Social card: the preview image the live pages share, 1200x630.
 const ogImage = {
-  url: new URL('/ninja-360-digital-media-og.png', Astro.site).href,
+  url: new URL('/ninja360-preview-1200x630.jpg', Astro.site).href,
   width: 1200,
   height: 630,
   alt: `${BUSINESS.name} logo: ${BUSINESS.phoneDisplay}. ${BUSINESS.tagline}`,
@@ -73,7 +73,7 @@ const jsonLd = [
   <meta property="og:description" content={description} />
   {!noindex && <meta property="og:url" content={canonical} />}
   <meta property="og:image" content={ogImage.url} />
-  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content={String(ogImage.width)} />
   <meta property="og:image:height" content={String(ogImage.height)} />
   <meta property="og:image:alt" content={ogImage.alt} />
@@ -84,7 +84,7 @@ const jsonLd = [
   <meta name="twitter:image:alt" content={ogImage.alt} />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@400;500;600;700&family=Alfa+Slab+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Poppins:wght@400;500;600;700&family=Alfa+Slab+One&display=swap" rel="stylesheet" />
   {jsonLd.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
 
   <script is:inline>

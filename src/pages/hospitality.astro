@@ -1,0 +1,14 @@
+---
+// /hospitality: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/hospitality.html?raw';
+---
+<Live
+  title={"Hotel & B&B Virtual Tours | Kansas City | Ninja 360"}
+  description={"Hotel and bed-and-breakfast 360 virtual tours in Kansas City. Let guests walk your space before they book."}
+  path="/hospitality"
+  breadcrumb={[{ name: "Hospitality", path: '/hospitality' }]}
+>
+  <Fragment set:html={body} />
+</Live>

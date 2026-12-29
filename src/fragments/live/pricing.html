@@ -1,0 +1,207 @@
+<style>
+:root{--n-or:#FF6A00;--n-or-dk:#E05E00;--n-black:#31343B;--n-navy:#14213D;--n-ink:#1a1d22;--n-muted:#575B63;--n-line:#e2e4e7;--n-soft:#f6f7f9}
+.pr *{box-sizing:border-box;min-width:0}
+.pr{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--n-ink);line-height:1.55;font-size:16px}
+.pr h1,.pr h2,.pr h3{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.01em;margin:0}
+.pr-wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.pr-sec{padding:64px 0}
+.pr-c{text-align:center}
+.pr-eb{font-size:13px;color:var(--n-or);font-weight:700;margin:0 0 8px}
+.pr-h2{font-size:clamp(28px,4.2vw,40px);line-height:1.1;font-weight:800;margin-bottom:12px}
+.pr-sub{color:var(--n-muted);font-size:17px;max-width:660px;margin:0 auto}
+.pr-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--n-or);color:#fff;font-weight:700;padding:13px 24px;border-radius:10px;text-decoration:none;font-size:16px;box-shadow:0 8px 20px rgba(255,106,0,.28)}
+.pr-btn:hover{background:var(--n-or-dk)}
+.pr-btn:focus-visible,.pr a:focus-visible,.pr summary:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--n-or)}
+.pr-btn.gh{background:transparent;border:2px solid rgba(255,255,255,.4);box-shadow:none}
+.pr-btn.gh:hover{background:rgba(255,255,255,.08)}
+.pr-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+/* hero */
+.pr-hero{background:radial-gradient(1200px 520px at 50% -10%,#24345c 0%,var(--n-navy) 55%,#0d1529 100%);color:#fff;padding:60px 0 0;overflow:hidden}
+.pr-hero h1{font-size:clamp(34px,6vw,56px);line-height:1.05;font-weight:800;max-width:820px;margin:0 auto 14px}
+.pr-hero h1 span{color:var(--n-or);white-space:nowrap}
+.pr-lead{font-size:18px;color:#d4d9e3;max-width:640px;margin:0 auto}
+.pr-badges{display:flex;justify-content:center;align-items:flex-end;gap:clamp(0px,2vw,30px);margin:36px auto 0;max-width:860px}
+.pr-badges figure{margin:0;text-align:center;flex:1}
+.pr-badges img{width:100%;max-width:250px;height:auto;display:block;margin:0 auto;filter:none;border-radius:50%;box-sizing:border-box;padding:0;background:radial-gradient(circle at 44% 40%,rgba(255,106,0,.5) 0%,rgba(255,106,0,.22) 35%,rgba(255,106,0,.06) 60%,rgba(255,106,0,0) 72%);}
+.pr-badges figure:nth-child(2) img{max-width:280px}
+.pr-badges figcaption{font-family:"Playfair Display",Georgia,serif;font-size:clamp(15px,2.4vw,22px);font-weight:900;text-transform:uppercase;letter-spacing:.02em;color:#fff;margin:4px 0 26px;text-shadow:0 0 14px rgba(255,106,0,.6)}
+/* how pricing works */
+.pr-how{background:#fff}
+.pr-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.pr-step{background:var(--n-soft);border:1px solid var(--n-line);border-radius:16px;padding:24px 22px;text-align:left}
+.pr-step .num{width:42px;height:42px;border-radius:50%;background:var(--n-navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:12px}
+.pr-step h3{font-size:21px;margin-bottom:6px}
+.pr-step p{margin:0;color:var(--n-muted);font-size:15.5px}
+.pr-go{margin:22px auto 0;max-width:620px;font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:22px}
+.pr-go b{color:var(--n-or)}
+/* belts */
+.pr-belts{background:var(--n-navy);color:#fff}
+.pr-belts .pr-sub{color:#c7cfdd}
+.pr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px;align-items:stretch}
+.pr-belt{background:#1b2a4a;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px 22px 24px;display:flex;flex-direction:column}
+.pr-belt.top{border:2px solid var(--n-or);position:relative}
+.pr-belt .flag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--n-or);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.pr-belt img{width:170px;height:170px;object-fit:contain;margin:0 auto 4px;display:block;border-radius:50%;box-sizing:border-box;padding:0;background:radial-gradient(circle at 44% 40%,rgba(255,106,0,.5) 0%,rgba(255,106,0,.22) 35%,rgba(255,106,0,.06) 60%,rgba(255,106,0,0) 72%);}
+.pr-belt .who{font-size:13px;font-weight:700;color:var(--n-or);text-align:center;margin:0}
+.pr-belt h3{text-align:center;font-size:clamp(30px,3.4vw,38px);font-weight:900;letter-spacing:.01em;text-transform:uppercase;margin:6px 0 4px;line-height:1;text-shadow:0 0 18px rgba(255,106,0,.45)}
+.pr-belt h3:after{content:"";display:block;width:120px;height:10px;margin:10px auto 0;border-radius:3px;background:var(--belt,#fff);box-shadow:0 0 0 2px var(--n-or),0 0 14px rgba(255,106,0,.55)}
+.pr-belt.w{--belt:#f4f4f2}.pr-belt.b{--belt:#8a5a2b}.pr-belt.k{--belt:#0b0b0d}
+.pr-belt .tag{text-align:center;color:#c7cfdd;margin:0 0 14px;font-size:15.5px}
+.pr-belt h4{font-size:13px;font-weight:700;color:#aeb8ca;margin:10px 0 2px}
+.pr-belt ul{list-style:none;padding:0;margin:0 0 16px}
+.pr-belt li{padding:8px 0 8px 24px;position:relative;border-top:1px solid rgba(255,255,255,.08);font-size:15px;color:#e8ebf1}
+.pr-belt li:before{content:"";position:absolute;left:2px;top:15px;width:11px;height:11px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--n-or)}
+.pr-belt .price{margin-bottom:14px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.06);text-align:center;font-size:14.5px;color:#dfe4ec;margin-top:auto;display:flex;align-items:center;justify-content:center}
+.pr-belt .price b{color:#fff}
+.pr-belt .pr-btn{width:100%;font-size:15px}
+.pr-note{margin:26px auto 0;max-width:720px;color:#c7cfdd;font-size:15px}
+/* promote */
+.pr-pro{background:var(--n-soft)}
+.pr-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.pr-card{background:#fff;border:1px solid var(--n-line);border-radius:16px;padding:22px}
+.pr-card .k{font-size:13px;font-weight:700;color:var(--n-or);margin:0 0 4px}
+.pr-card h3{font-size:21px;margin-bottom:6px}
+.pr-card p{margin:0;color:var(--n-muted);font-size:15.5px}
+/* a la carte */
+.pr-alc{background:#fff}
+.pr-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px auto 26px;max-width:820px}
+.pr-chips span{border:1px solid var(--n-line);background:var(--n-soft);border-radius:999px;padding:8px 14px;font-size:15px;font-weight:600;color:var(--n-black)}
+.pr-btn.dk{background:var(--n-black);box-shadow:none}
+.pr-btn.dk:hover{background:#1f2126}
+/* promise */
+.pr-pr{background:var(--n-navy);color:#fff}
+.pr-pr blockquote{font-family:"Playfair Display",Georgia,serif;font-size:clamp(24px,3.6vw,34px);line-height:1.25;font-weight:700;max-width:780px;margin:0 auto}
+.pr-pr blockquote span{color:var(--n-or)}
+.pr-trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+.pr-trust span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:#e8ebf1}
+/* faq */
+.pr-faq{background:var(--n-soft)}
+.pr-faq details{background:#fff;border:1px solid var(--n-line);border-radius:12px;padding:16px 18px;margin:10px auto;max-width:820px}
+.pr-faq summary{font-weight:700;cursor:pointer;list-style:none;font-size:16px;min-height:28px}
+.pr-faq summary::-webkit-details-marker{display:none}
+.pr-faq summary:after{content:"+";float:right;color:var(--n-or);font-weight:800;margin-left:10px}
+.pr-faq details[open] summary:after{content:"\2013"}
+.pr-faq details p{color:var(--n-muted);margin:10px 0 0;font-size:15.5px}
+/* final */
+.pr-final{background:radial-gradient(900px 400px at 50% 120%,#24345c 0%,var(--n-navy) 60%);color:#fff}
+.pr-final .pr-lead{margin-top:10px}
+.pr-small{font-size:14px;color:#aeb8ca;margin-top:16px}
+.pr-small a{color:#fff}
+@media(max-width:860px){
+  .pr-steps,.pr-grid,.pr-cards{grid-template-columns:minmax(0,1fr)}
+  .pr-sec{padding:50px 0}
+  .pr-belt.top{margin-top:8px}
+}
+@media(max-width:480px){.pr-btns .pr-btn{width:100%}}
+</style>
+
+<div class="pr">
+
+<section class="pr-hero"><div class="pr-wrap pr-c">
+  <p class="pr-eb">Pricing</p>
+  <h1>Priced for your business. <span>Not a template.</span></h1>
+  <p class="pr-lead">A new shop, a busy restaurant and a 30-location chain don't need the same thing. Your free audit shows us where you stand. Then we quote the belt that fits.</p>
+  <div class="pr-btns">
+    <a class="pr-btn" href="/free-audit">Get My Free Visibility Audit</a>
+    <a class="pr-btn gh" href="/quote">Get a quote in 60 seconds</a>
+  </div>
+  <div class="pr-badges" aria-hidden="true">
+    <figure><img src="/media/pricing/ninja-360-white-belt-badge-v05.webp" alt="" width="200" height="200"><figcaption>White Belt</figcaption></figure>
+    <figure><img src="/media/pricing/ninja-360-brown-belt-badge-v03.webp" alt="" width="230" height="230"><figcaption>Brown Belt</figcaption></figure>
+    <figure><img src="/media/pricing/ninja-360-black-belt-map-master-badge-v03.webp" alt="" width="200" height="200"><figcaption>Black Belt</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="pr-sec pr-how"><div class="pr-wrap pr-c">
+  <p class="pr-eb">How pricing works</p>
+  <h2 class="pr-h2">Three steps to your price</h2>
+  <div class="pr-steps">
+    <div class="pr-step"><div class="num">1</div><h3>Get your free audit</h3><p>See what customers see when they search for you. Then a short call to find your best option.</p></div>
+    <div class="pr-step"><div class="num">2</div><h3>Pick your belt or services</h3><p>A package built for your stage, or single services from our menu. You get a written quote.</p></div>
+    <div class="pr-step"><div class="num">3</div><h3>Agree on terms and timeline</h3><p>What we deliver, when, and what it costs, in writing before we start.</p></div>
+  </div>
+  <p class="pr-go">And then&hellip; we put you on the <b>M.A.P.</b></p>
+</div></section>
+
+<section class="pr-sec pr-belts" id="belts"><div class="pr-wrap">
+  <div class="pr-c"><p class="pr-eb">The belts</p><h2 class="pr-h2">Pick the belt that fits your stage</h2><p class="pr-sub">Every belt is a one-time build plus a monthly plan. Both are quoted after your audit, per location.</p></div>
+  <div class="pr-grid">
+    <article class="pr-belt w">
+      <img src="/media/pricing/ninja-360-white-belt-badge-v05.webp" alt="White Belt badge" width="120" height="120" loading="lazy">
+      <p class="who">New business or new location</p><h3>White Belt</h3><p class="tag">Get on the map. Start getting found.</p>
+      <h4>The build</h4>
+      <ul><li>Your name, address and phone set up right on Google, Apple and Yelp</li><li>Google Business Profile built out</li><li>A 360 tour of your business on Google Maps</li><li>Your listings synced across the major directories</li></ul>
+      <h4>Every month</h4>
+      <ul><li>Listings kept in sync</li><li>2 Google posts</li><li>Replies to your reviews</li></ul>
+      <p class="price"><span><b>Build + monthly.</b> Quoted after your free audit.</span></p>
+      <a class="pr-btn" href="/free-audit">Start with a free audit</a>
+    </article>
+    <article class="pr-belt b top">
+      <img src="/media/pricing/ninja-360-brown-belt-badge-v03.webp" alt="Brown Belt badge" width="120" height="120" loading="lazy">
+      <p class="who">Established business</p><h3>Brown Belt</h3><p class="tag">Show them why you're the one.</p>
+      <h4>Everything in White, plus</h4>
+      <ul><li>Custom 360 virtual tour, built to sell on your website</li><li>A website, built and hosted for you</li><li>Video with social-ready cuts for your posts</li><li>Drone and aerial shots</li><li>Product and team photos</li></ul>
+      <h4>Every month</h4>
+      <ul><li>Listings kept in sync</li><li>Review management</li></ul>
+      <p class="price"><span><b>Build + monthly.</b> Quoted after your free audit.</span></p>
+      <a class="pr-btn" href="/free-audit">Start with a free audit</a>
+    </article>
+    <article class="pr-belt k">
+      <img src="/media/pricing/ninja-360-black-belt-map-master-badge-v03.webp" alt="Black Belt M.A.P. Master badge" width="120" height="120" loading="lazy">
+      <p class="who">Chains and multi-location</p><h3>Black Belt</h3><p class="tag">M.A.P. Master. Every location, one plan.</p>
+      <h4>Everything in White and Brown, plus</h4>
+      <ul><li>Every location captured and documented</li><li>Facility Intelligence: your tour set up to manage contractors and assets</li><li>One plan across all your locations</li></ul>
+      <h4>Every month</h4>
+      <ul><li>Listings and reviews, per location</li></ul>
+      <p class="price"><span><b>Custom quote,</b> per location.</span></p>
+      <a class="pr-btn" href="https://links.ninja360.net/widget/bookings/ninja360-strategy">Book a strategy call</a>
+    </article>
+  </div>
+</div></section>
+
+<section class="pr-sec pr-pro"><div class="pr-wrap">
+  <div class="pr-c"><p class="pr-eb">Promote add-ons</p><h2 class="pr-h2">Want more? Turn up the Promote.</h2><p class="pr-sub">How much we promote depends on what you want to put in. Add these to any belt, or on their own.</p></div>
+  <div class="pr-cards">
+    <div class="pr-card"><p class="k">Monthly, per location</p><h3>Google Business Profile Managed</h3><p>We run your profile every month: posts, review replies, fresh photos, a listings check and a one-page report.</p></div>
+    <div class="pr-card"><p class="k">Monthly, per location</p><h3>Local Listings</h3><p>Your business kept right across the directories. Already included in every belt.</p></div>
+    <div class="pr-card"><p class="k">One time</p><h3>Listings cleanup</h3><p>We fix old names, numbers and addresses that are still out there. Included free with any belt build.</p></div>
+  </div>
+</div></section>
+
+<section class="pr-sec pr-alc"><div class="pr-wrap pr-c">
+  <p class="pr-eb">&Agrave; la carte</p>
+  <h2 class="pr-h2">Need just one thing?</h2>
+  <p class="pr-sub">Skip the belt. Pick a service and we'll quote it on its own.</p>
+  <div class="pr-chips"><span>360 virtual tours</span><span>Google Street View tours</span><span>Matterport scans</span><span>Drone photo and video</span><span>FPV fly-throughs</span><span>Video</span><span>Websites</span><span>Floor plans</span></div>
+  <div class="pr-btns" style="margin-top:0">
+    <a class="pr-btn dk" href="/services">See all services</a>
+    <a class="pr-btn" href="/quote">Get a quote in 60 seconds</a>
+  </div>
+</div></section>
+
+<section class="pr-sec pr-pr"><div class="pr-wrap pr-c">
+  <blockquote>A small KC business helping another business. Tech changes. <span>Our secret sauce is you.</span></blockquote>
+  <div class="pr-trust"><span>BBB Accredited Business</span><span>Google Certified Photographer</span><span>Kansas City</span></div>
+</div></section>
+
+<section class="pr-sec pr-faq"><div class="pr-wrap">
+  <div class="pr-c"><p class="pr-eb">Questions</p><h2 class="pr-h2">Pricing questions</h2></div>
+  <details><summary>Why aren't prices listed?</summary><p>Because every business is different. Size, number of locations and what's already working all change the price. The audit shows us, so your quote fits you and not an average.</p></details>
+  <details><summary>What does the audit cost?</summary><p>Nothing. You see how you show up on Google, AI and local search.</p></details>
+  <details><summary>Can I start small?</summary><p>Yes. Start with White Belt or a single service, and move up when you're ready.</p></details>
+  <details><summary>Do you run paid ads?</summary><p>No. Brown Belt gives you video and social-ready content to post. We don't manage ad spend.</p></details>
+  <details><summary>I have more than one location. How does that work?</summary><p>Belts are priced per location. Chains and multi-location businesses usually fit Black Belt, which we quote after a strategy call.</p></details>
+  <details><summary>Do I sign a contract?</summary><p>Yes, a short agreement that lists what we deliver, when, and the terms. You see it before anything starts.</p></details>
+</div></section>
+
+<section class="pr-sec pr-final"><div class="pr-wrap pr-c">
+  <h2 class="pr-h2">Find out what fits.</h2>
+  <p class="pr-lead">Start with the free audit. We'll take it from there.</p>
+  <div class="pr-btns">
+    <a class="pr-btn" href="/free-audit">Get My Free Visibility Audit</a>
+    <a class="pr-btn gh" href="https://links.ninja360.net/widget/bookings/ninja360-strategy">Book a strategy call</a>
+  </div>
+  <p class="pr-small">Or call <a href="tel:+18443606465">844-360-NINJA</a></p>
+</div></section>
+
+  </div>

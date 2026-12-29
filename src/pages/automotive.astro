@@ -1,0 +1,14 @@
+---
+// /automotive: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/automotive.html?raw';
+---
+<Live
+  title={"Automotive & Dealership Virtual Tours | Kansas City"}
+  description={"Automotive and dealership 360 tours, drone, and video in Kansas City. Showcase your lot, showroom, and service department."}
+  path="/automotive"
+  breadcrumb={[{ name: "Automotive", path: '/automotive' }]}
+>
+  <Fragment set:html={body} />
+</Live>

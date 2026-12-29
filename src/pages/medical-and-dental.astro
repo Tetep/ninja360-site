@@ -1,0 +1,14 @@
+---
+// /medical-and-dental: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/medical-and-dental.html?raw';
+---
+<Live
+  title={"Dental & Medical Visibility | Kansas City | Ninja 360"}
+  description={"Dental and medical 360 tours and Google visibility in Kansas City. Build trust before the first visit."}
+  path="/medical-and-dental"
+  breadcrumb={[{ name: "Medical and Dental", path: '/medical-and-dental' }]}
+>
+  <Fragment set:html={body} />
+</Live>

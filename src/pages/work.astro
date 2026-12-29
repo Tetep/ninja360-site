@@ -1,0 +1,14 @@
+---
+// /work: carried over from the live site (captured 2026-12-29). The body is generated from the live page code,
+// so edit the live page first, then re-run the port. Header, footer and page data come from Live.astro.
+import Live from '../layouts/Live.astro';
+import body from '../fragments/live/work.html?raw';
+---
+<Live
+  title={"Our Work | Kansas City Visibility & Virtual Tours | Ninja 360"}
+  description={"See Ninja 360 Digital Media's work across Kansas City — restaurants, real estate, schools, parks, dental, chiropractic, and more."}
+  path="/work"
+  breadcrumb={[{ name: "Work", path: '/work' }]}
+>
+  <Fragment set:html={body} />
+</Live>

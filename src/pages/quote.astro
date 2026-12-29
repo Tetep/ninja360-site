@@ -1,0 +1,15 @@
+---
+// /quote: the 60-second quote survey, linked from /pricing. Like the live page, it has no site header or footer.
+import Base from '../layouts/Base.astro';
+import LeadEvent from '../components/LeadEvent.astro';
+import body from '../fragments/live/quote.html?raw';
+---
+<Base
+  title="Get a Quote in 60 Seconds | Ninja 360 Digital Media"
+  description="Four quick questions about your project. We look it over and send you a quote. Virtual tours, drone, video and photos in Kansas City."
+  path="/quote"
+  breadcrumb={[{ name: 'Get a Quote', path: '/quote' }]}
+>
+  <main id="main" style="background:#fff"><Fragment set:html={body} /></main>
+  <LeadEvent form="quote" />
+</Base>
