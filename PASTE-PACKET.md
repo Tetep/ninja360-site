@@ -219,7 +219,7 @@ Publish order, top to bottom. For **each** page in GHL:
   </div>
 
   <div class="row">
-    <img src="https://files.leadconnectorhq.com/file/6b28217b9e14be218e16b669/ninja-360-brown-belt-badge-v03.webp" alt="Ninja-360 Amplify - Brown Belt">
+    <img src="https://files.leadconnectorhq.com/file/6b35fba91ef20fbecb044b04/ninja-360-brown-belt-badge-v05.webp" alt="Ninja-360 Amplify - Brown Belt">
     <div>
       <p class="st">02 - Amplify</p>
       <h3>We Get You Showing Up on Google<span class="belt">Brown Belt</span></h3>
@@ -228,7 +228,7 @@ Publish order, top to bottom. For **each** page in GHL:
   </div>
 
   <div class="row">
-    <img src="https://files.leadconnectorhq.com/file/6b28217b0fa10ffa2cfdee40/ninja-360-black-belt-map-master-badge-v03.webp" alt="Ninja-360 Promote - Black Belt">
+    <img src="https://files.leadconnectorhq.com/file/6b35fba9baafdd1a153edfb0/ninja-360-black-belt-map-master-badge-v05.webp" alt="Ninja-360 Promote - Black Belt">
     <div>
       <p class="st">03 - Promote</p>
       <h3>We Keep You Visible &amp; Top of Search<span class="belt">Black Belt</span></h3>
@@ -494,7 +494,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
       <!-- BROWN BELT (anchor) -->
       <div class="n-card" style="display:flex;flex-direction:column;border:2px solid var(--n-red);position:relative">
-        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b28217b9e14be218e16b669/ninja-360-brown-belt-badge-v03.webp" alt="Ninja-360 Brown Belt" width="96" height="96">
+        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b35fba91ef20fbecb044b04/ninja-360-brown-belt-badge-v05.webp" alt="Ninja-360 Brown Belt" width="96" height="96">
         <p class="step">Brown Belt</p>
         <h3 class="n-h2" style="font-size:22px;margin:4px 0">Grow &amp; get chosen</h3>
         <p style="margin:6px 0 2px"><strong style="font-size:22px">By quote</strong></p>
@@ -511,7 +511,7 @@ Publish order, top to bottom. For **each** page in GHL:
 
       <!-- BLACK BELT -->
       <div class="n-card" style="display:flex;flex-direction:column;background:var(--n-black);color:#fff">
-        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b28217b0fa10ffa2cfdee40/ninja-360-black-belt-map-master-badge-v03.webp" alt="Ninja-360 Black Belt" width="96" height="96">
+        <img class="belt-icon" src="https://files.leadconnectorhq.com/file/6b35fba9baafdd1a153edfb0/ninja-360-black-belt-map-master-badge-v05.webp" alt="Ninja-360 Black Belt" width="96" height="96">
         <p class="step" style="margin-top:10px">Black Belt</p>
         <h3 class="n-h2" style="font-size:22px;margin:4px 0;color:#fff">Own your market</h3>
         <p style="margin:6px 0 2px"><strong style="font-size:22px">By quote</strong></p>
